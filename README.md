@@ -93,7 +93,7 @@ Architecture, filters, REST API, WP-CLI commands and a custom SMS provider examp
 
 ## Support this project
 
-Smart Remarketing is free and maintained by one person — if it brings customers back to your store, you can [support the project](DONATE.md). 💚
+Smart Remarketing is free and maintained by one person — if it brings customers back to your store, you can [support the project](https://github.com/mostafasadeghidev/mostafasadeghidev/blob/main/DONATE.md). 💚
 
 ## License
 
