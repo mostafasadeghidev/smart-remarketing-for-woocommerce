@@ -1,0 +1,33 @@
+{
+    "name": "mostafasadeghidev/smart-remarketing-for-woocommerce",
+    "description": "Customer segmentation and remarketing for WooCommerce: segments, SMS/e-mail/Telegram campaigns, automation and conversion tracking.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Mostafa Sadeghi",
+            "homepage": "https://github.com/mostafasadeghidev"
+        }
+    ],
+    "homepage": "https://github.com/mostafasadeghidev/smart-remarketing-for-woocommerce",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "wp-coding-standards/wpcs": "^3.0",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0"
+    },
+    "scripts": {
+        "lint": "phpcs --standard=WordPress --extensions=php --ignore=vendor .",
+        "fix": "phpcbf --standard=WordPress --extensions=php --ignore=vendor ."
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

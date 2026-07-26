@@ -1,0 +1,1557 @@
+# Copyright (C) 2026 Smart Remarketing for WooCommerce
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Smart Remarketing for WooCommerce 5.3.1\n"
+"Report-Msgid-Bugs-To: https://github.com/mostafasadeghidev/smart-remarketing-for-woocommerce/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-07-23T00:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: Smart Remarketing for WooCommerce\n"
+"X-Domain: smart-remarketing-for-woocommerce\n"
+
+msgid "[%s] Weekly customer report"
+msgstr ""
+
+msgid "&laquo; Previous"
+msgstr ""
+
+msgid "%1$s — %2$s"
+msgstr ""
+
+msgid "%1$s items — %2$s"
+msgstr ""
+
+msgid "%s ago"
+msgstr ""
+
+msgid "A conversion is counted when a campaign recipient later places a paid order. Pending messages are sent automatically in the background."
+msgstr ""
+
+msgid "A special offer from {site_name}"
+msgstr ""
+
+msgid "Abandoned carts"
+msgstr ""
+
+msgid "Account SID"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Smart Remarketing for WooCommerce"
+msgstr ""
+
+msgid "Smart Remarketing for WooCommerce requires PHP 7.4 or higher."
+msgstr ""
+
+msgid "Smart Remarketing for WooCommerce requires WooCommerce. Please install and activate WooCommerce first."
+msgstr ""
+
+msgid "Amount"
+msgstr ""
+
+msgid "API key"
+msgstr ""
+
+msgid "At-risk customers"
+msgstr ""
+
+msgid "At-risk window (days)"
+msgstr ""
+
+msgid "Auth token"
+msgstr ""
+
+msgid "Campaign"
+msgstr ""
+
+msgid "Campaign conversions in the last 7 days: %s"
+msgstr ""
+
+msgid "Campaign created. Messages are being sent in the background."
+msgstr ""
+
+msgid "Campaign name"
+msgstr ""
+
+msgid "Campaigns"
+msgstr ""
+
+msgid "Campaigns created in the last 7 days: %s"
+msgstr ""
+
+msgid "Cart"
+msgstr ""
+
+msgid "Cart items"
+msgstr ""
+
+msgid "Cart total"
+msgstr ""
+
+msgid "Channel"
+msgstr ""
+
+msgid "Chat on WhatsApp"
+msgstr ""
+
+msgid "Code prefix"
+msgstr ""
+
+msgid "configure a provider in Settings first"
+msgstr ""
+
+msgid "Contacted"
+msgstr ""
+
+msgid "Conversion rate"
+msgstr ""
+
+msgid "Conversions"
+msgstr ""
+
+msgid "Could not save. Please try again."
+msgstr ""
+
+msgid "Create a personal single-use coupon for every recipient (used by the {coupon} placeholder)"
+msgstr ""
+
+msgid "Create campaign and start sending"
+msgstr ""
+
+msgid "Create your first campaign from the Report tab: select users and click \"Send message\"."
+msgstr ""
+
+msgid "Custom webhook"
+msgstr ""
+
+msgid "Custom webhook (works with any SMS panel)"
+msgstr ""
+
+msgid "Customers whose last purchase is older than this many days are shown as at-risk."
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Default country calling code"
+msgstr ""
+
+msgid "Default message templates"
+msgstr ""
+
+msgid "Digits only, without +. Used to convert local numbers starting with 0 into international format for SMS and WhatsApp (e.g. 98, 1, 44, 964)."
+msgstr ""
+
+msgid "Discount type"
+msgstr ""
+
+msgid "E-mail"
+msgstr ""
+
+msgid "E-mail body"
+msgstr ""
+
+msgid "E-mail subject"
+msgstr ""
+
+msgid "Edit user"
+msgstr ""
+
+msgid "Everyone in this segment (with current filters)"
+msgstr ""
+
+msgid "Expires after (days)"
+msgstr ""
+
+msgid "Export CSV"
+msgstr ""
+
+msgid "Extra headers"
+msgstr ""
+
+msgid "Failed"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "First name"
+msgstr ""
+
+msgid "Fixed cart discount"
+msgstr ""
+
+msgid "Follow-up"
+msgstr ""
+
+msgid "Follow-up status"
+msgstr ""
+
+msgid "From number"
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "Hi {first_name}! We miss you at {site_name}. Use code {coupon} for a special discount."
+msgstr ""
+
+msgid "Hi {first_name},\n\nWe noticed you have not completed a purchase yet. Use the code {coupon} at checkout for a special discount.\n\nSee you soon,\n{site_name}"
+msgstr ""
+
+msgid "ID"
+msgstr ""
+
+msgid "Invalid e-mail address."
+msgstr ""
+
+msgid "Kavenegar is not fully configured."
+msgstr ""
+
+msgid "Last login"
+msgstr ""
+
+msgid "Last name"
+msgstr ""
+
+msgid "Last order"
+msgstr ""
+
+msgid "Last order (GMT)"
+msgstr ""
+
+msgid "Leave empty to use the site admin e-mail."
+msgstr ""
+
+msgid "MeliPayamak is not fully configured."
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Messages sent in the last 7 days: %s"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Never purchased"
+msgstr ""
+
+msgid "New"
+msgstr ""
+
+msgid "New campaign"
+msgstr ""
+
+msgid "Next &raquo;"
+msgstr ""
+
+msgid "No campaigns yet"
+msgstr ""
+
+msgid "No SMS provider is configured."
+msgstr ""
+
+msgid "No SMS provider is configured. Configure one in the Settings tab first."
+msgstr ""
+
+msgid "No users found"
+msgstr ""
+
+msgid "No users in this segment match the current filters."
+msgstr ""
+
+msgid "Not available"
+msgstr ""
+
+msgid "Note"
+msgstr ""
+
+msgid "Note…"
+msgstr ""
+
+msgid "One header per line as \"Name: value\"."
+msgstr ""
+
+msgid "One-time buyers"
+msgstr ""
+
+msgid "Optional — used in the Campaigns tab"
+msgstr ""
+
+msgid "Password"
+msgstr ""
+
+msgid "Pending"
+msgstr ""
+
+msgid "Percentage discount"
+msgstr ""
+
+msgid "Personal coupon created by Smart Remarketing for WooCommerce (campaign #%d)."
+msgstr ""
+
+msgid "Personal coupons"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Placeholders: {first_name}, {last_name}, {display_name}, {email}, {phone}, {site_name}, {coupon}"
+msgstr ""
+
+msgid "Placeholders: {phone}, {message}. JSON is detected and encoded safely."
+msgstr ""
+
+msgid "Please select at least one user first."
+msgstr ""
+
+msgid "Please write a message before creating a campaign."
+msgstr ""
+
+msgid "Provider"
+msgstr ""
+
+msgid "Purchases are counted from completed, processing and on-hold orders in both WooCommerce order storages. Guest purchases matching a registered e-mail also count. Data is cached for up to 15 minutes — use Refresh for the latest numbers."
+msgstr ""
+
+msgid "Recipients"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Registered"
+msgstr ""
+
+msgid "Registered from"
+msgstr ""
+
+msgid "Registered until"
+msgstr ""
+
+msgid "Report"
+msgstr ""
+
+msgid "Request body"
+msgstr ""
+
+msgid "Reset filters"
+msgstr ""
+
+msgid "Responded"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Saved."
+msgstr ""
+
+msgid "Search by name or e-mail…"
+msgstr ""
+
+msgid "Search users"
+msgstr ""
+
+msgid "Segment"
+msgstr ""
+
+msgid "Selected users only"
+msgstr ""
+
+msgid "Send a weekly summary of all segments and campaign results."
+msgstr ""
+
+msgid "Send message"
+msgstr ""
+
+msgid "Sender number"
+msgstr ""
+
+msgid "Sent"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Showing %1$s–%2$s of %3$s users"
+msgstr ""
+
+msgid "SMS"
+msgstr ""
+
+msgid "SMS provider"
+msgstr ""
+
+msgid "SMS template"
+msgstr ""
+
+msgid "The campaign could not be created. Please try again."
+msgstr ""
+
+msgid "The custom webhook works with any SMS panel in any country — set the URL and request body your panel expects."
+msgstr ""
+
+msgid "The SMS provider rejected the message."
+msgstr ""
+
+msgid "The SMS provider returned HTTP %d."
+msgstr ""
+
+msgid "The user has no phone number."
+msgstr ""
+
+msgid "The webhook URL is not configured."
+msgstr ""
+
+msgid "This segment is currently empty."
+msgstr ""
+
+msgid "Twilio is not fully configured."
+msgstr ""
+
+msgid "User no longer exists."
+msgstr ""
+
+msgid "Username"
+msgstr ""
+
+msgid "View campaigns"
+msgstr ""
+
+msgid "Webhook URL"
+msgstr ""
+
+msgid "Weekly customer report"
+msgstr ""
+
+msgid "Weekly e-mail digest"
+msgstr ""
+
+msgid "With personal coupons"
+msgstr ""
+
+msgid "wp_mail() failed. Check your site e-mail configuration."
+msgstr ""
+
+msgid "You do not have permission to access this page."
+msgstr ""
+
+msgid "Automatic — use an installed SMS plugin when available"
+msgstr ""
+
+msgid "If no provider is selected, the first detected SMS plugin is used automatically."
+msgstr ""
+
+msgid "WP SMS plugin (installed)"
+msgstr ""
+
+msgid "PersianWooCommerce SMS plugin (installed)"
+msgstr ""
+
+msgid "Digits plugin (installed)"
+msgstr ""
+
+msgid "The WP SMS plugin is not active."
+msgstr ""
+
+msgid "The installed SMS plugin could not send the message."
+msgstr ""
+
+msgid "The installed SMS plugin does not expose a compatible sending function."
+msgstr ""
+
+msgid "Country-based routing"
+msgstr ""
+
+msgid "Send different countries through different providers — for example Iranian numbers through a local panel and everything else through Twilio."
+msgstr ""
+
+msgid "One rule per line as \"country code = provider ID\", e.g. 98=kavenegar or 1=twilio. Longer prefixes win. Numbers that match no rule use the default provider above."
+msgstr ""
+
+msgid "Available provider IDs: %s"
+msgstr ""
+
+msgid "Data removal"
+msgstr ""
+
+msgid "Remove all plugin data (campaigns, logs, settings and tables) when the plugin is deleted."
+msgstr ""
+
+msgid "Leave disabled to keep your data safe across reinstalls and updates. Updates never remove data either way."
+msgstr ""
+
+msgid "%1$s sent — last: %2$s"
+msgstr ""
+
+msgid "A user will not receive this rule again within this many days."
+msgstr ""
+
+msgid "A/B test — send a second variant to half of the recipients"
+msgstr ""
+
+msgid "Add a rule below — it will run automatically every hour."
+msgstr ""
+
+msgid "Add rule"
+msgstr ""
+
+msgid "At risk"
+msgstr ""
+
+msgid "Auto: %s"
+msgstr ""
+
+msgid "Automation"
+msgstr ""
+
+msgid "Bought product ID"
+msgstr ""
+
+msgid "Champions"
+msgstr ""
+
+msgid "Cooldown (days)"
+msgstr ""
+
+msgid "Create a bot with @BotFather and paste the token here. Users need a Telegram chat ID stored in the telegram_chat_id user meta (or use the advanced_reports_telegram_chat_id_key filter)."
+msgstr ""
+
+msgid "Daily history of segment sizes. Data is recorded once per day."
+msgstr ""
+
+msgid "Days after registration"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Edit rule"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Every hour, users entering this segment receive the message automatically."
+msgstr ""
+
+msgid "Exclude product ID"
+msgstr ""
+
+msgid "Hibernating"
+msgstr ""
+
+msgid "Invalid unsubscribe link."
+msgstr ""
+
+msgid "Leave empty to send immediately."
+msgstr ""
+
+msgid "Loyal customers"
+msgstr ""
+
+msgid "Message (variant B)"
+msgstr ""
+
+msgid "Messages"
+msgstr ""
+
+msgid "No automation rules yet"
+msgstr ""
+
+msgid "No trend data yet. Counts are recorded daily — check back tomorrow."
+msgstr ""
+
+msgid "Orders"
+msgstr ""
+
+msgid "Product targeting"
+msgstr ""
+
+msgid "Promising"
+msgstr ""
+
+msgid "Regular"
+msgstr ""
+
+msgid "Revenue"
+msgstr ""
+
+msgid "RFM analysis"
+msgstr ""
+
+msgid "RFM data requires WooCommerce analytics lookup tables and at least one paid order."
+msgstr ""
+
+msgid "RFM segment"
+msgstr ""
+
+msgid "Rule deleted."
+msgstr ""
+
+msgid "Rule name"
+msgstr ""
+
+msgid "Rule saved."
+msgstr ""
+
+msgid "Runs"
+msgstr ""
+
+msgid "Save rule"
+msgstr ""
+
+msgid "Schedule (optional)"
+msgstr ""
+
+msgid "Send a test to me"
+msgstr ""
+
+msgid "Telegram"
+msgstr ""
+
+msgid "Telegram bot token"
+msgstr ""
+
+msgid "Telegram is not configured."
+msgstr ""
+
+msgid "Test message sent. Check your inbox or phone."
+msgstr ""
+
+msgid "The user has no Telegram chat ID."
+msgstr ""
+
+msgid "The user has unsubscribed."
+msgstr ""
+
+msgid "Top customers by total spend (paid orders)."
+msgstr ""
+
+msgid "Total spent"
+msgstr ""
+
+msgid "Trends"
+msgstr ""
+
+msgid "Trigger segment"
+msgstr ""
+
+msgid "Unsubscribe from these e-mails"
+msgstr ""
+
+msgid "You have been unsubscribed and will not receive further messages from this shop."
+msgstr ""
+
+msgid "Filter by follow-up"
+msgstr ""
+
+msgid "All users"
+msgstr ""
+
+msgid "No answer"
+msgstr ""
+
+msgid "All follow-ups"
+msgstr ""
+
+msgid "Due today"
+msgstr ""
+
+msgid "Follow-up filter active — showing matching users from all segments."
+msgstr ""
+
+msgid "Purchased"
+msgstr ""
+
+msgid "Next follow-up"
+msgstr ""
+
+msgid "Status since %s"
+msgstr ""
+
+msgid "Follow-ups due today"
+msgstr ""
+
+msgid "All channels"
+msgstr ""
+
+msgid "All endpoints require the manage_woocommerce capability. Use an Application Password for external access."
+msgstr ""
+
+msgid "All RFM segments"
+msgstr ""
+
+msgid "Available filters for developers:"
+msgstr ""
+
+msgid "Candidate Digits send-function names."
+msgstr ""
+
+msgid "Cart untouched for (hours)"
+msgstr ""
+
+msgid "Cron events"
+msgstr ""
+
+msgid "Database tables"
+msgstr ""
+
+msgid "Developer guide"
+msgstr ""
+
+msgid "E-mail address, phone number, or Telegram chat ID."
+msgstr ""
+
+msgid "For \"Never purchased\": days since registration. For \"Inactive users\": days since last login."
+msgstr ""
+
+msgid "Guide"
+msgstr ""
+
+msgid "Highest spend"
+msgstr ""
+
+msgid "Inactive users (no login)"
+msgstr ""
+
+msgid "Leave empty to send it to yourself."
+msgstr ""
+
+msgid "Maximum customers analyzed in the RFM tab."
+msgstr ""
+
+msgid "Maximum recipients per campaign."
+msgstr ""
+
+msgid "Maximum users messaged per automation run."
+msgstr ""
+
+msgid "Message placeholders"
+msgstr ""
+
+msgid "Message placeholders are replaced per recipient when sending."
+msgstr ""
+
+msgid "Minimum orders"
+msgstr ""
+
+msgid "Most orders"
+msgstr ""
+
+msgid "Most recent"
+msgstr ""
+
+msgid "Only applies to the abandoned-cart trigger. 0 disables the wait."
+msgstr ""
+
+msgid "Order statuses that count as a purchase."
+msgstr ""
+
+msgid "Process the send queue now."
+msgstr ""
+
+msgid "Recipient"
+msgstr ""
+
+msgid "Records daily segment counts."
+msgstr ""
+
+msgid "Register custom SMS providers."
+msgstr ""
+
+msgid "REST API"
+msgstr ""
+
+msgid "Run automation rules now."
+msgstr ""
+
+msgid "Runs automation rules every hour."
+msgstr ""
+
+msgid "Search campaigns…"
+msgstr ""
+
+msgid "Segment cache lifetime in seconds."
+msgstr ""
+
+msgid "Segment counts."
+msgstr ""
+
+msgid "Send a test message"
+msgstr ""
+
+msgid "Sends queued messages in batches."
+msgstr ""
+
+msgid "Sends the weekly digest."
+msgstr ""
+
+msgid "Sort by"
+msgstr ""
+
+msgid "Telegram bots cannot start a conversation: the user must press Start on your bot first. Store each user's chat ID in the telegram_chat_id user meta."
+msgstr ""
+
+msgid "Updates never delete data. Uninstall removes data only when enabled in the settings."
+msgstr ""
+
+msgid "User meta key holding the Telegram chat ID."
+msgstr ""
+
+msgid "User meta keys checked for a phone number."
+msgstr ""
+
+msgid "WP-CLI"
+msgstr ""
+
+msgid "Who receives it?"
+msgstr ""
+
+msgid "Timing and repetition"
+msgstr ""
+
+msgid "The message"
+msgstr ""
+
+msgid "Days since last login"
+msgstr ""
+
+msgid "Registered users who have never purchased. The message is sent once the account is older than the days below."
+msgstr ""
+
+msgid "Logged-in users with products left in their cart. The message is sent once the cart has been untouched for the hours below."
+msgstr ""
+
+msgid "Customers who bought exactly once. Repetition is controlled only by the cooldown."
+msgstr ""
+
+msgid "Customers whose last purchase is older than the at-risk window in the Settings tab."
+msgstr ""
+
+msgid "Users who have not logged in for the number of days below."
+msgstr ""
+
+msgid "How do automation rules work?"
+msgstr ""
+
+msgid "Rules run automatically every hour and message the users who match the trigger at that moment."
+msgstr ""
+
+msgid "Each user receives a rule at most once per cooldown window. Use a very large cooldown to send it only once ever."
+msgstr ""
+
+msgid "Unsubscribed users are always skipped. Results appear in the Campaigns tab with the \"Auto:\" prefix."
+msgstr ""
+
+msgid "Quick recipes"
+msgstr ""
+
+msgid "Welcome coupon"
+msgstr ""
+
+msgid "Never purchased + 7 days + a personal coupon"
+msgstr ""
+
+msgid "Cart reminder"
+msgstr ""
+
+msgid "Abandoned cart + 24 hours untouched"
+msgstr ""
+
+msgid "Win-back"
+msgstr ""
+
+msgid "At-risk customers + a personal coupon"
+msgstr ""
+
+msgid "Tip: to try it out, create a rule with \"Never purchased\", 0 days and cooldown 1 — then check the Campaigns tab after the next hourly run."
+msgstr ""
+
+msgid "🛒 {status} — order #{order_number}\n⏰ {order_date} {order_time}\n👤 {customer_name} — {customer_phone}\n📦 Items:\n{products}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+msgstr ""
+
+msgid "Notifications"
+msgstr ""
+
+msgid "Send Telegram messages to any group, channel or private chat the moment orders are placed or change status."
+msgstr ""
+
+msgid "New order placed (any payment state)"
+msgstr ""
+
+msgid "Destination"
+msgstr ""
+
+msgid "Destination chat ID"
+msgstr ""
+
+msgid "Numeric Telegram chat ID (groups and channels start with -100) or a public channel @username."
+msgstr ""
+
+msgid "Add the bot to your group (as a member) or channel (as an administrator), then get the chat ID with a helper bot such as @RawDataBot — or just send a test below."
+msgstr ""
+
+msgid "Order events"
+msgstr ""
+
+msgid "Events"
+msgstr ""
+
+msgid "Message template"
+msgstr ""
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {payment_method}, {shipping_method}, {order_url}, {customer_note}"
+msgstr ""
+
+msgid "Add notification"
+msgstr ""
+
+msgid "Edit notification"
+msgstr ""
+
+msgid "Save notification"
+msgstr ""
+
+msgid "Notification saved."
+msgstr ""
+
+msgid "Notification deleted."
+msgstr ""
+
+msgid "No notification rules yet"
+msgstr ""
+
+msgid "Add a rule below — messages are sent the moment a matching order event happens."
+msgstr ""
+
+msgid "Send test to this chat"
+msgstr ""
+
+msgid "Please select at least one order event."
+msgstr ""
+
+msgid "Telegram is not configured yet — set the bot token in the Settings tab first."
+msgstr ""
+
+msgid "How do order notifications work?"
+msgstr ""
+
+msgid "Messages are sent instantly on the order event — \"New order placed\" fires the moment the order is created, before any payment."
+msgstr ""
+
+msgid "Each rule sends only to its own chat ID — nothing is ever broadcast anywhere else."
+msgstr ""
+
+msgid "The bot must be an administrator of a channel to post in it; for groups, being a member is enough."
+msgstr ""
+
+msgid "Sending is non-blocking, so the customer checkout is never slowed down."
+msgstr ""
+
+msgid "Billing e-mail address."
+msgstr ""
+
+msgid "Billing first and last name of the customer."
+msgstr ""
+
+msgid "Billing phone number."
+msgstr ""
+
+msgid "Chat on Telegram"
+msgstr ""
+
+msgid "Connected successfully — bot @%s is ready."
+msgstr ""
+
+msgid "Could not connect to the Telegram API (HTTP %d). Check the token — and if Telegram is blocked on this server, set a relay URL below."
+msgstr ""
+
+msgid "Current order status name."
+msgstr ""
+
+msgid "Date the order was placed (site date format)."
+msgstr ""
+
+msgid "Direct link to the order edit screen in the admin."
+msgstr ""
+
+msgid "Install a WooCommerce SMS plugin (such as WP SMS or PersianWooCommerce SMS) and it will appear in this list automatically — its existing gateway settings are reused with no extra setup."
+msgstr ""
+
+msgid "Internal database ID of the order."
+msgstr ""
+
+msgid "IPPanel is not fully configured."
+msgstr ""
+
+msgid "Last order from"
+msgstr ""
+
+msgid "Last order until"
+msgstr ""
+
+msgid "Leave empty to use the official API. If api.telegram.org is blocked on your server, enter the address of a relay you control (for example a Cloudflare Worker) that forwards requests to it."
+msgstr ""
+
+msgid "List of ordered items with quantities, one per line."
+msgstr ""
+
+msgid "Note the customer left at checkout."
+msgstr ""
+
+msgid "Order number as shown to the customer."
+msgstr ""
+
+msgid "Order total including the currency symbol."
+msgstr ""
+
+msgid "Payment gateway title."
+msgstr ""
+
+msgid "Placeholder guide"
+msgstr ""
+
+msgid "Shipping method title."
+msgstr ""
+
+msgid "Telegram API relay URL"
+msgstr ""
+
+msgid "Test connection"
+msgstr ""
+
+msgid "The custom webhook works with any SMS panel in any country — set the URL and request body your panel expects. Panels such as IranPayamak connect this way too."
+msgstr ""
+
+msgid "The test could not be sent — check the configuration details and try again."
+msgstr ""
+
+msgid "Time the order was placed (site time format)."
+msgstr ""
+
+
+msgid "Add your own gateway with a few lines in a small plugin or your theme functions.php — the new provider ID then appears in the settings and can be used in country-routing rules:"
+msgstr ""
+
+msgid "Admin page controller (all tabs)."
+msgstr ""
+
+msgid "Architecture"
+msgstr ""
+
+msgid "Automation rules and the hourly runner."
+msgstr ""
+
+msgid "Batched CSV exports."
+msgstr ""
+
+msgid "Campaigns, A/B split, scheduling, conversion and revenue tracking."
+msgstr ""
+
+msgid "Channels (e-mail / SMS / Telegram), providers, routing, send queue."
+msgstr ""
+
+msgid "Copy the Worker address (it looks like https://my-relay.your-name.workers.dev)."
+msgstr ""
+
+msgid "Create a free account at workers.cloudflare.com and add a new Worker."
+msgstr ""
+
+msgid "Data storage"
+msgstr ""
+
+msgid "Every campaign e-mail carries a tokenized unsubscribe link. A valid click sets the _advanced_reports_optout user meta, and opted-out users are excluded from all campaigns and automation rules."
+msgstr ""
+
+msgid "If your server cannot reach api.telegram.org (the connection test fails with a network error), route the plugin through a free relay you control. It takes about five minutes:"
+msgstr ""
+
+msgid "Instant Telegram order notifications."
+msgstr ""
+
+msgid "Main class: hook wiring, dashboard widget, digest, unsubscribe."
+msgstr ""
+
+msgid "Paste that address into \"Telegram API relay URL\" in the Settings tab and click \"Test connection\"."
+msgstr ""
+
+msgid "Personal single-use coupon generation."
+msgstr ""
+
+msgid "Registering a custom SMS provider"
+msgstr ""
+
+msgid "Replace the Worker code with the snippet below and click Deploy."
+msgstr ""
+
+msgid "Responsibility"
+msgstr ""
+
+msgid "REST routes and WP-CLI commands."
+msgstr ""
+
+msgid "Segment queries for both order storages, RFM, trends."
+msgstr ""
+
+msgid "Settings storage and sanitization."
+msgstr ""
+
+msgid "Shipped locales: Persian (fa_IR), Kurdish Sorani (ckb) and Kurdish Kurmanji (kmr). Edit the .po files in the languages folder and rebuild the binary catalogs with the build-mo.ps1 script."
+msgstr ""
+
+msgid "Telegram relay setup (for blocked hosts)"
+msgstr ""
+
+msgid "The relay simply forwards requests to Telegram — your bot token travels through it, so keep the Worker address private."
+msgstr ""
+
+msgid "Translations"
+msgstr ""
+
+msgid "Two custom tables hold campaigns and their recipients. Options store settings, automation rules, notification rules and trend history. Follow-up data lives in user meta."
+msgstr ""
+
+msgid "Unsubscribe links"
+msgstr ""
+
+
+msgid "💸 Coupon: %1$s — discount: %2$s"
+msgstr ""
+
+msgid "Any orders"
+msgstr ""
+
+msgid "Any source"
+msgstr ""
+
+msgid "API"
+msgstr ""
+
+msgid "Coupon codes used on the order."
+msgstr ""
+
+msgid "Coupon condition"
+msgstr ""
+
+msgid "Created manually by an administrator"
+msgstr ""
+
+msgid "How the order was created (website, manual, API)."
+msgstr ""
+
+msgid "Manual (administrator)"
+msgstr ""
+
+msgid "Only orders with a coupon"
+msgstr ""
+
+msgid "Only orders without a coupon"
+msgstr ""
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {subtotal}, {discount}, {coupon_codes}, {coupon_line}, {created_via}, {payment_method}, {shipping_method}, {order_url}, {customer_note}"
+msgstr ""
+
+msgid "Order source"
+msgstr ""
+
+msgid "Order subtotal before discounts."
+msgstr ""
+
+msgid "Placed by the customer on the website"
+msgstr ""
+
+msgid "Ready-made discount line — appears only when a coupon was used, otherwise the whole line is removed."
+msgstr ""
+
+msgid "Total discount amount."
+msgstr ""
+
+msgid "Use two rules with opposite conditions to phrase messages differently — for example one rule only for orders with a coupon and another only for orders without."
+msgstr ""
+
+msgid "Website checkout"
+msgstr ""
+
+
+msgid "📝 Last note: %s"
+msgstr ""
+
+msgid "Content of the most recent order note."
+msgstr ""
+
+msgid "Example: the \"New order note\" event with a keyword such as \"license\" routes license notes from plugins like SpotPlayer to a support chat."
+msgstr ""
+
+msgid "New order note added (by any plugin or admin)"
+msgstr ""
+
+msgid "Note keyword filter"
+msgstr ""
+
+msgid "Only send when the added note contains this phrase. Strongly recommended for the note event — otherwise WooCommerce's automatic status notes will also trigger messages. Leave empty to match every note."
+msgstr ""
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {subtotal}, {discount}, {coupon_codes}, {coupon_line}, {created_via}, {payment_method}, {shipping_method}, {order_url}, {customer_note}, {note_content}, {last_note}, {note_line}"
+msgstr ""
+
+msgid "Ready-made line with the latest note — appears only when the order has notes, otherwise the whole line is removed."
+msgstr ""
+
+msgid "Text of the note that triggered the notification (note event only)."
+msgstr ""
+
+
+msgid "↩️ Refund: order #{order_number}\n👤 {customer_name} — 💰 {total}\n🔗 {order_url}"
+msgstr ""
+
+msgid "⚠️ License problem!\n{note_content}\nOrder #{order_number} — {customer_name} — {customer_phone}\n🔗 {order_url}"
+msgstr ""
+
+msgid "✅ Order #{order_number} completed\n👤 {customer_name} — 💰 {total}\n{coupon_line}\n{note_line}"
+msgstr ""
+
+msgid "👤 Manual order created by an administrator\nOrder #{order_number} — {customer_name}\n{products}\n💰 {total}"
+msgstr ""
+
+msgid "💸 Order with coupon {coupon_codes}\nOrder #{order_number} — {customer_name}\nSubtotal: {subtotal} — discount: {discount}\n💰 Paid: {total}"
+msgstr ""
+
+msgid "🔑 {note_content}\nOrder #{order_number} — {customer_name}\n{products}"
+msgstr ""
+
+msgid "🚨 Problem: order #{order_number} is now {status}\n👤 {customer_name} — {customer_phone}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+msgstr ""
+
+msgid "Cancelled / failed alert"
+msgstr ""
+
+msgid "Completed order (smart)"
+msgstr ""
+
+msgid "Completion message with automatic coupon and note lines."
+msgstr ""
+
+msgid "Fires when a plugin adds a success note containing the keyword."
+msgstr ""
+
+msgid "Full details the moment any order is placed, before payment."
+msgstr ""
+
+msgid "Instant warning when an order is cancelled or its payment fails."
+msgstr ""
+
+msgid "license created"
+msgstr ""
+
+msgid "License error alert"
+msgstr ""
+
+msgid "License issued (SpotPlayer-style)"
+msgstr ""
+
+msgid "license was not issued"
+msgstr ""
+
+msgid "Manual order by admin"
+msgstr ""
+
+msgid "New order alert"
+msgstr ""
+
+msgid "Notifies when an order is refunded."
+msgstr ""
+
+msgid "Only orders created manually in the admin."
+msgstr ""
+
+msgid "Open a template, click Use, set the destination chat ID and save — ready in under a minute. Everything stays editable before and after saving."
+msgstr ""
+
+msgid "Order with a coupon"
+msgstr ""
+
+msgid "Ready-made templates"
+msgstr ""
+
+msgid "Refund issued"
+msgstr ""
+
+msgid "Routes failure notes straight to your private chat."
+msgstr ""
+
+msgid "Shows the coupon code and the amount paid after discount."
+msgstr ""
+
+msgid "Use this template"
+msgstr ""
+
+
+msgid "Enter a real order number to render the template with its actual data."
+msgstr ""
+
+msgid "Example: the \"New order note\" event with a keyword such as \"license\" routes success notes from license or membership plugins to a support chat."
+msgstr ""
+
+msgid "License / access issued"
+msgstr ""
+
+msgid "Order not found."
+msgstr ""
+
+msgid "Test order ID (optional)"
+msgstr ""
+
+msgid "Test sent with real order data — note: this order does not match the rule conditions and would not be notified in reality."
+msgstr ""
+
+msgid "Test sent with real order data — this order matches the rule conditions."
+msgstr ""
+
+
+msgid "Excluded roles"
+msgstr ""
+
+msgid "Users with these roles are hidden from all segments, campaigns and automation rules. Site administrators and shop managers are excluded by default."
+msgstr ""
+
+
+msgid "%s failed recipients were queued again and are being resent."
+msgstr ""
+
+msgid "Backup and restore"
+msgstr ""
+
+msgid "Campaign and automation messages are paused between these hours (site time) and resume automatically afterwards. Order notifications are operational and are always sent instantly. Leave empty to disable."
+msgstr ""
+
+msgid "Configuration imported successfully."
+msgstr ""
+
+msgid "Converted"
+msgstr ""
+
+msgid "Coupon"
+msgstr ""
+
+msgid "Destination (chat ID, e-mail, or phone)"
+msgstr ""
+
+msgid "Download all settings, automation rules and notification rules as one JSON file — restore it on this or any other site. Campaign history is not included."
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Export configuration"
+msgstr ""
+
+msgid "From your Meta WhatsApp Business app. Note: messaging users outside the 24-hour window requires a pre-approved template on Meta's side."
+msgstr ""
+
+msgid "Import configuration"
+msgstr ""
+
+msgid "Import failed — please upload a valid Smart Remarketing for WooCommerce configuration file."
+msgstr ""
+
+msgid "Optional: also send the weekly digest to this Telegram chat ID."
+msgstr ""
+
+msgid "Phone number ID"
+msgstr ""
+
+msgid "Quiet hours"
+msgstr ""
+
+msgid "Retry failed recipients"
+msgstr ""
+
+msgid "Sent: %1$s · Failed: %2$s · Conversions: %3$s"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "WhatsApp Cloud API is not fully configured."
+msgstr ""
+
+
+msgid "Security reminders"
+msgstr ""
+
+msgid "Bot tokens and SMS panel keys are stored unencrypted in the database — anyone with admin or database access can read them."
+msgstr ""
+
+msgid "The configuration export file contains these keys — treat it like a password and never share or upload it publicly."
+msgstr ""
+
+msgid "Good to know"
+msgstr ""
+
+msgid "Telegram order notifications are fire-and-forget: delivery failures are not logged, so checkout is never slowed down. Use the rule's test button to troubleshoot."
+msgstr ""
+
+msgid "The first run of a new automation rule may match many users at once; the hourly batch cap drains the queue gradually over a few hours — this is expected."
+msgstr ""
+
+msgid "The \"New order note\" event without a keyword also fires for WooCommerce's automatic status notes — set a keyword to avoid noise."
+msgstr ""
+
+msgid "Order placeholders such as {coupon_line} belong to notification rules; campaigns use the user placeholders such as {first_name} and {coupon} — the two sets are separate."
+msgstr ""
+
+msgid "Smart Remarketing"
+msgstr ""
+
+msgid "Start hour"
+msgstr ""
+
+msgid "End hour"
+msgstr ""
+
+msgid "Quiet from %1$s until %2$s — campaign and automation messages are held during this window and sent after %2$s."
+msgstr ""
+
+msgid "Quiet hours are off — fill in both hours to enable them."
+msgstr ""
+
+msgid "All members"
+msgstr ""
+
+msgid "Every registered member of the site, excluding the roles hidden in the settings — ideal for store-wide announcements and discount campaigns. Unsubscribed users are skipped automatically, and buyers are marked with a badge."
+msgstr ""
+
+msgid "Automation run skipped — quiet hours."
+msgstr ""
+
+msgid "Rule \"%1$s\" matched %2$d users and created a campaign."
+msgstr ""
+
+msgid "Rule \"%s\" matched users but the campaign could not be created."
+msgstr ""
+
+msgid "Campaign sending"
+msgstr ""
+
+msgid "Order notification"
+msgstr ""
+
+msgid "System"
+msgstr ""
+
+msgid "Send to %1$s failed: %2$s"
+msgstr ""
+
+msgid "Message sent to %s."
+msgstr ""
+
+msgid "Queue run: %1$d processed, %2$d sent, %3$d failed."
+msgstr ""
+
+msgid "Rule \"%1$s\": e-mail for order #%2$s failed: %3$s"
+msgstr ""
+
+msgid "Rule \"%1$s\" sent an e-mail for order #%2$s."
+msgstr ""
+
+msgid "Rule \"%1$s\": SMS for order #%2$s queued."
+msgstr ""
+
+msgid "Rule \"%1$s\": Telegram message for order #%2$s dispatched."
+msgstr ""
+
+msgid "Logs"
+msgstr ""
+
+msgid "A/B test results"
+msgstr ""
+
+msgid "Variant"
+msgstr ""
+
+msgid "Winner"
+msgstr ""
+
+msgid "The difference is statistically reliable: variant %s is the winner."
+msgstr ""
+
+msgid "No reliable difference yet — this gap could easily be pure chance."
+msgstr ""
+
+msgid "The sample is still too small for a reliable verdict — let both variants keep running."
+msgstr ""
+
+msgid "Log cleared."
+msgstr ""
+
+msgid "What the plugin does in the background: campaign sends, automation runs and order notifications. Failures always show up here — check this tab first when a message does not arrive."
+msgstr ""
+
+msgid "Tip: enable debug mode in the Settings tab to also record successful sends and skipped runs."
+msgstr ""
+
+msgid "Search log entries"
+msgstr ""
+
+msgid "Search log entries…"
+msgstr ""
+
+msgid "Entry type"
+msgstr ""
+
+msgid "All types"
+msgstr ""
+
+msgid "Entry status"
+msgstr ""
+
+msgid "All statuses"
+msgstr ""
+
+msgid "Success"
+msgstr ""
+
+msgid "Debug"
+msgstr ""
+
+msgid "Clear log"
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Context"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Entries older than 30 days are removed automatically."
+msgstr ""
+
+msgid "No log entries yet"
+msgstr ""
+
+msgid "Background activity will appear here as soon as campaigns, automation rules or notifications run."
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
+msgid "Also record successful sends and skipped runs in the Logs tab."
+msgstr ""
+
+msgid "Useful while diagnosing delivery problems. Leave off during normal use — failures are always logged either way."
+msgstr ""

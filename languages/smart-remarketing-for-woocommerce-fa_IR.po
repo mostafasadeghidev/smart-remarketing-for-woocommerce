@@ -1,0 +1,1554 @@
+# Persian translation for Smart Remarketing for WooCommerce.
+msgid ""
+msgstr ""
+"Project-Id-Version: Smart Remarketing for WooCommerce 5.3.1\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: smart-remarketing-for-woocommerce\n"
+
+msgid "[%s] Weekly customer report"
+msgstr "[%s] گزارش هفتگی مشتریان"
+
+msgid "&laquo; Previous"
+msgstr "&laquo; قبلی"
+
+msgid "%1$s — %2$s"
+msgstr "%1$s — %2$s"
+
+msgid "%1$s items — %2$s"
+msgstr "%1$s قلم — %2$s"
+
+msgid "%s ago"
+msgstr "%s پیش"
+
+msgid "A conversion is counted when a campaign recipient later places a paid order. Pending messages are sent automatically in the background."
+msgstr "تبدیل زمانی شمرده می‌شود که یکی از گیرندگان کمپین بعداً سفارشی پرداخت‌شده ثبت کند. پیام‌های در انتظار به‌صورت خودکار در پس‌زمینه ارسال می‌شوند."
+
+msgid "A special offer from {site_name}"
+msgstr "پیشنهاد ویژه از {site_name}"
+
+msgid "Abandoned carts"
+msgstr "سبدهای رهاشده"
+
+msgid "Account SID"
+msgstr "شناسه حساب (SID)"
+
+msgid "Actions"
+msgstr "عملیات"
+
+msgid "Smart Remarketing for WooCommerce"
+msgstr "ریمارکتینگ هوشمند"
+
+msgid "Smart Remarketing for WooCommerce requires PHP 7.4 or higher."
+msgstr "افزونه ریمارکتینگ هوشمند به PHP نسخه 7.4 یا بالاتر نیاز دارد."
+
+msgid "Smart Remarketing for WooCommerce requires WooCommerce. Please install and activate WooCommerce first."
+msgstr "افزونه ریمارکتینگ هوشمند به ووکامرس نیاز دارد. لطفاً ابتدا ووکامرس را نصب و فعال کنید."
+
+msgid "Amount"
+msgstr "مقدار"
+
+msgid "API key"
+msgstr "کلید API"
+
+msgid "At-risk customers"
+msgstr "مشتریان در خطر ریزش"
+
+msgid "At-risk window (days)"
+msgstr "بازه در خطر ریزش (روز)"
+
+msgid "Auth token"
+msgstr "توکن احراز هویت"
+
+msgid "Campaign"
+msgstr "کمپین"
+
+msgid "Campaign conversions in the last 7 days: %s"
+msgstr "تبدیل‌های کمپین در ۷ روز گذشته: %s"
+
+msgid "Campaign created. Messages are being sent in the background."
+msgstr "کمپین ساخته شد. پیام‌ها در پس‌زمینه در حال ارسال هستند."
+
+msgid "Campaign name"
+msgstr "نام کمپین"
+
+msgid "Campaigns"
+msgstr "کمپین‌ها"
+
+msgid "Campaigns created in the last 7 days: %s"
+msgstr "کمپین‌های ساخته‌شده در ۷ روز گذشته: %s"
+
+msgid "Cart"
+msgstr "سبد خرید"
+
+msgid "Cart items"
+msgstr "اقلام سبد"
+
+msgid "Cart total"
+msgstr "مبلغ سبد"
+
+msgid "Channel"
+msgstr "کانال ارسال"
+
+msgid "Chat on WhatsApp"
+msgstr "گفتگو در واتساپ"
+
+msgid "Code prefix"
+msgstr "پیشوند کد"
+
+msgid "configure a provider in Settings first"
+msgstr "ابتدا در تنظیمات یک سرویس‌دهنده پیکربندی کنید"
+
+msgid "Contacted"
+msgstr "تماس گرفته شد"
+
+msgid "Conversion rate"
+msgstr "نرخ تبدیل"
+
+msgid "Conversions"
+msgstr "تبدیل‌ها"
+
+msgid "Could not save. Please try again."
+msgstr "ذخیره نشد. لطفاً دوباره تلاش کنید."
+
+msgid "Create a personal single-use coupon for every recipient (used by the {coupon} placeholder)"
+msgstr "برای هر گیرنده یک کوپن شخصی یک‌بارمصرف بساز (در جای‌نگهدار {coupon} استفاده می‌شود)"
+
+msgid "Create campaign and start sending"
+msgstr "ساخت کمپین و شروع ارسال"
+
+msgid "Create your first campaign from the Report tab: select users and click \"Send message\"."
+msgstr "اولین کمپین خود را از زبانه گزارش بسازید: کاربران را انتخاب کنید و روی «ارسال پیام» بزنید."
+
+msgid "Custom webhook"
+msgstr "وب‌هوک سفارشی"
+
+msgid "Custom webhook (works with any SMS panel)"
+msgstr "وب‌هوک سفارشی (با هر پنل پیامکی کار می‌کند)"
+
+msgid "Customers whose last purchase is older than this many days are shown as at-risk."
+msgstr "مشتریانی که آخرین خریدشان قدیمی‌تر از این تعداد روز باشد، در خطر ریزش نمایش داده می‌شوند."
+
+msgid "Date"
+msgstr "تاریخ"
+
+msgid "Default country calling code"
+msgstr "پیش‌شماره کشور پیش‌فرض"
+
+msgid "Default message templates"
+msgstr "قالب‌های پیش‌فرض پیام"
+
+msgid "Digits only, without +. Used to convert local numbers starting with 0 into international format for SMS and WhatsApp (e.g. 98, 1, 44, 964)."
+msgstr "فقط رقم، بدون +. برای تبدیل شماره‌های محلی که با ۰ شروع می‌شوند به قالب بین‌المللی برای پیامک و واتساپ (مثلاً 98، 1، 44، 964)."
+
+msgid "Discount type"
+msgstr "نوع تخفیف"
+
+msgid "E-mail"
+msgstr "ایمیل"
+
+msgid "E-mail body"
+msgstr "متن ایمیل"
+
+msgid "E-mail subject"
+msgstr "موضوع ایمیل"
+
+msgid "Edit user"
+msgstr "ویرایش کاربر"
+
+msgid "Everyone in this segment (with current filters)"
+msgstr "همه کاربران این بخش (با فیلترهای فعلی)"
+
+msgid "Expires after (days)"
+msgstr "انقضا پس از (روز)"
+
+msgid "Export CSV"
+msgstr "خروجی CSV"
+
+msgid "Extra headers"
+msgstr "هدرهای اضافی"
+
+msgid "Failed"
+msgstr "ناموفق"
+
+msgid "Filter"
+msgstr "فیلتر"
+
+msgid "First name"
+msgstr "نام"
+
+msgid "Fixed cart discount"
+msgstr "تخفیف ثابت سبد خرید"
+
+msgid "Follow-up"
+msgstr "پیگیری"
+
+msgid "Follow-up status"
+msgstr "وضعیت پیگیری"
+
+msgid "From number"
+msgstr "شماره فرستنده"
+
+msgid "General"
+msgstr "عمومی"
+
+msgid "Hi {first_name}! We miss you at {site_name}. Use code {coupon} for a special discount."
+msgstr "سلام {first_name}! جای شما در {site_name} خالی است. با کد {coupon} از تخفیف ویژه استفاده کنید."
+
+msgid "Hi {first_name},\n\nWe noticed you have not completed a purchase yet. Use the code {coupon} at checkout for a special discount.\n\nSee you soon,\n{site_name}"
+msgstr "سلام {first_name}،\n\nمتوجه شدیم هنوز خریدی انجام نداده‌اید. با کد {coupon} هنگام پرداخت از تخفیف ویژه استفاده کنید.\n\nبه امید دیدار،\n{site_name}"
+
+msgid "ID"
+msgstr "شناسه"
+
+msgid "Invalid e-mail address."
+msgstr "آدرس ایمیل نامعتبر است."
+
+msgid "Kavenegar is not fully configured."
+msgstr "پیکربندی کاوه‌نگار کامل نیست."
+
+msgid "Last login"
+msgstr "آخرین ورود"
+
+msgid "Last name"
+msgstr "نام خانوادگی"
+
+msgid "Last order"
+msgstr "آخرین سفارش"
+
+msgid "Last order (GMT)"
+msgstr "آخرین سفارش (GMT)"
+
+msgid "Leave empty to use the site admin e-mail."
+msgstr "برای استفاده از ایمیل مدیر سایت، خالی بگذارید."
+
+msgid "MeliPayamak is not fully configured."
+msgstr "پیکربندی ملی‌پیامک کامل نیست."
+
+msgid "Message"
+msgstr "متن پیام"
+
+msgid "Messages sent in the last 7 days: %s"
+msgstr "پیام‌های ارسال‌شده در ۷ روز گذشته: %s"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Never purchased"
+msgstr "بدون خرید"
+
+msgid "New"
+msgstr "جدید"
+
+msgid "New campaign"
+msgstr "کمپین جدید"
+
+msgid "Next &raquo;"
+msgstr "بعدی &raquo;"
+
+msgid "No campaigns yet"
+msgstr "هنوز کمپینی وجود ندارد"
+
+msgid "No SMS provider is configured."
+msgstr "هیچ سرویس‌دهنده پیامکی پیکربندی نشده است."
+
+msgid "No SMS provider is configured. Configure one in the Settings tab first."
+msgstr "هیچ سرویس‌دهنده پیامکی پیکربندی نشده است. ابتدا در زبانه تنظیمات یکی را پیکربندی کنید."
+
+msgid "No users found"
+msgstr "هیچ کاربری یافت نشد"
+
+msgid "No users in this segment match the current filters."
+msgstr "هیچ کاربری در این بخش با فیلترهای فعلی مطابقت ندارد."
+
+msgid "Not available"
+msgstr "ثبت نشده"
+
+msgid "Note"
+msgstr "یادداشت"
+
+msgid "Note…"
+msgstr "یادداشت…"
+
+msgid "One header per line as \"Name: value\"."
+msgstr "هر هدر در یک خط به شکل «نام: مقدار»."
+
+msgid "One-time buyers"
+msgstr "خریداران یک‌باره"
+
+msgid "Optional — used in the Campaigns tab"
+msgstr "اختیاری — در زبانه کمپین‌ها استفاده می‌شود"
+
+msgid "Password"
+msgstr "رمز عبور"
+
+msgid "Pending"
+msgstr "در انتظار"
+
+msgid "Percentage discount"
+msgstr "تخفیف درصدی"
+
+msgid "Personal coupon created by Smart Remarketing for WooCommerce (campaign #%d)."
+msgstr "کوپن شخصی ساخته‌شده توسط ریمارکتینگ هوشمند (کمپین #%d)."
+
+msgid "Personal coupons"
+msgstr "کوپن‌های شخصی"
+
+msgid "Phone"
+msgstr "شماره تماس"
+
+msgid "Placeholders: {first_name}, {last_name}, {display_name}, {email}, {phone}, {site_name}, {coupon}"
+msgstr "جای‌نگهدارها: {first_name}، {last_name}، {display_name}، {email}، {phone}، {site_name}، {coupon}"
+
+msgid "Placeholders: {phone}, {message}. JSON is detected and encoded safely."
+msgstr "جای‌نگهدارها: {phone}، {message}. قالب JSON به‌صورت خودکار تشخیص داده و ایمن کدگذاری می‌شود."
+
+msgid "Please select at least one user first."
+msgstr "لطفاً ابتدا حداقل یک کاربر انتخاب کنید."
+
+msgid "Please write a message before creating a campaign."
+msgstr "لطفاً قبل از ساخت کمپین، متن پیام را بنویسید."
+
+msgid "Provider"
+msgstr "سرویس‌دهنده"
+
+msgid "Purchases are counted from completed, processing and on-hold orders in both WooCommerce order storages. Guest purchases matching a registered e-mail also count. Data is cached for up to 15 minutes — use Refresh for the latest numbers."
+msgstr "خریدها بر اساس سفارش‌های تکمیل‌شده، در حال انجام و در انتظار بررسی در هر دو محل ذخیره‌سازی سفارش ووکامرس شمرده می‌شوند. خرید مهمان با ایمیل ثبت‌شده نیز خرید محسوب می‌شود. داده‌ها تا ۱۵ دقیقه کش می‌شوند — برای آخرین اعداد از «بروزرسانی» استفاده کنید."
+
+msgid "Recipients"
+msgstr "گیرندگان"
+
+msgid "Refresh"
+msgstr "بروزرسانی"
+
+msgid "Registered"
+msgstr "تاریخ عضویت"
+
+msgid "Registered from"
+msgstr "عضویت از تاریخ"
+
+msgid "Registered until"
+msgstr "عضویت تا تاریخ"
+
+msgid "Report"
+msgstr "گزارش"
+
+msgid "Request body"
+msgstr "بدنه درخواست"
+
+msgid "Reset filters"
+msgstr "حذف فیلترها"
+
+msgid "Responded"
+msgstr "پاسخ داد"
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "Saved."
+msgstr "ذخیره شد."
+
+msgid "Search by name or e-mail…"
+msgstr "جستجو بر اساس نام یا ایمیل…"
+
+msgid "Search users"
+msgstr "جستجوی کاربران"
+
+msgid "Segment"
+msgstr "بخش"
+
+msgid "Selected users only"
+msgstr "فقط کاربران انتخاب‌شده"
+
+msgid "Send a weekly summary of all segments and campaign results."
+msgstr "ارسال خلاصه هفتگی همه بخش‌ها و نتایج کمپین‌ها."
+
+msgid "Send message"
+msgstr "ارسال پیام"
+
+msgid "Sender number"
+msgstr "شماره فرستنده"
+
+msgid "Sent"
+msgstr "ارسال‌شده"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Showing %1$s–%2$s of %3$s users"
+msgstr "نمایش %1$s تا %2$s از %3$s کاربر"
+
+msgid "SMS"
+msgstr "پیامک"
+
+msgid "SMS provider"
+msgstr "سرویس‌دهنده پیامک"
+
+msgid "SMS template"
+msgstr "قالب پیامک"
+
+msgid "The campaign could not be created. Please try again."
+msgstr "کمپین ساخته نشد. لطفاً دوباره تلاش کنید."
+
+msgid "The custom webhook works with any SMS panel in any country — set the URL and request body your panel expects."
+msgstr "وب‌هوک سفارشی با هر پنل پیامکی در هر کشوری کار می‌کند — آدرس و بدنه درخواستی که پنل شما انتظار دارد را تنظیم کنید."
+
+msgid "The SMS provider rejected the message."
+msgstr "سرویس‌دهنده پیامک، پیام را رد کرد."
+
+msgid "The SMS provider returned HTTP %d."
+msgstr "سرویس‌دهنده پیامک کد HTTP %d را برگرداند."
+
+msgid "The user has no phone number."
+msgstr "کاربر شماره تماسی ندارد."
+
+msgid "The webhook URL is not configured."
+msgstr "آدرس وب‌هوک پیکربندی نشده است."
+
+msgid "This segment is currently empty."
+msgstr "این بخش در حال حاضر خالی است."
+
+msgid "Twilio is not fully configured."
+msgstr "پیکربندی Twilio کامل نیست."
+
+msgid "User no longer exists."
+msgstr "کاربر دیگر وجود ندارد."
+
+msgid "Username"
+msgstr "نام کاربری"
+
+msgid "View campaigns"
+msgstr "مشاهده کمپین‌ها"
+
+msgid "Webhook URL"
+msgstr "آدرس وب‌هوک"
+
+msgid "Weekly customer report"
+msgstr "گزارش هفتگی مشتریان"
+
+msgid "Weekly e-mail digest"
+msgstr "خلاصه ایمیلی هفتگی"
+
+msgid "With personal coupons"
+msgstr "با کوپن شخصی"
+
+msgid "wp_mail() failed. Check your site e-mail configuration."
+msgstr "تابع wp_mail() ناموفق بود. پیکربندی ایمیل سایت خود را بررسی کنید."
+
+msgid "You do not have permission to access this page."
+msgstr "شما مجوز دسترسی به این صفحه را ندارید."
+
+msgid "Automatic — use an installed SMS plugin when available"
+msgstr "خودکار — استفاده از افزونه پیامک نصب‌شده در صورت وجود"
+
+msgid "If no provider is selected, the first detected SMS plugin is used automatically."
+msgstr "اگر سرویس‌دهنده‌ای انتخاب نشود، اولین افزونه پیامک شناسایی‌شده به‌صورت خودکار استفاده می‌شود."
+
+msgid "WP SMS plugin (installed)"
+msgstr "افزونه WP SMS (نصب‌شده)"
+
+msgid "PersianWooCommerce SMS plugin (installed)"
+msgstr "افزونه وو اس‌ام‌اس (نصب‌شده)"
+
+msgid "Digits plugin (installed)"
+msgstr "افزونه دیجیتس (نصب‌شده)"
+
+msgid "The WP SMS plugin is not active."
+msgstr "افزونه WP SMS فعال نیست."
+
+msgid "The installed SMS plugin could not send the message."
+msgstr "افزونه پیامک نصب‌شده نتوانست پیام را ارسال کند."
+
+msgid "The installed SMS plugin does not expose a compatible sending function."
+msgstr "افزونه پیامک نصب‌شده تابع ارسال سازگاری در اختیار نمی‌گذارد."
+
+msgid "Country-based routing"
+msgstr "مسیریابی بر اساس کشور"
+
+msgid "Send different countries through different providers — for example Iranian numbers through a local panel and everything else through Twilio."
+msgstr "کشورهای مختلف را از سرویس‌دهنده‌های مختلف ارسال کنید — مثلاً شماره‌های ایران از پنل داخلی و بقیه از Twilio."
+
+msgid "One rule per line as \"country code = provider ID\", e.g. 98=kavenegar or 1=twilio. Longer prefixes win. Numbers that match no rule use the default provider above."
+msgstr "هر قانون در یک خط به شکل «پیش‌شماره کشور = شناسه سرویس‌دهنده»، مثلاً 98=kavenegar یا 1=twilio. پیشوند طولانی‌تر اولویت دارد. شماره‌هایی که با هیچ قانونی مطابقت ندارند از سرویس‌دهنده پیش‌فرض بالا استفاده می‌کنند."
+
+msgid "Available provider IDs: %s"
+msgstr "شناسه‌های سرویس‌دهنده موجود: %s"
+
+msgid "Data removal"
+msgstr "حذف داده‌ها"
+
+msgid "Remove all plugin data (campaigns, logs, settings and tables) when the plugin is deleted."
+msgstr "حذف همه داده‌های افزونه (کمپین‌ها، گزارش‌ها، تنظیمات و جداول) هنگام حذف افزونه."
+
+msgid "Leave disabled to keep your data safe across reinstalls and updates. Updates never remove data either way."
+msgstr "برای حفظ داده‌ها هنگام نصب مجدد و به‌روزرسانی، غیرفعال بگذارید. به‌روزرسانی‌ها در هر صورت هیچ داده‌ای را حذف نمی‌کنند."
+
+msgid "%1$s sent — last: %2$s"
+msgstr "%1$s ارسال — آخرین: %2$s"
+
+msgid "A user will not receive this rule again within this many days."
+msgstr "هر کاربر تا این تعداد روز دوباره این قانون را دریافت نمی‌کند."
+
+msgid "A/B test — send a second variant to half of the recipients"
+msgstr "تست A/B — ارسال نسخه دوم به نیمی از گیرندگان"
+
+msgid "Add a rule below — it will run automatically every hour."
+msgstr "در پایین یک قانون اضافه کنید — هر ساعت به‌صورت خودکار اجرا می‌شود."
+
+msgid "Add rule"
+msgstr "افزودن قانون"
+
+msgid "At risk"
+msgstr "در خطر ریزش"
+
+msgid "Auto: %s"
+msgstr "خودکار: %s"
+
+msgid "Automation"
+msgstr "اتوماسیون"
+
+msgid "Bought product ID"
+msgstr "شناسه محصول خریداری‌شده"
+
+msgid "Champions"
+msgstr "قهرمانان"
+
+msgid "Cooldown (days)"
+msgstr "فاصله تکرار (روز)"
+
+msgid "Create a bot with @BotFather and paste the token here. Users need a Telegram chat ID stored in the telegram_chat_id user meta (or use the advanced_reports_telegram_chat_id_key filter)."
+msgstr "با @BotFather یک ربات بسازید و توکن را اینجا وارد کنید. کاربران باید شناسه چت تلگرام در متای telegram_chat_id داشته باشند (یا از فیلتر advanced_reports_telegram_chat_id_key استفاده کنید)."
+
+msgid "Daily history of segment sizes. Data is recorded once per day."
+msgstr "تاریخچه روزانه اندازه بخش‌ها. داده‌ها روزی یک بار ثبت می‌شوند."
+
+msgid "Days after registration"
+msgstr "روز پس از ثبت‌نام"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Edit rule"
+msgstr "ویرایش قانون"
+
+msgid "Enabled"
+msgstr "فعال"
+
+msgid "Every hour, users entering this segment receive the message automatically."
+msgstr "هر ساعت، کاربرانی که وارد بخش موردنظر می‌شوند به‌صورت خودکار پیام را دریافت می‌کنند."
+
+msgid "Exclude product ID"
+msgstr "شناسه محصول مستثنا"
+
+msgid "Hibernating"
+msgstr "خواب‌رفته"
+
+msgid "Invalid unsubscribe link."
+msgstr "لینک لغو اشتراک نامعتبر است."
+
+msgid "Leave empty to send immediately."
+msgstr "برای ارسال فوری خالی بگذارید."
+
+msgid "Loyal customers"
+msgstr "مشتریان وفادار"
+
+msgid "Message (variant B)"
+msgstr "متن پیام (نسخه B)"
+
+msgid "Messages"
+msgstr "پیام‌ها"
+
+msgid "No automation rules yet"
+msgstr "هنوز قانون اتوماسیونی وجود ندارد"
+
+msgid "No trend data yet. Counts are recorded daily — check back tomorrow."
+msgstr "هنوز داده روندی وجود ندارد. آمار روزانه ثبت می‌شود — فردا دوباره سر بزنید."
+
+msgid "Orders"
+msgstr "سفارش‌ها"
+
+msgid "Product targeting"
+msgstr "هدف‌گیری محصول"
+
+msgid "Promising"
+msgstr "امیدبخش"
+
+msgid "Regular"
+msgstr "عادی"
+
+msgid "Revenue"
+msgstr "درآمد"
+
+msgid "RFM analysis"
+msgstr "تحلیل RFM"
+
+msgid "RFM data requires WooCommerce analytics lookup tables and at least one paid order."
+msgstr "داده RFM به جداول تحلیلی ووکامرس و حداقل یک سفارش پرداخت‌شده نیاز دارد."
+
+msgid "RFM segment"
+msgstr "بخش RFM"
+
+msgid "Rule deleted."
+msgstr "قانون حذف شد."
+
+msgid "Rule name"
+msgstr "نام قانون"
+
+msgid "Rule saved."
+msgstr "قانون ذخیره شد."
+
+msgid "Runs"
+msgstr "اجراها"
+
+msgid "Save rule"
+msgstr "ذخیره قانون"
+
+msgid "Schedule (optional)"
+msgstr "زمان‌بندی (اختیاری)"
+
+msgid "Send a test to me"
+msgstr "ارسال آزمایشی به من"
+
+msgid "Telegram"
+msgstr "تلگرام"
+
+msgid "Telegram bot token"
+msgstr "توکن ربات تلگرام"
+
+msgid "Telegram is not configured."
+msgstr "تلگرام پیکربندی نشده است."
+
+msgid "Test message sent. Check your inbox or phone."
+msgstr "پیام آزمایشی ارسال شد. صندوق ایمیل یا گوشی خود را بررسی کنید."
+
+msgid "The user has no Telegram chat ID."
+msgstr "کاربر شناسه چت تلگرام ندارد."
+
+msgid "The user has unsubscribed."
+msgstr "کاربر لغو اشتراک کرده است."
+
+msgid "Top customers by total spend (paid orders)."
+msgstr "برترین مشتریان بر اساس مجموع خرید (سفارش‌های پرداخت‌شده)."
+
+msgid "Total spent"
+msgstr "مجموع خرید"
+
+msgid "Trends"
+msgstr "روندها"
+
+msgid "Trigger segment"
+msgstr "بخش هدف"
+
+msgid "Unsubscribe from these e-mails"
+msgstr "لغو اشتراک این ایمیل‌ها"
+
+msgid "You have been unsubscribed and will not receive further messages from this shop."
+msgstr "اشتراک شما لغو شد و دیگر پیامی از این فروشگاه دریافت نخواهید کرد."
+
+msgid "Filter by follow-up"
+msgstr "فیلتر بر اساس پیگیری"
+
+msgid "All users"
+msgstr "همه کاربران"
+
+msgid "No answer"
+msgstr "پاسخ نداد"
+
+msgid "All follow-ups"
+msgstr "همه پیگیری‌شده‌ها"
+
+msgid "Due today"
+msgstr "پیگیری امروز"
+
+msgid "Follow-up filter active — showing matching users from all segments."
+msgstr "فیلتر پیگیری فعال است — کاربران منطبق از همه بخش‌ها نمایش داده می‌شوند."
+
+msgid "Purchased"
+msgstr "خرید کرد"
+
+msgid "Next follow-up"
+msgstr "پیگیری بعدی"
+
+msgid "Status since %s"
+msgstr "وضعیت از %s"
+
+msgid "Follow-ups due today"
+msgstr "پیگیری‌های امروز"
+
+msgid "All channels"
+msgstr "همه کانال‌ها"
+
+msgid "All endpoints require the manage_woocommerce capability. Use an Application Password for external access."
+msgstr "همه endpointها به سطح دسترسی manage_woocommerce نیاز دارند. برای دسترسی بیرونی از Application Password استفاده کنید."
+
+msgid "All RFM segments"
+msgstr "همه بخش‌های RFM"
+
+msgid "Available filters for developers:"
+msgstr "فیلترهای موجود برای توسعه‌دهندگان:"
+
+msgid "Candidate Digits send-function names."
+msgstr "نام توابع کاندید ارسال دیجیتس."
+
+msgid "Cart untouched for (hours)"
+msgstr "سبد دست‌نخورده به مدت (ساعت)"
+
+msgid "Cron events"
+msgstr "رویدادهای کرون"
+
+msgid "Database tables"
+msgstr "جداول دیتابیس"
+
+msgid "Developer guide"
+msgstr "راهنمای توسعه‌دهنده"
+
+msgid "E-mail address, phone number, or Telegram chat ID."
+msgstr "آدرس ایمیل، شماره تلفن یا شناسه چت تلگرام."
+
+msgid "For \"Never purchased\": days since registration. For \"Inactive users\": days since last login."
+msgstr "برای «بدون خرید»: روزهای گذشته از ثبت‌نام. برای «کاربران غیرفعال»: روزهای گذشته از آخرین ورود."
+
+msgid "Guide"
+msgstr "راهنما"
+
+msgid "Highest spend"
+msgstr "بیشترین خرید"
+
+msgid "Inactive users (no login)"
+msgstr "کاربران غیرفعال (بدون ورود)"
+
+msgid "Leave empty to send it to yourself."
+msgstr "برای ارسال به خودتان خالی بگذارید."
+
+msgid "Maximum customers analyzed in the RFM tab."
+msgstr "حداکثر مشتریان تحلیل‌شده در تب RFM."
+
+msgid "Maximum recipients per campaign."
+msgstr "حداکثر گیرندگان هر کمپین."
+
+msgid "Maximum users messaged per automation run."
+msgstr "حداکثر کاربران پیام‌گیرنده در هر اجرای اتوماسیون."
+
+msgid "Message placeholders"
+msgstr "جای‌نگهدارهای پیام"
+
+msgid "Message placeholders are replaced per recipient when sending."
+msgstr "جای‌نگهدارهای پیام هنگام ارسال برای هر گیرنده جایگزین می‌شوند."
+
+msgid "Minimum orders"
+msgstr "حداقل سفارش"
+
+msgid "Most orders"
+msgstr "بیشترین سفارش"
+
+msgid "Most recent"
+msgstr "جدیدترین خرید"
+
+msgid "Only applies to the abandoned-cart trigger. 0 disables the wait."
+msgstr "فقط برای تریگر سبد رهاشده اعمال می‌شود. صفر یعنی بدون انتظار."
+
+msgid "Order statuses that count as a purchase."
+msgstr "وضعیت‌های سفارشی که خرید محسوب می‌شوند."
+
+msgid "Process the send queue now."
+msgstr "پردازش فوری صف ارسال."
+
+msgid "Recipient"
+msgstr "گیرنده"
+
+msgid "Records daily segment counts."
+msgstr "ثبت روزانه آمار بخش‌ها."
+
+msgid "Register custom SMS providers."
+msgstr "ثبت سرویس‌دهنده‌های پیامک سفارشی."
+
+msgid "REST API"
+msgstr "REST API"
+
+msgid "Run automation rules now."
+msgstr "اجرای فوری قوانین اتوماسیون."
+
+msgid "Runs automation rules every hour."
+msgstr "قوانین اتوماسیون را هر ساعت اجرا می‌کند."
+
+msgid "Search campaigns…"
+msgstr "جستجوی کمپین‌ها…"
+
+msgid "Segment cache lifetime in seconds."
+msgstr "مدت اعتبار کش بخش‌ها به ثانیه."
+
+msgid "Segment counts."
+msgstr "آمار بخش‌ها."
+
+msgid "Send a test message"
+msgstr "ارسال پیام آزمایشی"
+
+msgid "Sends queued messages in batches."
+msgstr "پیام‌های در صف را دسته‌ای ارسال می‌کند."
+
+msgid "Sends the weekly digest."
+msgstr "خلاصه هفتگی را ارسال می‌کند."
+
+msgid "Sort by"
+msgstr "مرتب‌سازی بر اساس"
+
+msgid "Telegram bots cannot start a conversation: the user must press Start on your bot first. Store each user's chat ID in the telegram_chat_id user meta."
+msgstr "ربات‌های تلگرام نمی‌توانند گفتگو را شروع کنند: کاربر باید ابتدا Start ربات شما را بزند. شناسه چت هر کاربر را در متای telegram_chat_id ذخیره کنید."
+
+msgid "Updates never delete data. Uninstall removes data only when enabled in the settings."
+msgstr "به‌روزرسانی‌ها هرگز داده‌ای حذف نمی‌کنند. حذف افزونه فقط در صورت فعال بودن گزینه در تنظیمات داده‌ها را پاک می‌کند."
+
+msgid "User meta key holding the Telegram chat ID."
+msgstr "کلید متای کاربر که شناسه چت تلگرام را نگه می‌دارد."
+
+msgid "User meta keys checked for a phone number."
+msgstr "کلیدهای متای بررسی‌شده برای شماره تلفن."
+
+msgid "WP-CLI"
+msgstr "WP-CLI"
+
+msgid "Who receives it?"
+msgstr "چه کسانی دریافت می‌کنند؟"
+
+msgid "Timing and repetition"
+msgstr "زمان‌بندی و تکرار"
+
+msgid "The message"
+msgstr "پیام"
+
+msgid "Days since last login"
+msgstr "روز از آخرین ورود"
+
+msgid "Registered users who have never purchased. The message is sent once the account is older than the days below."
+msgstr "کاربران عضوشده‌ای که هرگز خرید نکرده‌اند. پیام وقتی ارسال می‌شود که از عضویت، به اندازه روزهای زیر گذشته باشد."
+
+msgid "Logged-in users with products left in their cart. The message is sent once the cart has been untouched for the hours below."
+msgstr "کاربران لاگین‌کرده‌ای که محصول در سبدشان مانده است. پیام وقتی ارسال می‌شود که سبد به اندازه ساعت‌های زیر دست‌نخورده مانده باشد."
+
+msgid "Customers who bought exactly once. Repetition is controlled only by the cooldown."
+msgstr "مشتریانی که دقیقاً یک بار خریده‌اند. تکرار فقط با «فاصله تکرار» کنترل می‌شود."
+
+msgid "Customers whose last purchase is older than the at-risk window in the Settings tab."
+msgstr "مشتریانی که آخرین خریدشان قدیمی‌تر از «بازه در خطر ریزش» در تب تنظیمات است."
+
+msgid "Users who have not logged in for the number of days below."
+msgstr "کاربرانی که به اندازه روزهای زیر وارد سایت نشده‌اند."
+
+msgid "How do automation rules work?"
+msgstr "قوانین اتوماسیون چطور کار می‌کنند؟"
+
+msgid "Rules run automatically every hour and message the users who match the trigger at that moment."
+msgstr "قوانین هر ساعت خودکار اجرا می‌شوند و به کاربرانی پیام می‌دهند که در آن لحظه با شرایط قانون مطابقت دارند."
+
+msgid "Each user receives a rule at most once per cooldown window. Use a very large cooldown to send it only once ever."
+msgstr "هر کاربر هر قانون را حداکثر یک بار در «فاصله تکرار» دریافت می‌کند. برای ارسال فقط یک بار در عمر، فاصله را خیلی بزرگ بگذارید."
+
+msgid "Unsubscribed users are always skipped. Results appear in the Campaigns tab with the \"Auto:\" prefix."
+msgstr "کاربران لغو اشتراک همیشه کنار گذاشته می‌شوند. نتایج در تب کمپین‌ها با پیشوند «خودکار:» نمایش داده می‌شود."
+
+msgid "Quick recipes"
+msgstr "دستور پخت‌های سریع"
+
+msgid "Welcome coupon"
+msgstr "کوپن خوش‌آمد"
+
+msgid "Never purchased + 7 days + a personal coupon"
+msgstr "بدون خرید + ۷ روز + کوپن شخصی"
+
+msgid "Cart reminder"
+msgstr "یادآوری سبد خرید"
+
+msgid "Abandoned cart + 24 hours untouched"
+msgstr "سبد رهاشده + ۲۴ ساعت دست‌نخورده"
+
+msgid "Win-back"
+msgstr "بازگرداندن مشتری"
+
+msgid "At-risk customers + a personal coupon"
+msgstr "مشتریان در خطر ریزش + کوپن شخصی"
+
+msgid "Tip: to try it out, create a rule with \"Never purchased\", 0 days and cooldown 1 — then check the Campaigns tab after the next hourly run."
+msgstr "نکته: برای امتحان، قانونی با «بدون خرید»، ۰ روز و فاصله ۱ بسازید — بعد از اجرای ساعتی بعدی، تب کمپین‌ها را ببینید."
+
+msgid "🛒 {status} — order #{order_number}\n⏰ {order_date} {order_time}\n👤 {customer_name} — {customer_phone}\n📦 Items:\n{products}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+msgstr "🛒 {status} — سفارش #{order_number}\n⏰ {order_date} {order_time}\n👤 {customer_name} — {customer_phone}\n📦 اقلام:\n{products}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+
+msgid "Notifications"
+msgstr "اطلاع‌رسانی"
+
+msgid "Send Telegram messages to any group, channel or private chat the moment orders are placed or change status."
+msgstr "همان لحظه ثبت یا تغییر وضعیت سفارش، پیام تلگرامی به هر گروه، کانال یا چت خصوصی دلخواه ارسال کنید."
+
+msgid "New order placed (any payment state)"
+msgstr "ثبت سفارش جدید (فارغ از وضعیت پرداخت)"
+
+msgid "Destination"
+msgstr "مقصد"
+
+msgid "Destination chat ID"
+msgstr "شناسه چت مقصد"
+
+msgid "Numeric Telegram chat ID (groups and channels start with -100) or a public channel @username."
+msgstr "شناسه عددی چت تلگرام (گروه‌ها و کانال‌ها با ‎-100 شروع می‌شوند) یا @username کانال عمومی."
+
+msgid "Add the bot to your group (as a member) or channel (as an administrator), then get the chat ID with a helper bot such as @RawDataBot — or just send a test below."
+msgstr "ربات را به گروه (به‌عنوان عضو) یا کانال (به‌عنوان ادمین) اضافه کنید، سپس شناسه چت را با ربات کمکی مثل @RawDataBot بگیرید — یا همین‌جا یک تست بفرستید."
+
+msgid "Order events"
+msgstr "رویدادهای سفارش"
+
+msgid "Events"
+msgstr "رویدادها"
+
+msgid "Message template"
+msgstr "قالب پیام"
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {payment_method}, {shipping_method}, {order_url}, {customer_note}"
+msgstr "جای‌نگهدارهای سفارش: {order_number}، {order_id}، {order_date}، {order_time}، {status}، {customer_name}، {customer_phone}، {customer_email}، {products}، {total}، {payment_method}، {shipping_method}، {order_url}، {customer_note}"
+
+msgid "Add notification"
+msgstr "افزودن اطلاع‌رسانی"
+
+msgid "Edit notification"
+msgstr "ویرایش اطلاع‌رسانی"
+
+msgid "Save notification"
+msgstr "ذخیره اطلاع‌رسانی"
+
+msgid "Notification saved."
+msgstr "اطلاع‌رسانی ذخیره شد."
+
+msgid "Notification deleted."
+msgstr "اطلاع‌رسانی حذف شد."
+
+msgid "No notification rules yet"
+msgstr "هنوز قانون اطلاع‌رسانی وجود ندارد"
+
+msgid "Add a rule below — messages are sent the moment a matching order event happens."
+msgstr "در پایین یک قانون اضافه کنید — پیام‌ها همان لحظه وقوع رویداد سفارش ارسال می‌شوند."
+
+msgid "Send test to this chat"
+msgstr "ارسال تست به این چت"
+
+msgid "Please select at least one order event."
+msgstr "لطفاً حداقل یک رویداد سفارش انتخاب کنید."
+
+msgid "Telegram is not configured yet — set the bot token in the Settings tab first."
+msgstr "تلگرام هنوز پیکربندی نشده است — ابتدا توکن ربات را در تب تنظیمات وارد کنید."
+
+msgid "How do order notifications work?"
+msgstr "اطلاع‌رسانی سفارش‌ها چطور کار می‌کند؟"
+
+msgid "Messages are sent instantly on the order event — \"New order placed\" fires the moment the order is created, before any payment."
+msgstr "پیام‌ها بلافاصله با وقوع رویداد ارسال می‌شوند — «ثبت سفارش جدید» همان لحظه ساخته شدن سفارش و قبل از هر پرداختی فعال می‌شود."
+
+msgid "Each rule sends only to its own chat ID — nothing is ever broadcast anywhere else."
+msgstr "هر قانون فقط به شناسه چت خودش ارسال می‌کند — هیچ پیامی هرگز جای دیگری نمی‌رود."
+
+msgid "The bot must be an administrator of a channel to post in it; for groups, being a member is enough."
+msgstr "برای ارسال در کانال، ربات باید ادمین کانال باشد؛ برای گروه، عضو بودن کافی است."
+
+msgid "Sending is non-blocking, so the customer checkout is never slowed down."
+msgstr "ارسال غیرمسدودکننده است، بنابراین پرداخت مشتری هرگز کند نمی‌شود."
+
+msgid "Billing e-mail address."
+msgstr "آدرس ایمیل صورتحساب."
+
+msgid "Billing first and last name of the customer."
+msgstr "نام و نام خانوادگی صورتحساب مشتری."
+
+msgid "Billing phone number."
+msgstr "شماره تلفن صورتحساب."
+
+msgid "Chat on Telegram"
+msgstr "گفتگو در تلگرام"
+
+msgid "Connected successfully — bot @%s is ready."
+msgstr "اتصال موفق — ربات @%s آماده است."
+
+msgid "Could not connect to the Telegram API (HTTP %d). Check the token — and if Telegram is blocked on this server, set a relay URL below."
+msgstr "اتصال به API تلگرام ممکن نشد (HTTP %d). توکن را بررسی کنید — و اگر تلگرام روی این سرور مسدود است، آدرس رله را در پایین تنظیم کنید."
+
+msgid "Current order status name."
+msgstr "نام وضعیت فعلی سفارش."
+
+msgid "Date the order was placed (site date format)."
+msgstr "تاریخ ثبت سفارش (با قالب تاریخ سایت)."
+
+msgid "Direct link to the order edit screen in the admin."
+msgstr "لینک مستقیم صفحه ویرایش سفارش در پیشخوان."
+
+msgid "Install a WooCommerce SMS plugin (such as WP SMS or PersianWooCommerce SMS) and it will appear in this list automatically — its existing gateway settings are reused with no extra setup."
+msgstr "اگر افزونه پیامک ووکامرس (مثل WP SMS یا وو اس‌ام‌اس) نصب کنید، خودکار در این لیست ظاهر می‌شود — تنظیمات درگاه موجودش بدون هیچ پیکربندی اضافه استفاده می‌شود."
+
+msgid "Internal database ID of the order."
+msgstr "شناسه داخلی سفارش در دیتابیس."
+
+msgid "IPPanel is not fully configured."
+msgstr "پیکربندی IPPanel کامل نیست."
+
+msgid "Last order from"
+msgstr "آخرین سفارش از تاریخ"
+
+msgid "Last order until"
+msgstr "آخرین سفارش تا تاریخ"
+
+msgid "Leave empty to use the official API. If api.telegram.org is blocked on your server, enter the address of a relay you control (for example a Cloudflare Worker) that forwards requests to it."
+msgstr "برای استفاده از API رسمی خالی بگذارید. اگر api.telegram.org روی سرور شما مسدود است، آدرس رله‌ای که خودتان کنترل می‌کنید (مثلاً یک Cloudflare Worker) و درخواست‌ها را فوروارد می‌کند وارد کنید."
+
+msgid "List of ordered items with quantities, one per line."
+msgstr "لیست اقلام سفارش با تعداد، هر کدام در یک خط."
+
+msgid "Note the customer left at checkout."
+msgstr "یادداشتی که مشتری هنگام پرداخت نوشته است."
+
+msgid "Order number as shown to the customer."
+msgstr "شماره سفارش همان‌طور که به مشتری نمایش داده می‌شود."
+
+msgid "Order total including the currency symbol."
+msgstr "مبلغ کل سفارش همراه نماد ارز."
+
+msgid "Payment gateway title."
+msgstr "عنوان درگاه پرداخت."
+
+msgid "Placeholder guide"
+msgstr "راهنمای جای‌نگهدارها"
+
+msgid "Shipping method title."
+msgstr "عنوان روش ارسال."
+
+msgid "Telegram API relay URL"
+msgstr "آدرس رله API تلگرام"
+
+msgid "Test connection"
+msgstr "تست اتصال"
+
+msgid "The custom webhook works with any SMS panel in any country — set the URL and request body your panel expects. Panels such as IranPayamak connect this way too."
+msgstr "وب‌هوک سفارشی با هر پنل پیامکی در هر کشوری کار می‌کند — آدرس و بدنه درخواستی که پنل شما انتظار دارد را تنظیم کنید. پنل‌هایی مثل ایران‌پیامک هم از همین راه وصل می‌شوند."
+
+msgid "The test could not be sent — check the configuration details and try again."
+msgstr "ارسال تست ممکن نشد — جزئیات پیکربندی را بررسی و دوباره تلاش کنید."
+
+msgid "Time the order was placed (site time format)."
+msgstr "ساعت ثبت سفارش (با قالب ساعت سایت)."
+
+
+msgid "Add your own gateway with a few lines in a small plugin or your theme functions.php — the new provider ID then appears in the settings and can be used in country-routing rules:"
+msgstr "با چند خط کد در یک افزونه کوچک یا functions.php قالب، درگاه خودتان را اضافه کنید — شناسه سرویس‌دهنده جدید در تنظیمات ظاهر می‌شود و در قوانین مسیریابی کشوری هم قابل استفاده است:"
+
+msgid "Admin page controller (all tabs)."
+msgstr "کنترلر صفحه مدیریت (همه تب‌ها)."
+
+msgid "Architecture"
+msgstr "معماری"
+
+msgid "Automation rules and the hourly runner."
+msgstr "قوانین اتوماسیون و اجراکننده ساعتی."
+
+msgid "Batched CSV exports."
+msgstr "خروجی‌های CSV دسته‌ای."
+
+msgid "Campaigns, A/B split, scheduling, conversion and revenue tracking."
+msgstr "کمپین‌ها، تقسیم A/B، زمان‌بندی، ردیابی تبدیل و درآمد."
+
+msgid "Channels (e-mail / SMS / Telegram), providers, routing, send queue."
+msgstr "کانال‌ها (ایمیل / پیامک / تلگرام)، سرویس‌دهنده‌ها، مسیریابی، صف ارسال."
+
+msgid "Copy the Worker address (it looks like https://my-relay.your-name.workers.dev)."
+msgstr "آدرس Worker را کپی کنید (شبیه https://my-relay.your-name.workers.dev است)."
+
+msgid "Create a free account at workers.cloudflare.com and add a new Worker."
+msgstr "در workers.cloudflare.com یک حساب رایگان بسازید و یک Worker جدید اضافه کنید."
+
+msgid "Data storage"
+msgstr "ذخیره‌سازی داده‌ها"
+
+msgid "Every campaign e-mail carries a tokenized unsubscribe link. A valid click sets the _advanced_reports_optout user meta, and opted-out users are excluded from all campaigns and automation rules."
+msgstr "هر ایمیل کمپین یک لینک لغو اشتراک با توکن امن دارد. کلیک معتبر، متای _advanced_reports_optout را ثبت می‌کند و کاربران لغوکرده از همه کمپین‌ها و قوانین اتوماسیون حذف می‌شوند."
+
+msgid "If your server cannot reach api.telegram.org (the connection test fails with a network error), route the plugin through a free relay you control. It takes about five minutes:"
+msgstr "اگر سرور شما به api.telegram.org دسترسی ندارد (تست اتصال با خطای شبکه شکست می‌خورد)، افزونه را از یک رله رایگان که خودتان کنترل می‌کنید عبور دهید. حدود پنج دقیقه کار دارد:"
+
+msgid "Instant Telegram order notifications."
+msgstr "اطلاع‌رسانی لحظه‌ای سفارش‌ها در تلگرام."
+
+msgid "Main class: hook wiring, dashboard widget, digest, unsubscribe."
+msgstr "کلاس اصلی: اتصال هوک‌ها، ویجت پیشخوان، گزارش هفتگی، لغو اشتراک."
+
+msgid "Paste that address into \"Telegram API relay URL\" in the Settings tab and click \"Test connection\"."
+msgstr "آن آدرس را در «آدرس رله API تلگرام» در تب تنظیمات بگذارید و «تست اتصال» را بزنید."
+
+msgid "Personal single-use coupon generation."
+msgstr "تولید کوپن شخصی یک‌بارمصرف."
+
+msgid "Registering a custom SMS provider"
+msgstr "ثبت سرویس‌دهنده پیامک سفارشی"
+
+msgid "Replace the Worker code with the snippet below and click Deploy."
+msgstr "کد Worker را با قطعه‌کد زیر جایگزین کنید و Deploy را بزنید."
+
+msgid "Responsibility"
+msgstr "مسئولیت"
+
+msgid "REST routes and WP-CLI commands."
+msgstr "مسیرهای REST و دستورات WP-CLI."
+
+msgid "Segment queries for both order storages, RFM, trends."
+msgstr "کوئری‌های سگمنت برای هر دو محل ذخیره سفارش، RFM، روندها."
+
+msgid "Settings storage and sanitization."
+msgstr "ذخیره و پاک‌سازی تنظیمات."
+
+msgid "Shipped locales: Persian (fa_IR), Kurdish Sorani (ckb) and Kurdish Kurmanji (kmr). Edit the .po files in the languages folder and rebuild the binary catalogs with the build-mo.ps1 script."
+msgstr "زبان‌های همراه: فارسی (fa_IR)، کردی سورانی (ckb) و کردی کرمانجی (kmr). فایل‌های .po را در پوشه languages ویرایش کنید و کاتالوگ‌های باینری را با اسکریپت build-mo.ps1 دوباره بسازید."
+
+msgid "Telegram relay setup (for blocked hosts)"
+msgstr "راه‌اندازی رله تلگرام (برای هاست‌های مسدودشده)"
+
+msgid "The relay simply forwards requests to Telegram — your bot token travels through it, so keep the Worker address private."
+msgstr "رله فقط درخواست‌ها را به تلگرام فوروارد می‌کند — توکن ربات شما از آن عبور می‌کند، پس آدرس Worker را خصوصی نگه دارید."
+
+msgid "Translations"
+msgstr "ترجمه‌ها"
+
+msgid "Two custom tables hold campaigns and their recipients. Options store settings, automation rules, notification rules and trend history. Follow-up data lives in user meta."
+msgstr "دو جدول اختصاصی، کمپین‌ها و گیرندگانشان را نگه می‌دارند. تنظیمات، قوانین اتوماسیون، قوانین اطلاع‌رسانی و تاریخچه روند در options ذخیره می‌شوند. داده‌های پیگیری در متای کاربر است."
+
+msgid "Unsubscribe links"
+msgstr "لینک‌های لغو اشتراک"
+
+
+msgid "💸 Coupon: %1$s — discount: %2$s"
+msgstr "💸 کد تخفیف: %1$s — تخفیف: %2$s"
+
+msgid "Any orders"
+msgstr "همه سفارش‌ها"
+
+msgid "Any source"
+msgstr "همه منابع"
+
+msgid "API"
+msgstr "API"
+
+msgid "Coupon codes used on the order."
+msgstr "کدهای تخفیف استفاده‌شده در سفارش."
+
+msgid "Coupon condition"
+msgstr "وضعیت کد تخفیف"
+
+msgid "Created manually by an administrator"
+msgstr "ثبت دستی توسط مدیر"
+
+msgid "How the order was created (website, manual, API)."
+msgstr "نحوه ثبت سفارش (سایت، دستی، API)."
+
+msgid "Manual (administrator)"
+msgstr "دستی (مدیر)"
+
+msgid "Only orders with a coupon"
+msgstr "فقط سفارش‌های دارای کد تخفیف"
+
+msgid "Only orders without a coupon"
+msgstr "فقط سفارش‌های بدون کد تخفیف"
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {subtotal}, {discount}, {coupon_codes}, {coupon_line}, {created_via}, {payment_method}, {shipping_method}, {order_url}, {customer_note}"
+msgstr "جای‌نگهدارهای سفارش: {order_number}، {order_id}، {order_date}، {order_time}، {status}، {customer_name}، {customer_phone}، {customer_email}، {products}، {total}، {subtotal}، {discount}، {coupon_codes}، {coupon_line}، {created_via}، {payment_method}، {shipping_method}، {order_url}، {customer_note}"
+
+msgid "Order source"
+msgstr "منبع سفارش"
+
+msgid "Order subtotal before discounts."
+msgstr "جمع سفارش قبل از تخفیف."
+
+msgid "Placed by the customer on the website"
+msgstr "ثبت توسط مشتری از سایت"
+
+msgid "Ready-made discount line — appears only when a coupon was used, otherwise the whole line is removed."
+msgstr "خط آماده تخفیف — فقط وقتی کد تخفیف استفاده شده باشد ظاهر می‌شود، در غیر این صورت کل خط حذف می‌شود."
+
+msgid "Total discount amount."
+msgstr "مبلغ کل تخفیف."
+
+msgid "Use two rules with opposite conditions to phrase messages differently — for example one rule only for orders with a coupon and another only for orders without."
+msgstr "برای متن‌های متفاوت، دو قانون با شرط‌های مخالف بسازید — مثلاً یک قانون فقط برای سفارش‌های دارای کد تخفیف و دیگری فقط برای سفارش‌های بدون کد."
+
+msgid "Website checkout"
+msgstr "چک‌اوت سایت"
+
+
+msgid "📝 Last note: %s"
+msgstr "📝 آخرین یادداشت: %s"
+
+msgid "Content of the most recent order note."
+msgstr "متن آخرین یادداشت سفارش."
+
+msgid "Example: the \"New order note\" event with a keyword such as \"license\" routes license notes from plugins like SpotPlayer to a support chat."
+msgstr "مثال: رویداد «یادداشت جدید سفارش» با کلمه کلیدی مثل «لایسنس»، یادداشت‌های لایسنس افزونه‌هایی مثل اسپات‌پلیر را به چت پشتیبانی می‌فرستد."
+
+msgid "New order note added (by any plugin or admin)"
+msgstr "یادداشت جدید سفارش (توسط هر افزونه یا مدیر)"
+
+msgid "Note keyword filter"
+msgstr "فیلتر کلمه کلیدی یادداشت"
+
+msgid "Only send when the added note contains this phrase. Strongly recommended for the note event — otherwise WooCommerce's automatic status notes will also trigger messages. Leave empty to match every note."
+msgstr "فقط وقتی ارسال شود که یادداشت افزوده‌شده شامل این عبارت باشد. برای رویداد یادداشت اکیداً توصیه می‌شود — وگرنه یادداشت‌های خودکار تغییر وضعیت ووکامرس هم پیام می‌دهند. برای مطابقت با همه یادداشت‌ها خالی بگذارید."
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {subtotal}, {discount}, {coupon_codes}, {coupon_line}, {created_via}, {payment_method}, {shipping_method}, {order_url}, {customer_note}, {note_content}, {last_note}, {note_line}"
+msgstr "جای‌نگهدارهای سفارش: {order_number}، {order_id}، {order_date}، {order_time}، {status}، {customer_name}، {customer_phone}، {customer_email}، {products}، {total}، {subtotal}، {discount}، {coupon_codes}، {coupon_line}، {created_via}، {payment_method}، {shipping_method}، {order_url}، {customer_note}، {note_content}، {last_note}، {note_line}"
+
+msgid "Ready-made line with the latest note — appears only when the order has notes, otherwise the whole line is removed."
+msgstr "خط آماده با آخرین یادداشت — فقط وقتی سفارش یادداشت دارد ظاهر می‌شود، در غیر این صورت کل خط حذف می‌شود."
+
+msgid "Text of the note that triggered the notification (note event only)."
+msgstr "متن یادداشتی که اطلاع‌رسانی را فعال کرده است (فقط در رویداد یادداشت)."
+
+
+msgid "↩️ Refund: order #{order_number}\n👤 {customer_name} — 💰 {total}\n🔗 {order_url}"
+msgstr "↩️ استرداد وجه: سفارش #{order_number}\n👤 {customer_name} — 💰 {total}\n🔗 {order_url}"
+
+msgid "⚠️ License problem!\n{note_content}\nOrder #{order_number} — {customer_name} — {customer_phone}\n🔗 {order_url}"
+msgstr "⚠️ مشکل لایسنس!\n{note_content}\nسفارش #{order_number} — {customer_name} — {customer_phone}\n🔗 {order_url}"
+
+msgid "✅ Order #{order_number} completed\n👤 {customer_name} — 💰 {total}\n{coupon_line}\n{note_line}"
+msgstr "✅ سفارش #{order_number} تکمیل شد\n👤 {customer_name} — 💰 {total}\n{coupon_line}\n{note_line}"
+
+msgid "👤 Manual order created by an administrator\nOrder #{order_number} — {customer_name}\n{products}\n💰 {total}"
+msgstr "👤 سفارش دستی توسط مدیر ثبت شد\nسفارش #{order_number} — {customer_name}\n{products}\n💰 {total}"
+
+msgid "💸 Order with coupon {coupon_codes}\nOrder #{order_number} — {customer_name}\nSubtotal: {subtotal} — discount: {discount}\n💰 Paid: {total}"
+msgstr "💸 سفارش با کد تخفیف {coupon_codes}\nسفارش #{order_number} — {customer_name}\nجمع اولیه: {subtotal} — تخفیف: {discount}\n💰 پرداختی: {total}"
+
+msgid "🔑 {note_content}\nOrder #{order_number} — {customer_name}\n{products}"
+msgstr "🔑 {note_content}\nسفارش #{order_number} — {customer_name}\n{products}"
+
+msgid "🚨 Problem: order #{order_number} is now {status}\n👤 {customer_name} — {customer_phone}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+msgstr "🚨 مشکل: سفارش #{order_number} اکنون {status} است\n👤 {customer_name} — {customer_phone}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+
+msgid "Cancelled / failed alert"
+msgstr "هشدار لغو / پرداخت ناموفق"
+
+msgid "Completed order (smart)"
+msgstr "تکمیل سفارش (هوشمند)"
+
+msgid "Completion message with automatic coupon and note lines."
+msgstr "پیام تکمیل با خط‌های خودکار تخفیف و یادداشت."
+
+msgid "Fires when a plugin adds a success note containing the keyword."
+msgstr "وقتی افزونه‌ای یادداشت موفقیت شامل کلمه کلیدی ثبت کند فعال می‌شود."
+
+msgid "Full details the moment any order is placed, before payment."
+msgstr "جزئیات کامل همان لحظه ثبت هر سفارش، قبل از پرداخت."
+
+msgid "Instant warning when an order is cancelled or its payment fails."
+msgstr "هشدار فوری وقتی سفارشی لغو می‌شود یا پرداختش شکست می‌خورد."
+
+msgid "license created"
+msgstr "لایسنس ایجاد شد"
+
+msgid "License error alert"
+msgstr "هشدار خطای لایسنس"
+
+msgid "License issued (SpotPlayer-style)"
+msgstr "لایسنس صادر شد (اسپات‌پلیر و مشابه)"
+
+msgid "license was not issued"
+msgstr "لایسنس صادر نشد"
+
+msgid "Manual order by admin"
+msgstr "سفارش دستی مدیر"
+
+msgid "New order alert"
+msgstr "اعلان سفارش جدید"
+
+msgid "Notifies when an order is refunded."
+msgstr "هنگام استرداد سفارش اطلاع می‌دهد."
+
+msgid "Only orders created manually in the admin."
+msgstr "فقط سفارش‌هایی که دستی در پیشخوان ثبت می‌شوند."
+
+msgid "Open a template, click Use, set the destination chat ID and save — ready in under a minute. Everything stays editable before and after saving."
+msgstr "یک قالب را باز کنید، «استفاده» را بزنید، شناسه چت مقصد را بگذارید و ذخیره کنید — در کمتر از یک دقیقه آماده است. همه‌چیز قبل و بعد از ذخیره قابل ویرایش است."
+
+msgid "Order with a coupon"
+msgstr "سفارش با کد تخفیف"
+
+msgid "Ready-made templates"
+msgstr "قالب‌های آماده"
+
+msgid "Refund issued"
+msgstr "استرداد وجه"
+
+msgid "Routes failure notes straight to your private chat."
+msgstr "یادداشت‌های خطا را مستقیم به چت خصوصی شما می‌فرستد."
+
+msgid "Shows the coupon code and the amount paid after discount."
+msgstr "کد تخفیف و مبلغ پرداختی بعد از تخفیف را نشان می‌دهد."
+
+msgid "Use this template"
+msgstr "استفاده از این قالب"
+
+
+msgid "Enter a real order number to render the template with its actual data."
+msgstr "شماره یک سفارش واقعی را وارد کنید تا قالب با داده‌های واقعی همان سفارش ساخته شود."
+
+msgid "Example: the \"New order note\" event with a keyword such as \"license\" routes success notes from license or membership plugins to a support chat."
+msgstr "مثال: رویداد «یادداشت جدید سفارش» با کلمه کلیدی مثل «لایسنس»، یادداشت‌های موفقیت افزونه‌های لایسنس یا عضویت را به چت پشتیبانی می‌فرستد."
+
+msgid "License / access issued"
+msgstr "صدور لایسنس / دسترسی"
+
+msgid "Order not found."
+msgstr "سفارش پیدا نشد."
+
+msgid "Test order ID (optional)"
+msgstr "شماره سفارش برای تست (اختیاری)"
+
+msgid "Test sent with real order data — note: this order does not match the rule conditions and would not be notified in reality."
+msgstr "تست با داده‌های واقعی سفارش ارسال شد — توجه: این سفارش با شرط‌های قانون مطابقت ندارد و در حالت واقعی پیامی دریافت نمی‌کرد."
+
+msgid "Test sent with real order data — this order matches the rule conditions."
+msgstr "تست با داده‌های واقعی سفارش ارسال شد — این سفارش با شرط‌های قانون مطابقت دارد."
+
+
+msgid "Excluded roles"
+msgstr "نقش‌های مستثنا"
+
+msgid "Users with these roles are hidden from all segments, campaigns and automation rules. Site administrators and shop managers are excluded by default."
+msgstr "کاربران دارای این نقش‌ها از همه سگمنت‌ها، کمپین‌ها و قوانین اتوماسیون پنهان می‌شوند. مدیر کل و مدیر فروشگاه به‌صورت پیش‌فرض مستثنا هستند."
+
+
+msgid "%s failed recipients were queued again and are being resent."
+msgstr "%s گیرنده ناموفق دوباره در صف قرار گرفتند و در حال ارسال مجدد هستند."
+
+msgid "Backup and restore"
+msgstr "پشتیبان‌گیری و بازیابی"
+
+msgid "Campaign and automation messages are paused between these hours (site time) and resume automatically afterwards. Order notifications are operational and are always sent instantly. Leave empty to disable."
+msgstr "پیام‌های کمپین و اتوماسیون بین این ساعت‌ها (به وقت سایت) متوقف و بعد از آن خودکار ادامه می‌یابند. اطلاع‌رسانی سفارش‌ها عملیاتی است و همیشه فوری ارسال می‌شود. برای غیرفعال کردن خالی بگذارید."
+
+msgid "Configuration imported successfully."
+msgstr "پیکربندی با موفقیت وارد شد."
+
+msgid "Converted"
+msgstr "تبدیل‌شده"
+
+msgid "Coupon"
+msgstr "کوپن"
+
+msgid "Destination (chat ID, e-mail, or phone)"
+msgstr "مقصد (شناسه چت، ایمیل یا شماره تلفن)"
+
+msgid "Download all settings, automation rules and notification rules as one JSON file — restore it on this or any other site. Campaign history is not included."
+msgstr "همه تنظیمات، قوانین اتوماسیون و قوانین اطلاع‌رسانی را در یک فایل JSON دانلود کنید — و روی همین سایت یا هر سایت دیگری بازیابی کنید. تاریخچه کمپین‌ها شامل نمی‌شود."
+
+msgid "Error"
+msgstr "خطا"
+
+msgid "Export configuration"
+msgstr "خروجی پیکربندی"
+
+msgid "From your Meta WhatsApp Business app. Note: messaging users outside the 24-hour window requires a pre-approved template on Meta's side."
+msgstr "از اپ WhatsApp Business در Meta. توجه: پیام به کاربران خارج از بازه ۲۴ ساعته نیازمند قالب از پیش تأییدشده در سمت Meta است."
+
+msgid "Import configuration"
+msgstr "ورود پیکربندی"
+
+msgid "Import failed — please upload a valid Smart Remarketing for WooCommerce configuration file."
+msgstr "ورود ناموفق بود — لطفاً یک فایل پیکربندی معتبر Smart Remarketing for WooCommerce بارگذاری کنید."
+
+msgid "Optional: also send the weekly digest to this Telegram chat ID."
+msgstr "اختیاری: خلاصه هفتگی به این شناسه چت تلگرام هم ارسال شود."
+
+msgid "Phone number ID"
+msgstr "شناسه شماره تلفن"
+
+msgid "Quiet hours"
+msgstr "ساعت سکوت"
+
+msgid "Retry failed recipients"
+msgstr "تلاش مجدد برای ناموفق‌ها"
+
+msgid "Sent: %1$s · Failed: %2$s · Conversions: %3$s"
+msgstr "ارسال‌شده: %1$s · ناموفق: %2$s · تبدیل: %3$s"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "WhatsApp Cloud API is not fully configured."
+msgstr "پیکربندی WhatsApp Cloud API کامل نیست."
+
+
+msgid "Security reminders"
+msgstr "یادآوری‌های امنیتی"
+
+msgid "Bot tokens and SMS panel keys are stored unencrypted in the database — anyone with admin or database access can read them."
+msgstr "توکن ربات و کلیدهای پنل پیامک بدون رمزنگاری در دیتابیس ذخیره می‌شوند — هر کسی دسترسی مدیر یا دیتابیس داشته باشد می‌تواند آن‌ها را ببیند."
+
+msgid "The configuration export file contains these keys — treat it like a password and never share or upload it publicly."
+msgstr "فایل خروجی پیکربندی شامل همین کلیدهاست — با آن مثل رمز عبور رفتار کنید و هرگز به‌صورت عمومی به اشتراک نگذارید یا آپلود نکنید."
+
+msgid "Good to know"
+msgstr "خوب است بدانید"
+
+msgid "Telegram order notifications are fire-and-forget: delivery failures are not logged, so checkout is never slowed down. Use the rule's test button to troubleshoot."
+msgstr "اطلاع‌رسانی تلگرامی سفارش‌ها «ارسال و فراموشی» است: خطاهای تحویل ثبت نمی‌شوند تا پرداخت مشتری هرگز کند نشود. برای عیب‌یابی از دکمه تست همان قانون استفاده کنید."
+
+msgid "The first run of a new automation rule may match many users at once; the hourly batch cap drains the queue gradually over a few hours — this is expected."
+msgstr "اولین اجرای یک قانون اتوماسیون جدید ممکن است هم‌زمان با کاربران زیادی مطابقت کند؛ سقف دسته‌ای ساعتی، صف را به‌تدریج طی چند ساعت خالی می‌کند — این طبیعی است."
+
+msgid "The \"New order note\" event without a keyword also fires for WooCommerce's automatic status notes — set a keyword to avoid noise."
+msgstr "رویداد «یادداشت جدید سفارش» بدون کلمه کلیدی، برای یادداشت‌های خودکار تغییر وضعیت ووکامرس هم فعال می‌شود — برای جلوگیری از شلوغی کلمه کلیدی تعیین کنید."
+
+msgid "Order placeholders such as {coupon_line} belong to notification rules; campaigns use the user placeholders such as {first_name} and {coupon} — the two sets are separate."
+msgstr "جای‌نگهدارهای سفارش مثل {coupon_line} مخصوص قوانین اطلاع‌رسانی‌اند؛ کمپین‌ها از جای‌نگهدارهای کاربر مثل {first_name} و {coupon} استفاده می‌کنند — این دو مجموعه جدا هستند."
+
+msgid "Smart Remarketing"
+msgstr "ریمارکتینگ هوشمند"
+
+msgid "Start hour"
+msgstr "ساعت شروع"
+
+msgid "End hour"
+msgstr "ساعت پایان"
+
+msgid "Quiet from %1$s until %2$s — campaign and automation messages are held during this window and sent after %2$s."
+msgstr "از ساعت %1$s تا %2$s سکوت است — پیام‌های کمپین و اتوماسیون در این بازه نگه داشته می‌شوند و بعد از %2$s ارسال می‌شوند."
+
+msgid "Quiet hours are off — fill in both hours to enable them."
+msgstr "ساعت سکوت خاموش است — برای فعال شدن، هر دو ساعت را وارد کنید."
+
+msgid "All members"
+msgstr "همه اعضا"
+
+msgid "Every registered member of the site, excluding the roles hidden in the settings — ideal for store-wide announcements and discount campaigns. Unsubscribed users are skipped automatically, and buyers are marked with a badge."
+msgstr "همه اعضای ثبت‌نام‌شده سایت، به‌جز نقش‌هایی که در تنظیمات مستثنا کرده‌اید — مناسب اطلاع‌رسانی‌های سراسری و کمپین‌های تخفیف. کاربران لغو اشتراک‌کرده خودکار کنار گذاشته می‌شوند و خریداران با نشان مشخص شده‌اند."
+
+msgid "Automation run skipped — quiet hours."
+msgstr "اجرای اتوماسیون رد شد — ساعت سکوت."
+
+msgid "Rule \"%1$s\" matched %2$d users and created a campaign."
+msgstr "قانون «%1$s» با %2$d کاربر مطابقت داشت و یک کمپین ساخت."
+
+msgid "Rule \"%s\" matched users but the campaign could not be created."
+msgstr "قانون «%s» کاربرانی داشت اما ساخت کمپین ناموفق بود."
+
+msgid "Campaign sending"
+msgstr "ارسال کمپین"
+
+msgid "Order notification"
+msgstr "اطلاع‌رسانی سفارش"
+
+msgid "System"
+msgstr "سیستم"
+
+msgid "Send to %1$s failed: %2$s"
+msgstr "ارسال به %1$s ناموفق بود: %2$s"
+
+msgid "Message sent to %s."
+msgstr "پیام به %s ارسال شد."
+
+msgid "Queue run: %1$d processed, %2$d sent, %3$d failed."
+msgstr "اجرای صف: %1$d پردازش شد، %2$d ارسال شد، %3$d ناموفق."
+
+msgid "Rule \"%1$s\": e-mail for order #%2$s failed: %3$s"
+msgstr "قانون «%1$s»: ایمیل سفارش #%2$s ناموفق بود: %3$s"
+
+msgid "Rule \"%1$s\" sent an e-mail for order #%2$s."
+msgstr "قانون «%1$s» برای سفارش #%2$s ایمیل فرستاد."
+
+msgid "Rule \"%1$s\": SMS for order #%2$s queued."
+msgstr "قانون «%1$s»: پیامک سفارش #%2$s در صف قرار گرفت."
+
+msgid "Rule \"%1$s\": Telegram message for order #%2$s dispatched."
+msgstr "قانون «%1$s»: پیام تلگرام سفارش #%2$s ارسال شد."
+
+msgid "Logs"
+msgstr "گزارش رویدادها"
+
+msgid "A/B test results"
+msgstr "نتایج تست A/B"
+
+msgid "Variant"
+msgstr "نسخه"
+
+msgid "Winner"
+msgstr "برنده"
+
+msgid "The difference is statistically reliable: variant %s is the winner."
+msgstr "تفاوت از نظر آماری قابل اتکاست: نسخه %s برنده است."
+
+msgid "No reliable difference yet — this gap could easily be pure chance."
+msgstr "هنوز تفاوت قابل اتکایی نیست — این اختلاف به‌راحتی می‌تواند صرفاً شانس باشد."
+
+msgid "The sample is still too small for a reliable verdict — let both variants keep running."
+msgstr "نمونه هنوز برای قضاوت قابل اتکا خیلی کوچک است — بگذارید هر دو نسخه ادامه دهند."
+
+msgid "Log cleared."
+msgstr "گزارش رویدادها پاک شد."
+
+msgid "What the plugin does in the background: campaign sends, automation runs and order notifications. Failures always show up here — check this tab first when a message does not arrive."
+msgstr "کارهای پس‌زمینه افزونه: ارسال کمپین‌ها، اجرای اتوماسیون و اطلاع‌رسانی سفارش‌ها. خطاها همیشه اینجا ثبت می‌شوند — وقتی پیامی نرسید، اول این تب را ببینید."
+
+msgid "Tip: enable debug mode in the Settings tab to also record successful sends and skipped runs."
+msgstr "نکته: حالت دیباگ را در تب تنظیمات روشن کنید تا ارسال‌های موفق و اجراهای ردشده هم ثبت شوند."
+
+msgid "Search log entries"
+msgstr "جستجوی رویدادها"
+
+msgid "Search log entries…"
+msgstr "جستجوی رویدادها…"
+
+msgid "Entry type"
+msgstr "نوع رویداد"
+
+msgid "All types"
+msgstr "همه انواع"
+
+msgid "Entry status"
+msgstr "وضعیت رویداد"
+
+msgid "All statuses"
+msgstr "همه وضعیت‌ها"
+
+msgid "Success"
+msgstr "موفق"
+
+msgid "Debug"
+msgstr "دیباگ"
+
+msgid "Clear log"
+msgstr "پاک کردن گزارش"
+
+msgid "Time"
+msgstr "زمان"
+
+msgid "Type"
+msgstr "نوع"
+
+msgid "Context"
+msgstr "مربوط به"
+
+msgid "Details"
+msgstr "جزئیات"
+
+msgid "Entries older than 30 days are removed automatically."
+msgstr "رویدادهای قدیمی‌تر از ۳۰ روز خودکار حذف می‌شوند."
+
+msgid "No log entries yet"
+msgstr "هنوز رویدادی ثبت نشده"
+
+msgid "Background activity will appear here as soon as campaigns, automation rules or notifications run."
+msgstr "به‌محض اجرای کمپین‌ها، قوانین اتوماسیون یا اطلاع‌رسانی‌ها، فعالیت پس‌زمینه اینجا نمایش داده می‌شود."
+
+msgid "Debug mode"
+msgstr "حالت دیباگ"
+
+msgid "Also record successful sends and skipped runs in the Logs tab."
+msgstr "ارسال‌های موفق و اجراهای ردشده هم در تب گزارش رویدادها ثبت شوند."
+
+msgid "Useful while diagnosing delivery problems. Leave off during normal use — failures are always logged either way."
+msgstr "برای عیب‌یابی مشکلات ارسال مفید است. در استفاده عادی خاموش بگذارید — خطاها در هر حالت همیشه ثبت می‌شوند."

@@ -1,0 +1,1554 @@
+# Kurdish (Kurmanji) translation for Smart Remarketing for WooCommerce.
+msgid ""
+msgstr ""
+"Project-Id-Version: Smart Remarketing for WooCommerce 5.3.1\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: kmr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: smart-remarketing-for-woocommerce\n"
+
+msgid "[%s] Weekly customer report"
+msgstr "[%s] Rapora heftane ya mişteriyan"
+
+msgid "&laquo; Previous"
+msgstr "&laquo; Berê"
+
+msgid "%1$s — %2$s"
+msgstr "%1$s — %2$s"
+
+msgid "%1$s items — %2$s"
+msgstr "%1$s hêman — %2$s"
+
+msgid "%s ago"
+msgstr "berî %s"
+
+msgid "A conversion is counted when a campaign recipient later places a paid order. Pending messages are sent automatically in the background."
+msgstr "Veguherîn dema tê hejmartin ku wergirekî kampanyayê paşê fermaneke peredayî tomar bike. Peyamên li bendê bi xweber di paşxanê de tên şandin."
+
+msgid "A special offer from {site_name}"
+msgstr "Pêşniyareke taybet ji {site_name}"
+
+msgid "Abandoned carts"
+msgstr "Selikên berdayî"
+
+msgid "Account SID"
+msgstr "SID-a hesabê"
+
+msgid "Actions"
+msgstr "Çalakî"
+
+msgid "Smart Remarketing for WooCommerce"
+msgstr "Remarketinga Jîr"
+
+msgid "Smart Remarketing for WooCommerce requires PHP 7.4 or higher."
+msgstr "Remarketinga Jîr pêwîstî bi PHP 7.4 an bilindtir heye."
+
+msgid "Smart Remarketing for WooCommerce requires WooCommerce. Please install and activate WooCommerce first."
+msgstr "Remarketinga Jîr pêwîstî bi WooCommerce heye. Ji kerema xwe pêşî WooCommerce saz bike û çalak bike."
+
+msgid "Amount"
+msgstr "Mîqdar"
+
+msgid "API key"
+msgstr "Mifteya API"
+
+msgid "At-risk customers"
+msgstr "Mişteriyên di xetereyê de"
+
+msgid "At-risk window (days)"
+msgstr "Maweya xetereyê (roj)"
+
+msgid "Auth token"
+msgstr "Tokena erêkirinê"
+
+msgid "Campaign"
+msgstr "Kampanya"
+
+msgid "Campaign conversions in the last 7 days: %s"
+msgstr "Veguherînên kampanyayê di 7 rojên dawî de: %s"
+
+msgid "Campaign created. Messages are being sent in the background."
+msgstr "Kampanya hat afirandin. Peyam di paşxanê de tên şandin."
+
+msgid "Campaign name"
+msgstr "Navê kampanyayê"
+
+msgid "Campaigns"
+msgstr "Kampanya"
+
+msgid "Campaigns created in the last 7 days: %s"
+msgstr "Kampanyayên hatine afirandin di 7 rojên dawî de: %s"
+
+msgid "Cart"
+msgstr "Selik"
+
+msgid "Cart items"
+msgstr "Hêmanên selikê"
+
+msgid "Cart total"
+msgstr "Giştiya selikê"
+
+msgid "Channel"
+msgstr "Kanal"
+
+msgid "Chat on WhatsApp"
+msgstr "Li ser WhatsApp biaxive"
+
+msgid "Code prefix"
+msgstr "Pêşgira kodê"
+
+msgid "configure a provider in Settings first"
+msgstr "pêşî di Mîhengan de dabînkerekî saz bike"
+
+msgid "Contacted"
+msgstr "Pêwendî hat kirin"
+
+msgid "Conversion rate"
+msgstr "Rêjeya veguherînê"
+
+msgid "Conversions"
+msgstr "Veguherîn"
+
+msgid "Could not save. Please try again."
+msgstr "Nehat tomarkirin. Ji kerema xwe dîsa biceribîne."
+
+msgid "Create a personal single-use coupon for every recipient (used by the {coupon} placeholder)"
+msgstr "Ji bo her wergirekî kuponeke kesane ya yekcarî biafirîne (di şûngira {coupon} de tê bikaranîn)"
+
+msgid "Create campaign and start sending"
+msgstr "Kampanyayê biafirîne û şandinê dest pê bike"
+
+msgid "Create your first campaign from the Report tab: select users and click \"Send message\"."
+msgstr "Kampanyaya xwe ya yekem ji tabloya Raporê biafirîne: bikarhêneran hilbijêre û li \"Peyamê bişîne\" bitikîne."
+
+msgid "Custom webhook"
+msgstr "Webhooka taybet"
+
+msgid "Custom webhook (works with any SMS panel)"
+msgstr "Webhooka taybet (bi her panela SMS re dixebite)"
+
+msgid "Customers whose last purchase is older than this many days are shown as at-risk."
+msgstr "Mişteriyên ku kirîna wan a dawî ji vê hejmara rojan kevintir e, wek di xetereyê de tên nîşandan."
+
+msgid "Date"
+msgstr "Dîrok"
+
+msgid "Default country calling code"
+msgstr "Koda welêt a bingehîn"
+
+msgid "Default message templates"
+msgstr "Şablonên peyamê yên bingehîn"
+
+msgid "Digits only, without +. Used to convert local numbers starting with 0 into international format for SMS and WhatsApp (e.g. 98, 1, 44, 964)."
+msgstr "Tenê hejmar, bêyî +. Ji bo veguherandina hejmarên herêmî yên ku bi 0 dest pê dikin bo formata navneteweyî ji bo SMS û WhatsApp (wek 98, 1, 44, 964)."
+
+msgid "Discount type"
+msgstr "Cureyê erzankirinê"
+
+msgid "E-mail"
+msgstr "E-name"
+
+msgid "E-mail body"
+msgstr "Naveroka e-nameyê"
+
+msgid "E-mail subject"
+msgstr "Mijara e-nameyê"
+
+msgid "Edit user"
+msgstr "Bikarhêner biguherîne"
+
+msgid "Everyone in this segment (with current filters)"
+msgstr "Her kes di vê beşê de (bi fîltreyên niha)"
+
+msgid "Expires after (days)"
+msgstr "Piştî (roj) diqede"
+
+msgid "Export CSV"
+msgstr "CSV derxe"
+
+msgid "Extra headers"
+msgstr "Serikên zêde"
+
+msgid "Failed"
+msgstr "Têkçûyî"
+
+msgid "Filter"
+msgstr "Fîltre"
+
+msgid "First name"
+msgstr "Nav"
+
+msgid "Fixed cart discount"
+msgstr "Erzankirina sabît a selikê"
+
+msgid "Follow-up"
+msgstr "Şopandin"
+
+msgid "Follow-up status"
+msgstr "Rewşa şopandinê"
+
+msgid "From number"
+msgstr "Hejmara şandêr"
+
+msgid "General"
+msgstr "Giştî"
+
+msgid "Hi {first_name}! We miss you at {site_name}. Use code {coupon} for a special discount."
+msgstr "Silav {first_name}! Em li {site_name} bêriya te dikin. Koda {coupon} bikar bîne ji bo erzankirineke taybet."
+
+msgid "Hi {first_name},\n\nWe noticed you have not completed a purchase yet. Use the code {coupon} at checkout for a special discount.\n\nSee you soon,\n{site_name}"
+msgstr "Silav {first_name},\n\nMe dît ku te hîn kirînek temam nekiriye. Koda {coupon} di dema dayînê de bikar bîne ji bo erzankirineke taybet.\n\nBi hêviya dîtinê,\n{site_name}"
+
+msgid "ID"
+msgstr "Nasname"
+
+msgid "Invalid e-mail address."
+msgstr "Navnîşana e-nameyê nederbasdar e."
+
+msgid "Kavenegar is not fully configured."
+msgstr "Kavenegar bi temamî nehatiye sazkirin."
+
+msgid "Last login"
+msgstr "Têketina dawî"
+
+msgid "Last name"
+msgstr "Paşnav"
+
+msgid "Last order"
+msgstr "Fermana dawî"
+
+msgid "Last order (GMT)"
+msgstr "Fermana dawî (GMT)"
+
+msgid "Leave empty to use the site admin e-mail."
+msgstr "Vala bihêle ji bo bikaranîna e-nameya rêveberê malperê."
+
+msgid "MeliPayamak is not fully configured."
+msgstr "MeliPayamak bi temamî nehatiye sazkirin."
+
+msgid "Message"
+msgstr "Peyam"
+
+msgid "Messages sent in the last 7 days: %s"
+msgstr "Peyamên şandî di 7 rojên dawî de: %s"
+
+msgid "Name"
+msgstr "Nav"
+
+msgid "Never purchased"
+msgstr "Qet kirîn nekirine"
+
+msgid "New"
+msgstr "Nû"
+
+msgid "New campaign"
+msgstr "Kampanyaya nû"
+
+msgid "Next &raquo;"
+msgstr "Pêş &raquo;"
+
+msgid "No campaigns yet"
+msgstr "Hîn kampanya tune ne"
+
+msgid "No SMS provider is configured."
+msgstr "Tu dabînkerê SMS nehatiye sazkirin."
+
+msgid "No SMS provider is configured. Configure one in the Settings tab first."
+msgstr "Tu dabînkerê SMS nehatiye sazkirin. Pêşî di tabloya Mîhengan de yekî saz bike."
+
+msgid "No users found"
+msgstr "Tu bikarhêner nehat dîtin"
+
+msgid "No users in this segment match the current filters."
+msgstr "Tu bikarhênerên vê beşê bi fîltreyên niha re li hev nayên."
+
+msgid "Not available"
+msgstr "Tune ye"
+
+msgid "Note"
+msgstr "Nîşe"
+
+msgid "Note…"
+msgstr "Nîşe…"
+
+msgid "One header per line as \"Name: value\"."
+msgstr "Her serikek di rêzekê de wek \"Nav: nirx\"."
+
+msgid "One-time buyers"
+msgstr "Kiryarên yekcarî"
+
+msgid "Optional — used in the Campaigns tab"
+msgstr "Vebijarkî — di tabloya Kampanyayan de tê bikaranîn"
+
+msgid "Password"
+msgstr "Şîfre"
+
+msgid "Pending"
+msgstr "Li bendê"
+
+msgid "Percentage discount"
+msgstr "Erzankirina ji sedî"
+
+msgid "Personal coupon created by Smart Remarketing for WooCommerce (campaign #%d)."
+msgstr "Kupona kesane ya ji aliyê Remarketinga Jîr ve hatiye afirandin (kampanya #%d)."
+
+msgid "Personal coupons"
+msgstr "Kuponên kesane"
+
+msgid "Phone"
+msgstr "Têlefon"
+
+msgid "Placeholders: {first_name}, {last_name}, {display_name}, {email}, {phone}, {site_name}, {coupon}"
+msgstr "Şûngir: {first_name}, {last_name}, {display_name}, {email}, {phone}, {site_name}, {coupon}"
+
+msgid "Placeholders: {phone}, {message}. JSON is detected and encoded safely."
+msgstr "Şûngir: {phone}, {message}. JSON bi xweber tê naskirin û bi ewlehî tê kodkirin."
+
+msgid "Please select at least one user first."
+msgstr "Ji kerema xwe pêşî herî kêm bikarhênerekî hilbijêre."
+
+msgid "Please write a message before creating a campaign."
+msgstr "Ji kerema xwe berî afirandina kampanyayê peyamekê binivîse."
+
+msgid "Provider"
+msgstr "Dabînker"
+
+msgid "Purchases are counted from completed, processing and on-hold orders in both WooCommerce order storages. Guest purchases matching a registered e-mail also count. Data is cached for up to 15 minutes — use Refresh for the latest numbers."
+msgstr "Kirîn ji fermanên temambûyî, di pêvajoyê de û rawestandî di her du cihên hilanînê yên WooCommerce de tên hejmartin. Kirînên mêvanan ên bi e-nameya tomarkirî jî tên hejmartin. Dane heta 15 deqîqeyan tên kaşkirin — ji bo hejmarên herî nû Nûkirinê bikar bîne."
+
+msgid "Recipients"
+msgstr "Wergir"
+
+msgid "Refresh"
+msgstr "Nûkirin"
+
+msgid "Registered"
+msgstr "Dîroka tomarbûnê"
+
+msgid "Registered from"
+msgstr "Tomarkirî ji"
+
+msgid "Registered until"
+msgstr "Tomarkirî heta"
+
+msgid "Report"
+msgstr "Rapor"
+
+msgid "Request body"
+msgstr "Naveroka daxwazê"
+
+msgid "Reset filters"
+msgstr "Fîltreyan paqij bike"
+
+msgid "Responded"
+msgstr "Bersiv da"
+
+msgid "Save"
+msgstr "Tomar bike"
+
+msgid "Saved."
+msgstr "Hat tomarkirin."
+
+msgid "Search by name or e-mail…"
+msgstr "Bi nav an e-nameyê bigere…"
+
+msgid "Search users"
+msgstr "Li bikarhêneran bigere"
+
+msgid "Segment"
+msgstr "Beş"
+
+msgid "Selected users only"
+msgstr "Tenê bikarhênerên hilbijartî"
+
+msgid "Send a weekly summary of all segments and campaign results."
+msgstr "Kurteyeke heftane ya hemû beşan û encamên kampanyayan bişîne."
+
+msgid "Send message"
+msgstr "Peyamê bişîne"
+
+msgid "Sender number"
+msgstr "Hejmara şandêr"
+
+msgid "Sent"
+msgstr "Şandî"
+
+msgid "Settings"
+msgstr "Mîheng"
+
+msgid "Showing %1$s–%2$s of %3$s users"
+msgstr "Nîşandan %1$s–%2$s ji %3$s bikarhêneran"
+
+msgid "SMS"
+msgstr "SMS"
+
+msgid "SMS provider"
+msgstr "Dabînkerê SMS"
+
+msgid "SMS template"
+msgstr "Şablona SMS"
+
+msgid "The campaign could not be created. Please try again."
+msgstr "Kampanya nehat afirandin. Ji kerema xwe dîsa biceribîne."
+
+msgid "The custom webhook works with any SMS panel in any country — set the URL and request body your panel expects."
+msgstr "Webhooka taybet bi her panela SMS re li her welatî dixebite — URL û naveroka daxwazê ya ku panela te hêvî dike saz bike."
+
+msgid "The SMS provider rejected the message."
+msgstr "Dabînkerê SMS peyam red kir."
+
+msgid "The SMS provider returned HTTP %d."
+msgstr "Dabînkerê SMS HTTP %d vegerand."
+
+msgid "The user has no phone number."
+msgstr "Bikarhêner hejmara têlefonê tune."
+
+msgid "The webhook URL is not configured."
+msgstr "URL-ya webhookê nehatiye sazkirin."
+
+msgid "This segment is currently empty."
+msgstr "Ev beş niha vala ye."
+
+msgid "Twilio is not fully configured."
+msgstr "Twilio bi temamî nehatiye sazkirin."
+
+msgid "User no longer exists."
+msgstr "Bikarhêner êdî tune ye."
+
+msgid "Username"
+msgstr "Navê bikarhêner"
+
+msgid "View campaigns"
+msgstr "Kampanyayan bibîne"
+
+msgid "Webhook URL"
+msgstr "URL-ya webhookê"
+
+msgid "Weekly customer report"
+msgstr "Rapora heftane ya mişteriyan"
+
+msgid "Weekly e-mail digest"
+msgstr "Kurteya e-nameyê ya heftane"
+
+msgid "With personal coupons"
+msgstr "Bi kuponên kesane"
+
+msgid "wp_mail() failed. Check your site e-mail configuration."
+msgstr "wp_mail() têk çû. Mîhengên e-nameya malpera xwe kontrol bike."
+
+msgid "You do not have permission to access this page."
+msgstr "Destûra te tune ku bigihîjî vê rûpelê."
+
+msgid "Automatic — use an installed SMS plugin when available"
+msgstr "Xweber — pêveka SMS a sazkirî bikar bîne dema hebe"
+
+msgid "If no provider is selected, the first detected SMS plugin is used automatically."
+msgstr "Ger tu dabînker nehatibe hilbijartin, pêveka SMS a yekem a hatiye dîtin bi xweber tê bikaranîn."
+
+msgid "WP SMS plugin (installed)"
+msgstr "Pêveka WP SMS (sazkirî)"
+
+msgid "PersianWooCommerce SMS plugin (installed)"
+msgstr "Pêveka PersianWooCommerce SMS (sazkirî)"
+
+msgid "Digits plugin (installed)"
+msgstr "Pêveka Digits (sazkirî)"
+
+msgid "The WP SMS plugin is not active."
+msgstr "Pêveka WP SMS ne çalak e."
+
+msgid "The installed SMS plugin could not send the message."
+msgstr "Pêveka SMS a sazkirî nekarî peyamê bişîne."
+
+msgid "The installed SMS plugin does not expose a compatible sending function."
+msgstr "Pêveka SMS a sazkirî fonksiyoneke şandinê ya guncav peyda nake."
+
+msgid "Country-based routing"
+msgstr "Rêvekirina li gorî welêt"
+
+msgid "Send different countries through different providers — for example Iranian numbers through a local panel and everything else through Twilio."
+msgstr "Welatên cuda bi dabînkerên cuda bişîne — wek mînak hejmarên Îranê bi panela herêmî û yên din bi Twilio."
+
+msgid "One rule per line as \"country code = provider ID\", e.g. 98=kavenegar or 1=twilio. Longer prefixes win. Numbers that match no rule use the default provider above."
+msgstr "Her rêzikek di rêzekê de wek \"koda welêt = nasnameya dabînker\", wek 98=kavenegar an 1=twilio. Pêşgirên dirêjtir pêşî ne. Hejmarên ku bi tu rêzikê re li hev nayên dabînkerê bingehîn ê jorîn bikar tînin."
+
+msgid "Available provider IDs: %s"
+msgstr "Nasnameyên dabînkerên berdest: %s"
+
+msgid "Data removal"
+msgstr "Rakirina daneyan"
+
+msgid "Remove all plugin data (campaigns, logs, settings and tables) when the plugin is deleted."
+msgstr "Hemû daneyên pêvekê (kampanya, tomar, mîheng û tablo) rake dema pêvek tê jêbirin."
+
+msgid "Leave disabled to keep your data safe across reinstalls and updates. Updates never remove data either way."
+msgstr "Neçalak bihêle da ku daneyên te di saznûkirin û nûkirinan de biparêze. Nûkirin bi tu awayî daneyan ranakin."
+
+msgid "%1$s sent — last: %2$s"
+msgstr "%1$s şandî — dawî: %2$s"
+
+msgid "A user will not receive this rule again within this many days."
+msgstr "Bikarhênerek di van rojan de careke din vê rêzikê wernagire."
+
+msgid "A/B test — send a second variant to half of the recipients"
+msgstr "Testa A/B — guhertoya duyem ji nîvê wergiran re bişîne"
+
+msgid "Add a rule below — it will run automatically every hour."
+msgstr "Li jêr rêzikekê zêde bike — her saetê bi xweber tê xebitandin."
+
+msgid "Add rule"
+msgstr "Rêzikê zêde bike"
+
+msgid "At risk"
+msgstr "Di xetereyê de"
+
+msgid "Auto: %s"
+msgstr "Xweber: %s"
+
+msgid "Automation"
+msgstr "Otomasyon"
+
+msgid "Bought product ID"
+msgstr "Nasnameya berhema kirrî"
+
+msgid "Champions"
+msgstr "Şampiyon"
+
+msgid "Cooldown (days)"
+msgstr "Navbera dubarekirinê (roj)"
+
+msgid "Create a bot with @BotFather and paste the token here. Users need a Telegram chat ID stored in the telegram_chat_id user meta (or use the advanced_reports_telegram_chat_id_key filter)."
+msgstr "Bi @BotFather botekê çêke û tokenê li vir binivîse. Ji bikarhêneran re nasnameya chata Telegramê di meta telegram_chat_id de pêwîst e (an fîltera advanced_reports_telegram_chat_id_key bikar bîne)."
+
+msgid "Daily history of segment sizes. Data is recorded once per day."
+msgstr "Dîroka rojane ya mezinahiya beşan. Dane rojê carekê tên tomarkirin."
+
+msgid "Days after registration"
+msgstr "Roj piştî tomarbûnê"
+
+msgid "Delete"
+msgstr "Jê bibe"
+
+msgid "Edit rule"
+msgstr "Rêzikê biguherîne"
+
+msgid "Enabled"
+msgstr "Çalak"
+
+msgid "Every hour, users entering this segment receive the message automatically."
+msgstr "Her saetê, bikarhênerên ku dikevin vê beşê bi xweber peyamê werdigirin."
+
+msgid "Exclude product ID"
+msgstr "Nasnameya berhema derxistî"
+
+msgid "Hibernating"
+msgstr "Razayî"
+
+msgid "Invalid unsubscribe link."
+msgstr "Girêdana betalkirina abonetiyê nederbasdar e."
+
+msgid "Leave empty to send immediately."
+msgstr "Ji bo şandina tavilê vala bihêle."
+
+msgid "Loyal customers"
+msgstr "Mişteriyên dilsoz"
+
+msgid "Message (variant B)"
+msgstr "Peyam (guhertoya B)"
+
+msgid "Messages"
+msgstr "Peyam"
+
+msgid "No automation rules yet"
+msgstr "Hîn rêzikên otomasyonê tune ne"
+
+msgid "No trend data yet. Counts are recorded daily — check back tomorrow."
+msgstr "Hîn daneyên rewşê tune ne. Hejmar rojane tên tomarkirin — sibê dîsa binêre."
+
+msgid "Orders"
+msgstr "Ferman"
+
+msgid "Product targeting"
+msgstr "Armanckirina berheman"
+
+msgid "Promising"
+msgstr "Hêvîdar"
+
+msgid "Regular"
+msgstr "Asayî"
+
+msgid "Revenue"
+msgstr "Dahat"
+
+msgid "RFM analysis"
+msgstr "Analîza RFM"
+
+msgid "RFM data requires WooCommerce analytics lookup tables and at least one paid order."
+msgstr "Daneyên RFM pêwîstî bi tabloyên analîzê yên WooCommerce û herî kêm fermaneke peredayî heye."
+
+msgid "RFM segment"
+msgstr "Beşa RFM"
+
+msgid "Rule deleted."
+msgstr "Rêzik hat jêbirin."
+
+msgid "Rule name"
+msgstr "Navê rêzikê"
+
+msgid "Rule saved."
+msgstr "Rêzik hat tomarkirin."
+
+msgid "Runs"
+msgstr "Xebitandin"
+
+msgid "Save rule"
+msgstr "Rêzikê tomar bike"
+
+msgid "Schedule (optional)"
+msgstr "Demajok (vebijarkî)"
+
+msgid "Send a test to me"
+msgstr "Testekê ji min re bişîne"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "Telegram bot token"
+msgstr "Tokena bota Telegramê"
+
+msgid "Telegram is not configured."
+msgstr "Telegram nehatiye sazkirin."
+
+msgid "Test message sent. Check your inbox or phone."
+msgstr "Peyama testê hat şandin. Qutiya e-nameyê an têlefona xwe kontrol bike."
+
+msgid "The user has no Telegram chat ID."
+msgstr "Bikarhêner nasnameya chata Telegramê tune."
+
+msgid "The user has unsubscribed."
+msgstr "Bikarhêner dev ji abonetiyê berdaye."
+
+msgid "Top customers by total spend (paid orders)."
+msgstr "Mişteriyên herî baş li gorî giştiya kirînê (fermanên peredayî)."
+
+msgid "Total spent"
+msgstr "Giştiya xerckirî"
+
+msgid "Trends"
+msgstr "Rewş"
+
+msgid "Trigger segment"
+msgstr "Beşa armancê"
+
+msgid "Unsubscribe from these e-mails"
+msgstr "Dev ji van e-nameyan berde"
+
+msgid "You have been unsubscribed and will not receive further messages from this shop."
+msgstr "Aboneti hat betalkirin û êdî tu peyaman ji vê dikanê wernagirî."
+
+msgid "Filter by follow-up"
+msgstr "Fîltre li gorî şopandinê"
+
+msgid "All users"
+msgstr "Hemû bikarhêner"
+
+msgid "No answer"
+msgstr "Bersiv neda"
+
+msgid "All follow-ups"
+msgstr "Hemû şopandin"
+
+msgid "Due today"
+msgstr "Şopandina îro"
+
+msgid "Follow-up filter active — showing matching users from all segments."
+msgstr "Fîltera şopandinê çalak e — bikarhênerên guncav ji hemû beşan tên nîşandan."
+
+msgid "Purchased"
+msgstr "Kirrî"
+
+msgid "Next follow-up"
+msgstr "Şopandina pêş"
+
+msgid "Status since %s"
+msgstr "Rewş ji %s"
+
+msgid "Follow-ups due today"
+msgstr "Şopandinên îro"
+
+msgid "All channels"
+msgstr "Hemû kanal"
+
+msgid "All endpoints require the manage_woocommerce capability. Use an Application Password for external access."
+msgstr "Hemû endpoint pêwîstî bi destûra manage_woocommerce hene. Ji bo gihîştina derve Application Password bikar bîne."
+
+msgid "All RFM segments"
+msgstr "Hemû beşên RFM"
+
+msgid "Available filters for developers:"
+msgstr "Fîltreyên berdest ji bo pêşdebiran:"
+
+msgid "Candidate Digits send-function names."
+msgstr "Navên fonksiyonên şandinê yên Digits."
+
+msgid "Cart untouched for (hours)"
+msgstr "Selika destnedayî bo (saet)"
+
+msgid "Cron events"
+msgstr "Bûyerên cron"
+
+msgid "Database tables"
+msgstr "Tabloyên danegehê"
+
+msgid "Developer guide"
+msgstr "Rêbera pêşdebiran"
+
+msgid "E-mail address, phone number, or Telegram chat ID."
+msgstr "Navnîşana e-nameyê, hejmara têlefonê an nasnameya chata Telegramê."
+
+msgid "For \"Never purchased\": days since registration. For \"Inactive users\": days since last login."
+msgstr "Ji bo \"Qet kirîn nekirine\": roj ji tomarbûnê. Ji bo \"Bikarhênerên neçalak\": roj ji têketina dawî."
+
+msgid "Guide"
+msgstr "Rêber"
+
+msgid "Highest spend"
+msgstr "Zêdetirîn xerc"
+
+msgid "Inactive users (no login)"
+msgstr "Bikarhênerên neçalak (bê têketin)"
+
+msgid "Leave empty to send it to yourself."
+msgstr "Ji bo şandina ji xwe re vala bihêle."
+
+msgid "Maximum customers analyzed in the RFM tab."
+msgstr "Zêdetirîn mişteriyên analîzkirî di taba RFM de."
+
+msgid "Maximum recipients per campaign."
+msgstr "Zêdetirîn wergir ji bo her kampanyayê."
+
+msgid "Maximum users messaged per automation run."
+msgstr "Zêdetirîn bikarhêner di her xebitandina otomasyonê de."
+
+msgid "Message placeholders"
+msgstr "Şûngirên peyamê"
+
+msgid "Message placeholders are replaced per recipient when sending."
+msgstr "Şûngirên peyamê di dema şandinê de ji bo her wergirî tên guhertin."
+
+msgid "Minimum orders"
+msgstr "Herî kêm ferman"
+
+msgid "Most orders"
+msgstr "Zêdetirîn ferman"
+
+msgid "Most recent"
+msgstr "Nûtirîn"
+
+msgid "Only applies to the abandoned-cart trigger. 0 disables the wait."
+msgstr "Tenê ji bo rêzika selika berdayî derbas dibe. 0 bendemayînê radike."
+
+msgid "Order statuses that count as a purchase."
+msgstr "Rewşên fermanê yên ku wek kirîn tên hejmartin."
+
+msgid "Process the send queue now."
+msgstr "Dora şandinê niha bixebitîne."
+
+msgid "Recipient"
+msgstr "Wergir"
+
+msgid "Records daily segment counts."
+msgstr "Hejmara beşan rojane tomar dike."
+
+msgid "Register custom SMS providers."
+msgstr "Dabînkerên SMS ên taybet tomar bike."
+
+msgid "REST API"
+msgstr "REST API"
+
+msgid "Run automation rules now."
+msgstr "Rêzikên otomasyonê niha bixebitîne."
+
+msgid "Runs automation rules every hour."
+msgstr "Rêzikên otomasyonê her saetê dixebitîne."
+
+msgid "Search campaigns…"
+msgstr "Li kampanyayan bigere…"
+
+msgid "Segment cache lifetime in seconds."
+msgstr "Dema kaşê ya beşan bi çirkeyan."
+
+msgid "Segment counts."
+msgstr "Hejmara beşan."
+
+msgid "Send a test message"
+msgstr "Peyameke testê bişîne"
+
+msgid "Sends queued messages in batches."
+msgstr "Peyamên dorê bi komikan dişîne."
+
+msgid "Sends the weekly digest."
+msgstr "Kurteya heftane dişîne."
+
+msgid "Sort by"
+msgstr "Rêzkirin li gorî"
+
+msgid "Telegram bots cannot start a conversation: the user must press Start on your bot first. Store each user's chat ID in the telegram_chat_id user meta."
+msgstr "Botên Telegramê nikarin axaftinê dest pê bikin: bikarhêner divê pêşî Start li bota te bide. Nasnameya chata her bikarhênerî di meta telegram_chat_id de tomar bike."
+
+msgid "Updates never delete data. Uninstall removes data only when enabled in the settings."
+msgstr "Nûkirin qet daneyan naşon. Rakirin tenê dema di mîhengan de çalak be daneyan radike."
+
+msgid "User meta key holding the Telegram chat ID."
+msgstr "Mifteya meta ya bikarhêner ku nasnameya chata Telegramê digire."
+
+msgid "User meta keys checked for a phone number."
+msgstr "Mifteyên meta yên ji bo hejmara têlefonê tên kontrolkirin."
+
+msgid "WP-CLI"
+msgstr "WP-CLI"
+
+msgid "Who receives it?"
+msgstr "Kî werdigire?"
+
+msgid "Timing and repetition"
+msgstr "Demajok û dubarekirin"
+
+msgid "The message"
+msgstr "Peyam"
+
+msgid "Days since last login"
+msgstr "Roj ji têketina dawî"
+
+msgid "Registered users who have never purchased. The message is sent once the account is older than the days below."
+msgstr "Bikarhênerên tomarkirî yên ku qet kirîn nekirine. Peyam dema hesab ji rojên jêrîn kevintir be tê şandin."
+
+msgid "Logged-in users with products left in their cart. The message is sent once the cart has been untouched for the hours below."
+msgstr "Bikarhênerên têketî yên ku berhem di selika wan de maye. Peyam dema selik ji bo saetên jêrîn destnedayî be tê şandin."
+
+msgid "Customers who bought exactly once. Repetition is controlled only by the cooldown."
+msgstr "Mişteriyên ku tenê carekê kirrîne. Dubarekirin tenê bi navbera dubarekirinê tê kontrolkirin."
+
+msgid "Customers whose last purchase is older than the at-risk window in the Settings tab."
+msgstr "Mişteriyên ku kirîna wan a dawî ji maweya xetereyê ya di taba Mîhengan de kevintir e."
+
+msgid "Users who have not logged in for the number of days below."
+msgstr "Bikarhênerên ku ji bo rojên jêrîn têneketine."
+
+msgid "How do automation rules work?"
+msgstr "Rêzikên otomasyonê çawa dixebitin?"
+
+msgid "Rules run automatically every hour and message the users who match the trigger at that moment."
+msgstr "Rêzik her saetê bi xweber dixebitin û peyamê ji bikarhênerên ku wê gavê bi şertan re digunicin re dişînin."
+
+msgid "Each user receives a rule at most once per cooldown window. Use a very large cooldown to send it only once ever."
+msgstr "Her bikarhêner her rêzikê herî zêde carekê di navbera dubarekirinê de werdigire. Ji bo şandina tenê carekê, navberê pir mezin deyne."
+
+msgid "Unsubscribed users are always skipped. Results appear in the Campaigns tab with the \"Auto:\" prefix."
+msgstr "Bikarhênerên ku dev jê berdane her tim tên derbaskirin. Encam di taba Kampanyayan de bi pêşgira \"Xweber:\" tên nîşandan."
+
+msgid "Quick recipes"
+msgstr "Rêsetên bilez"
+
+msgid "Welcome coupon"
+msgstr "Kupona bixêrhatinê"
+
+msgid "Never purchased + 7 days + a personal coupon"
+msgstr "Qet kirîn nekirine + 7 roj + kupona kesane"
+
+msgid "Cart reminder"
+msgstr "Bibîrxistina selikê"
+
+msgid "Abandoned cart + 24 hours untouched"
+msgstr "Selika berdayî + 24 saet destnedayî"
+
+msgid "Win-back"
+msgstr "Vegerandina mişterî"
+
+msgid "At-risk customers + a personal coupon"
+msgstr "Mişteriyên di xetereyê de + kupona kesane"
+
+msgid "Tip: to try it out, create a rule with \"Never purchased\", 0 days and cooldown 1 — then check the Campaigns tab after the next hourly run."
+msgstr "Nîşe: ji bo ceribandinê, rêzikekê bi \"Qet kirîn nekirine\", 0 roj û navbera 1 çêke — piştî xebitandina saetê ya pêş, taba Kampanyayan binêre."
+
+msgid "🛒 {status} — order #{order_number}\n⏰ {order_date} {order_time}\n👤 {customer_name} — {customer_phone}\n📦 Items:\n{products}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+msgstr "🛒 {status} — ferman #{order_number}\n⏰ {order_date} {order_time}\n👤 {customer_name} — {customer_phone}\n📦 Hêman:\n{products}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+
+msgid "Notifications"
+msgstr "Agahdarî"
+
+msgid "Send Telegram messages to any group, channel or private chat the moment orders are placed or change status."
+msgstr "Di gava danîn an guherîna rewşa fermanê de, peyama Telegramê ji her kom, kanal an chata taybet re bişîne."
+
+msgid "New order placed (any payment state)"
+msgstr "Fermana nû hat danîn (bêyî rewşa dayînê)"
+
+msgid "Destination"
+msgstr "Armanc"
+
+msgid "Destination chat ID"
+msgstr "Nasnameya chata armancê"
+
+msgid "Numeric Telegram chat ID (groups and channels start with -100) or a public channel @username."
+msgstr "Nasnameya hejmarî ya chata Telegramê (kom û kanal bi -100 dest pê dikin) an @usernameya kanala giştî."
+
+msgid "Add the bot to your group (as a member) or channel (as an administrator), then get the chat ID with a helper bot such as @RawDataBot — or just send a test below."
+msgstr "Botê li koma xwe (wek endam) an kanala xwe (wek rêveber) zêde bike, paşê nasnameya chatê bi boteke alîkar wek @RawDataBot bigire — an li jêr testekê bişîne."
+
+msgid "Order events"
+msgstr "Bûyerên fermanê"
+
+msgid "Events"
+msgstr "Bûyer"
+
+msgid "Message template"
+msgstr "Şablona peyamê"
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {payment_method}, {shipping_method}, {order_url}, {customer_note}"
+msgstr "Şûngirên fermanê: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {payment_method}, {shipping_method}, {order_url}, {customer_note}"
+
+msgid "Add notification"
+msgstr "Agahdariyê zêde bike"
+
+msgid "Edit notification"
+msgstr "Agahdariyê biguherîne"
+
+msgid "Save notification"
+msgstr "Agahdariyê tomar bike"
+
+msgid "Notification saved."
+msgstr "Agahdarî hat tomarkirin."
+
+msgid "Notification deleted."
+msgstr "Agahdarî hat jêbirin."
+
+msgid "No notification rules yet"
+msgstr "Hîn rêzikên agahdariyê tune ne"
+
+msgid "Add a rule below — messages are sent the moment a matching order event happens."
+msgstr "Li jêr rêzikekê zêde bike — peyam di heman gava bûyera fermanê de tên şandin."
+
+msgid "Send test to this chat"
+msgstr "Testê ji vê chatê re bişîne"
+
+msgid "Please select at least one order event."
+msgstr "Ji kerema xwe herî kêm bûyereke fermanê hilbijêre."
+
+msgid "Telegram is not configured yet — set the bot token in the Settings tab first."
+msgstr "Telegram hîn nehatiye sazkirin — pêşî tokena botê di taba Mîhengan de deyne."
+
+msgid "How do order notifications work?"
+msgstr "Agahdariyên fermanan çawa dixebitin?"
+
+msgid "Messages are sent instantly on the order event — \"New order placed\" fires the moment the order is created, before any payment."
+msgstr "Peyam tavilê bi bûyerê re tên şandin — \"Fermana nû hat danîn\" di gava afirandina fermanê de, berî her dayînê, dixebite."
+
+msgid "Each rule sends only to its own chat ID — nothing is ever broadcast anywhere else."
+msgstr "Her rêzik tenê ji nasnameya chata xwe re dişîne — tu peyam qet naçe cihekî din."
+
+msgid "The bot must be an administrator of a channel to post in it; for groups, being a member is enough."
+msgstr "Ji bo şandina di kanalê de, bot divê rêveberê kanalê be; ji bo koman, endambûn bes e."
+
+msgid "Sending is non-blocking, so the customer checkout is never slowed down."
+msgstr "Şandin asteng nake, lewma dayîna mişterî qet hêdî nabe."
+
+msgid "Billing e-mail address."
+msgstr "Navnîşana e-nameya fatûreyê."
+
+msgid "Billing first and last name of the customer."
+msgstr "Nav û paşnavê fatûreyê yê mişterî."
+
+msgid "Billing phone number."
+msgstr "Hejmara têlefonê ya fatûreyê."
+
+msgid "Chat on Telegram"
+msgstr "Li ser Telegramê biaxive"
+
+msgid "Connected successfully — bot @%s is ready."
+msgstr "Girêdan serkeftî — bota @%s amade ye."
+
+msgid "Could not connect to the Telegram API (HTTP %d). Check the token — and if Telegram is blocked on this server, set a relay URL below."
+msgstr "Girêdana bi APIya Telegramê re çênebû (HTTP %d). Tokenê kontrol bike — û ger Telegram li ser vê serverê hatibe astengkirin, URLya rêlêyê li jêr deyne."
+
+msgid "Current order status name."
+msgstr "Navê rewşa niha ya fermanê."
+
+msgid "Date the order was placed (site date format)."
+msgstr "Dîroka danîna fermanê (formata dîroka malperê)."
+
+msgid "Direct link to the order edit screen in the admin."
+msgstr "Girêdana rasterast a rûpela guhertina fermanê di rêveberiyê de."
+
+msgid "Install a WooCommerce SMS plugin (such as WP SMS or PersianWooCommerce SMS) and it will appear in this list automatically — its existing gateway settings are reused with no extra setup."
+msgstr "Ger pêveke SMS a WooCommerce (wek WP SMS an PersianWooCommerce SMS) saz bikî, bi xweber di vê lîsteyê de xuya dibe — mîhengên derîyê wê yên heyî bêyî sazkirina zêde tên bikaranîn."
+
+msgid "Internal database ID of the order."
+msgstr "Nasnameya navxweyî ya fermanê di danegehê de."
+
+msgid "IPPanel is not fully configured."
+msgstr "IPPanel bi temamî nehatiye sazkirin."
+
+msgid "Last order from"
+msgstr "Fermana dawî ji"
+
+msgid "Last order until"
+msgstr "Fermana dawî heta"
+
+msgid "Leave empty to use the official API. If api.telegram.org is blocked on your server, enter the address of a relay you control (for example a Cloudflare Worker) that forwards requests to it."
+msgstr "Ji bo bikaranîna APIya fermî vala bihêle. Ger api.telegram.org li ser servera te hatibe astengkirin, navnîşana rêlêyeke ku tu kontrol dikî (wek Cloudflare Worker) û daxwazan pêşve dibe, binivîse."
+
+msgid "List of ordered items with quantities, one per line."
+msgstr "Lîsteya hêmanên fermanê bi hejmaran, her yek di rêzekê de."
+
+msgid "Note the customer left at checkout."
+msgstr "Nîşeya ku mişterî di dema dayînê de nivîsandiye."
+
+msgid "Order number as shown to the customer."
+msgstr "Hejmara fermanê wek ku ji mişterî re tê nîşandan."
+
+msgid "Order total including the currency symbol."
+msgstr "Giştiya fermanê bi nîşana diravî re."
+
+msgid "Payment gateway title."
+msgstr "Sernavê deriyê dayînê."
+
+msgid "Placeholder guide"
+msgstr "Rêbera şûngiran"
+
+msgid "Shipping method title."
+msgstr "Sernavê rêbaza şandinê."
+
+msgid "Telegram API relay URL"
+msgstr "URLya rêlêya APIya Telegramê"
+
+msgid "Test connection"
+msgstr "Testa girêdanê"
+
+msgid "The custom webhook works with any SMS panel in any country — set the URL and request body your panel expects. Panels such as IranPayamak connect this way too."
+msgstr "Webhooka taybet bi her panela SMS re li her welatî dixebite — URL û naveroka daxwazê ya ku panela te hêvî dike saz bike. Panelên wek IranPayamak jî bi vî awayî tên girêdan."
+
+msgid "The test could not be sent — check the configuration details and try again."
+msgstr "Test nehat şandin — hûrguliyên sazkirinê kontrol bike û dîsa biceribîne."
+
+msgid "Time the order was placed (site time format)."
+msgstr "Dema danîna fermanê (formata dema malperê)."
+
+
+msgid "Add your own gateway with a few lines in a small plugin or your theme functions.php — the new provider ID then appears in the settings and can be used in country-routing rules:"
+msgstr "Bi çend rêzikan di pêvekeke biçûk an functions.php ya temaya xwe de derîyê xwe zêde bike — nasnameya dabînkerê nû di mîhengan de xuya dibe û di rêzikên rêvekirina welatan de jî tê bikaranîn:"
+
+msgid "Admin page controller (all tabs)."
+msgstr "Kontrolkera rûpela rêveberiyê (hemû tab)."
+
+msgid "Architecture"
+msgstr "Avanî"
+
+msgid "Automation rules and the hourly runner."
+msgstr "Rêzikên otomasyonê û xebitandina saetane."
+
+msgid "Batched CSV exports."
+msgstr "Derxistinên CSV bi komikan."
+
+msgid "Campaigns, A/B split, scheduling, conversion and revenue tracking."
+msgstr "Kampanya, dabeşkirina A/B, demajok, şopandina veguherîn û dahatê."
+
+msgid "Channels (e-mail / SMS / Telegram), providers, routing, send queue."
+msgstr "Kanal (e-name / SMS / Telegram), dabînker, rêvekirin, dora şandinê."
+
+msgid "Copy the Worker address (it looks like https://my-relay.your-name.workers.dev)."
+msgstr "Navnîşana Workerê kopî bike (wek https://my-relay.your-name.workers.dev xuya dike)."
+
+msgid "Create a free account at workers.cloudflare.com and add a new Worker."
+msgstr "Li workers.cloudflare.com hesabeke belaş çêke û Workerekî nû zêde bike."
+
+msgid "Data storage"
+msgstr "Hilanîna daneyan"
+
+msgid "Every campaign e-mail carries a tokenized unsubscribe link. A valid click sets the _advanced_reports_optout user meta, and opted-out users are excluded from all campaigns and automation rules."
+msgstr "Her e-nameya kampanyayê girêdaneke betalkirinê ya bi tokenê ewle heye. Klîka derbasdar meta _advanced_reports_optout tomar dike û bikarhênerên vekişiyayî ji hemû kampanya û rêzikên otomasyonê tên derxistin."
+
+msgid "If your server cannot reach api.telegram.org (the connection test fails with a network error), route the plugin through a free relay you control. It takes about five minutes:"
+msgstr "Ger servera te nikaribe bigihîje api.telegram.org (testa girêdanê bi xeletiya torê têk diçe), pêvekê di rêlêyeke belaş a ku tu kontrol dikî re derbas bike. Nêzîkî pênc deqîqeyan digire:"
+
+msgid "Instant Telegram order notifications."
+msgstr "Agahdariyên fermanan ên tavilê li Telegramê."
+
+msgid "Main class: hook wiring, dashboard widget, digest, unsubscribe."
+msgstr "Klasa sereke: girêdana hookan, wîdjeta dashboardê, kurteya heftane, betalkirina abonetiyê."
+
+msgid "Paste that address into \"Telegram API relay URL\" in the Settings tab and click \"Test connection\"."
+msgstr "Wê navnîşanê di \"URLya rêlêya APIya Telegramê\" de di taba Mîhengan de deyne û \"Testa girêdanê\" bitikîne."
+
+msgid "Personal single-use coupon generation."
+msgstr "Afirandina kupona kesane ya yekcarî."
+
+msgid "Registering a custom SMS provider"
+msgstr "Tomarkirina dabînkerê SMS ê taybet"
+
+msgid "Replace the Worker code with the snippet below and click Deploy."
+msgstr "Koda Workerê bi perçeya jêrîn biguherîne û Deploy bitikîne."
+
+msgid "Responsibility"
+msgstr "Berpirsiyarî"
+
+msgid "REST routes and WP-CLI commands."
+msgstr "Rêyên REST û fermanên WP-CLI."
+
+msgid "Segment queries for both order storages, RFM, trends."
+msgstr "Lêpirsînên beşan ji bo her du cihên hilanîna fermanan, RFM, rewş."
+
+msgid "Settings storage and sanitization."
+msgstr "Hilanîn û paqijkirina mîhengan."
+
+msgid "Shipped locales: Persian (fa_IR), Kurdish Sorani (ckb) and Kurdish Kurmanji (kmr). Edit the .po files in the languages folder and rebuild the binary catalogs with the build-mo.ps1 script."
+msgstr "Zimanên pêve: Farisî (fa_IR), Kurdiya Soranî (ckb) û Kurdiya Kurmancî (kmr). Pelên .po di peldanka languages de biguherîne û katalogên binary bi skrîpta build-mo.ps1 ji nû ve ava bike."
+
+msgid "Telegram relay setup (for blocked hosts)"
+msgstr "Sazkirina rêlêya Telegramê (ji bo hostên astengkirî)"
+
+msgid "The relay simply forwards requests to Telegram — your bot token travels through it, so keep the Worker address private."
+msgstr "Rêlê tenê daxwazan ji Telegramê re pêşve dibe — tokena bota te tê re derbas dibe, lewma navnîşana Workerê veşartî bihêle."
+
+msgid "Translations"
+msgstr "Werger"
+
+msgid "Two custom tables hold campaigns and their recipients. Options store settings, automation rules, notification rules and trend history. Follow-up data lives in user meta."
+msgstr "Du tabloyên taybet kampanya û wergirên wan digirin. Mîheng, rêzikên otomasyonê, rêzikên agahdariyê û dîroka rewşê di options de tên hilanîn. Daneyên şopandinê di meta bikarhêner de ne."
+
+msgid "Unsubscribe links"
+msgstr "Girêdanên betalkirina abonetiyê"
+
+
+msgid "💸 Coupon: %1$s — discount: %2$s"
+msgstr "💸 Kupon: %1$s — erzankirin: %2$s"
+
+msgid "Any orders"
+msgstr "Hemû ferman"
+
+msgid "Any source"
+msgstr "Hemû çavkanî"
+
+msgid "API"
+msgstr "API"
+
+msgid "Coupon codes used on the order."
+msgstr "Kodên kuponê yên di fermanê de hatine bikaranîn."
+
+msgid "Coupon condition"
+msgstr "Şerta kuponê"
+
+msgid "Created manually by an administrator"
+msgstr "Bi destan ji aliyê rêveberî ve hatiye çêkirin"
+
+msgid "How the order was created (website, manual, API)."
+msgstr "Awayê çêkirina fermanê (malper, destan, API)."
+
+msgid "Manual (administrator)"
+msgstr "Destan (rêveber)"
+
+msgid "Only orders with a coupon"
+msgstr "Tenê fermanên bi kuponê"
+
+msgid "Only orders without a coupon"
+msgstr "Tenê fermanên bê kuponê"
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {subtotal}, {discount}, {coupon_codes}, {coupon_line}, {created_via}, {payment_method}, {shipping_method}, {order_url}, {customer_note}"
+msgstr "Şûngirên fermanê: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {subtotal}, {discount}, {coupon_codes}, {coupon_line}, {created_via}, {payment_method}, {shipping_method}, {order_url}, {customer_note}"
+
+msgid "Order source"
+msgstr "Çavkaniya fermanê"
+
+msgid "Order subtotal before discounts."
+msgstr "Giştiya fermanê berî erzankirinan."
+
+msgid "Placed by the customer on the website"
+msgstr "Ji aliyê mişterî ve li ser malperê hatiye danîn"
+
+msgid "Ready-made discount line — appears only when a coupon was used, otherwise the whole line is removed."
+msgstr "Rêza erzankirinê ya amade — tenê dema kupon hatibe bikaranîn xuya dibe, wekî din hemû rêz tê rakirin."
+
+msgid "Total discount amount."
+msgstr "Mîqdara giştî ya erzankirinê."
+
+msgid "Use two rules with opposite conditions to phrase messages differently — for example one rule only for orders with a coupon and another only for orders without."
+msgstr "Ji bo peyamên cuda, du rêzikan bi şertên dijber çêke — wek mînak yek tenê ji bo fermanên bi kuponê û ya din tenê ji bo yên bê kuponê."
+
+msgid "Website checkout"
+msgstr "Dayîna malperê"
+
+
+msgid "📝 Last note: %s"
+msgstr "📝 Nîşeya dawî: %s"
+
+msgid "Content of the most recent order note."
+msgstr "Naveroka nîşeya dawî ya fermanê."
+
+msgid "Example: the \"New order note\" event with a keyword such as \"license\" routes license notes from plugins like SpotPlayer to a support chat."
+msgstr "Mînak: bûyera \"Nîşeya nû ya fermanê\" bi peyveke wek \"lîsans\", nîşeyên lîsansê yên pêvekên wek SpotPlayer ji chata piştgiriyê re dişîne."
+
+msgid "New order note added (by any plugin or admin)"
+msgstr "Nîşeya nû ya fermanê (ji aliyê her pêvek an rêveberî)"
+
+msgid "Note keyword filter"
+msgstr "Fîltera peyva nîşeyê"
+
+msgid "Only send when the added note contains this phrase. Strongly recommended for the note event — otherwise WooCommerce's automatic status notes will also trigger messages. Leave empty to match every note."
+msgstr "Tenê dema nîşeya zêdekirî ev hevok tê de hebe bişîne. Ji bo bûyera nîşeyê bi tundî tê pêşniyarkirin — wekî din nîşeyên xweber ên guherîna rewşê yên WooCommerce jî peyaman dişînin. Ji bo lihevhatina bi her nîşeyê re vala bihêle."
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {subtotal}, {discount}, {coupon_codes}, {coupon_line}, {created_via}, {payment_method}, {shipping_method}, {order_url}, {customer_note}, {note_content}, {last_note}, {note_line}"
+msgstr "Şûngirên fermanê: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {subtotal}, {discount}, {coupon_codes}, {coupon_line}, {created_via}, {payment_method}, {shipping_method}, {order_url}, {customer_note}, {note_content}, {last_note}, {note_line}"
+
+msgid "Ready-made line with the latest note — appears only when the order has notes, otherwise the whole line is removed."
+msgstr "Rêza amade bi nîşeya dawî — tenê dema ferman nîşe hebe xuya dibe, wekî din hemû rêz tê rakirin."
+
+msgid "Text of the note that triggered the notification (note event only)."
+msgstr "Nivîsa nîşeya ku agahdarî çalak kiriye (tenê di bûyera nîşeyê de)."
+
+
+msgid "↩️ Refund: order #{order_number}\n👤 {customer_name} — 💰 {total}\n🔗 {order_url}"
+msgstr "↩️ Vegerandina pere: ferman #{order_number}\n👤 {customer_name} — 💰 {total}\n🔗 {order_url}"
+
+msgid "⚠️ License problem!\n{note_content}\nOrder #{order_number} — {customer_name} — {customer_phone}\n🔗 {order_url}"
+msgstr "⚠️ Pirsgirêka lîsansê!\n{note_content}\nFerman #{order_number} — {customer_name} — {customer_phone}\n🔗 {order_url}"
+
+msgid "✅ Order #{order_number} completed\n👤 {customer_name} — 💰 {total}\n{coupon_line}\n{note_line}"
+msgstr "✅ Ferman #{order_number} temam bû\n👤 {customer_name} — 💰 {total}\n{coupon_line}\n{note_line}"
+
+msgid "👤 Manual order created by an administrator\nOrder #{order_number} — {customer_name}\n{products}\n💰 {total}"
+msgstr "👤 Fermana destan ji aliyê rêveberî ve hat tomarkirin\nFerman #{order_number} — {customer_name}\n{products}\n💰 {total}"
+
+msgid "💸 Order with coupon {coupon_codes}\nOrder #{order_number} — {customer_name}\nSubtotal: {subtotal} — discount: {discount}\n💰 Paid: {total}"
+msgstr "💸 Ferman bi kupona {coupon_codes}\nFerman #{order_number} — {customer_name}\nGiştiya destpêkê: {subtotal} — erzankirin: {discount}\n💰 Hat dayîn: {total}"
+
+msgid "🔑 {note_content}\nOrder #{order_number} — {customer_name}\n{products}"
+msgstr "🔑 {note_content}\nFerman #{order_number} — {customer_name}\n{products}"
+
+msgid "🚨 Problem: order #{order_number} is now {status}\n👤 {customer_name} — {customer_phone}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+msgstr "🚨 Pirsgirêk: ferman #{order_number} niha {status} e\n👤 {customer_name} — {customer_phone}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+
+msgid "Cancelled / failed alert"
+msgstr "Hişyariya betalkirin / têkçûyî"
+
+msgid "Completed order (smart)"
+msgstr "Fermana temambûyî (aqilmend)"
+
+msgid "Completion message with automatic coupon and note lines."
+msgstr "Peyama temambûnê bi rêzên xweber ên kupon û nîşeyê."
+
+msgid "Fires when a plugin adds a success note containing the keyword."
+msgstr "Dema pêvekek nîşeya serkeftinê ya bi peyvê tomar bike dixebite."
+
+msgid "Full details the moment any order is placed, before payment."
+msgstr "Hûrguliyên temam di gava danîna her fermanê de, berî dayînê."
+
+msgid "Instant warning when an order is cancelled or its payment fails."
+msgstr "Hişyariya tavilê dema fermanek tê betalkirin an dayîna wê têk diçe."
+
+msgid "license created"
+msgstr "lîsans hat çêkirin"
+
+msgid "License error alert"
+msgstr "Hişyariya xeletiya lîsansê"
+
+msgid "License issued (SpotPlayer-style)"
+msgstr "Lîsans hat derxistin (wek SpotPlayer)"
+
+msgid "license was not issued"
+msgstr "lîsans nehat derxistin"
+
+msgid "Manual order by admin"
+msgstr "Fermana destan a rêveberî"
+
+msgid "New order alert"
+msgstr "Hişyariya fermana nû"
+
+msgid "Notifies when an order is refunded."
+msgstr "Dema ferman tê vegerandin agahdar dike."
+
+msgid "Only orders created manually in the admin."
+msgstr "Tenê fermanên ku bi destan di rêveberiyê de tên tomarkirin."
+
+msgid "Open a template, click Use, set the destination chat ID and save — ready in under a minute. Everything stays editable before and after saving."
+msgstr "Şablonekê veke, \"Bikaranîn\" bitikîne, nasnameya chata armancê deyne û tomar bike — di bin deqîqeyekê de amade ye. Her tişt berî û piştî tomarkirinê tê guhertin."
+
+msgid "Order with a coupon"
+msgstr "Ferman bi kuponê"
+
+msgid "Ready-made templates"
+msgstr "Şablonên amade"
+
+msgid "Refund issued"
+msgstr "Vegerandina pere"
+
+msgid "Routes failure notes straight to your private chat."
+msgstr "Nîşeyên xeletiyê rasterast ji chata te ya taybet re dişîne."
+
+msgid "Shows the coupon code and the amount paid after discount."
+msgstr "Koda kuponê û mîqdara dayî piştî erzankirinê nîşan dide."
+
+msgid "Use this template"
+msgstr "Vê şablonê bikar bîne"
+
+
+msgid "Enter a real order number to render the template with its actual data."
+msgstr "Hejmareke fermaneke rastîn binivîse da ku şablon bi daneyên rastîn ên wê fermanê were çêkirin."
+
+msgid "Example: the \"New order note\" event with a keyword such as \"license\" routes success notes from license or membership plugins to a support chat."
+msgstr "Mînak: bûyera \"Nîşeya nû ya fermanê\" bi peyveke wek \"lîsans\", nîşeyên serkeftinê yên pêvekên lîsans an endamtiyê ji chata piştgiriyê re dişîne."
+
+msgid "License / access issued"
+msgstr "Derxistina lîsans / gihîştinê"
+
+msgid "Order not found."
+msgstr "Ferman nehat dîtin."
+
+msgid "Test order ID (optional)"
+msgstr "Nasnameya fermanê ji bo testê (vebijarkî)"
+
+msgid "Test sent with real order data — note: this order does not match the rule conditions and would not be notified in reality."
+msgstr "Test bi daneyên rastîn ên fermanê hat şandin — nîşe: ev ferman bi şertên rêzikê re li hev nayê û di rastiyê de agahdarî wernedigirt."
+
+msgid "Test sent with real order data — this order matches the rule conditions."
+msgstr "Test bi daneyên rastîn ên fermanê hat şandin — ev ferman bi şertên rêzikê re li hev tê."
+
+
+msgid "Excluded roles"
+msgstr "Rolên derxistî"
+
+msgid "Users with these roles are hidden from all segments, campaigns and automation rules. Site administrators and shop managers are excluded by default."
+msgstr "Bikarhênerên bi van rolan ji hemû beşan, kampanyayan û rêzikên otomasyonê tên veşartin. Rêveberê giştî û rêveberê dikanê ji hêla bingehîn ve tên derxistin."
+
+
+msgid "%s failed recipients were queued again and are being resent."
+msgstr "%s wergirên têkçûyî dîsa ketin dorê û ji nû ve tên şandin."
+
+msgid "Backup and restore"
+msgstr "Piştgirî û vegerandin"
+
+msgid "Campaign and automation messages are paused between these hours (site time) and resume automatically afterwards. Order notifications are operational and are always sent instantly. Leave empty to disable."
+msgstr "Peyamên kampanya û otomasyonê di navbera van saetan de (dema malperê) tên rawestandin û paşê bi xweber didomin. Agahdariyên fermanan operasyonel in û her tim tavilê tên şandin. Ji bo neçalakirinê vala bihêle."
+
+msgid "Configuration imported successfully."
+msgstr "Sazkirin bi serkeftî hat hawirdekirin."
+
+msgid "Converted"
+msgstr "Veguherî"
+
+msgid "Coupon"
+msgstr "Kupon"
+
+msgid "Destination (chat ID, e-mail, or phone)"
+msgstr "Armanc (nasnameya chatê, e-name an têlefon)"
+
+msgid "Download all settings, automation rules and notification rules as one JSON file — restore it on this or any other site. Campaign history is not included."
+msgstr "Hemû mîheng, rêzikên otomasyonê û rêzikên agahdariyê wek pelekî JSON daxe — û li vê an her malpereke din vegerîne. Dîroka kampanyayan nayê hesibandin."
+
+msgid "Error"
+msgstr "Xeletî"
+
+msgid "Export configuration"
+msgstr "Sazkirinê derxe"
+
+msgid "From your Meta WhatsApp Business app. Note: messaging users outside the 24-hour window requires a pre-approved template on Meta's side."
+msgstr "Ji sepana WhatsApp Business a Meta. Nîşe: peyama ji bikarhênerên derveyî pencereya 24 saetan şablonek pêş-pejirandî li aliyê Meta pêwîst dike."
+
+msgid "Import configuration"
+msgstr "Sazkirinê hawirde bike"
+
+msgid "Import failed — please upload a valid Smart Remarketing for WooCommerce configuration file."
+msgstr "Hawirdekirin têk çû — ji kerema xwe pelekî sazkirinê yê derbasdar ê Smart Remarketing for WooCommerce bar bike."
+
+msgid "Optional: also send the weekly digest to this Telegram chat ID."
+msgstr "Vebijarkî: kurteya heftane ji vê nasnameya chata Telegramê re jî bişîne."
+
+msgid "Phone number ID"
+msgstr "Nasnameya hejmara têlefonê"
+
+msgid "Quiet hours"
+msgstr "Saetên bêdengiyê"
+
+msgid "Retry failed recipients"
+msgstr "Ji bo têkçûyiyan dîsa biceribîne"
+
+msgid "Sent: %1$s · Failed: %2$s · Conversions: %3$s"
+msgstr "Şandî: %1$s · Têkçûyî: %2$s · Veguherîn: %3$s"
+
+msgid "Status"
+msgstr "Rewş"
+
+msgid "WhatsApp Cloud API is not fully configured."
+msgstr "WhatsApp Cloud API bi temamî nehatiye sazkirin."
+
+
+msgid "Security reminders"
+msgstr "Bibîrxistinên ewlehiyê"
+
+msgid "Bot tokens and SMS panel keys are stored unencrypted in the database — anyone with admin or database access can read them."
+msgstr "Tokenên botê û mifteyên panela SMS bêyî şîfrekirin di danegehê de tên hilanîn — her kesê bigihîje rêveberiyê an danegehê dikare wan bibîne."
+
+msgid "The configuration export file contains these keys — treat it like a password and never share or upload it publicly."
+msgstr "Pelê derxistina sazkirinê van mifteyan dihewîne — wek şîfreyekê pê re bike û qet bi giştî parve neke an bar neke."
+
+msgid "Good to know"
+msgstr "Baş e ku bizanibî"
+
+msgid "Telegram order notifications are fire-and-forget: delivery failures are not logged, so checkout is never slowed down. Use the rule's test button to troubleshoot."
+msgstr "Agahdariyên Telegramê yên fermanan \"bişîne û ji bîr bike\" ne: xeletiyên gihandinê nayên tomarkirin da ku dayîna mişterî qet hêdî nebe. Ji bo çareserkirinê bişkoja testê ya rêzikê bikar bîne."
+
+msgid "The first run of a new automation rule may match many users at once; the hourly batch cap drains the queue gradually over a few hours — this is expected."
+msgstr "Xebitandina yekem a rêzikeke nû ya otomasyonê dibe ku bi gelek bikarhêneran re bigunce; sînorê komika saetane dorê hêdî hêdî di çend saetan de vala dike — ev asayî ye."
+
+msgid "The \"New order note\" event without a keyword also fires for WooCommerce's automatic status notes — set a keyword to avoid noise."
+msgstr "Bûyera \"Nîşeya nû ya fermanê\" bêyî peyvekê, ji bo nîşeyên xweber ên guherîna rewşê yên WooCommerce jî dixebite — ji bo dûrketina ji deng peyvekê deyne."
+
+msgid "Order placeholders such as {coupon_line} belong to notification rules; campaigns use the user placeholders such as {first_name} and {coupon} — the two sets are separate."
+msgstr "Şûngirên fermanê wek {coupon_line} yên rêzikên agahdariyê ne; kampanya şûngirên bikarhêner wek {first_name} û {coupon} bikar tînin — ev du kom cuda ne."
+
+msgid "Smart Remarketing"
+msgstr "Remarketinga Jîr"
+
+msgid "Start hour"
+msgstr "Saeta destpêkê"
+
+msgid "End hour"
+msgstr "Saeta dawiyê"
+
+msgid "Quiet from %1$s until %2$s — campaign and automation messages are held during this window and sent after %2$s."
+msgstr "Ji saet %1$s heta %2$s bêdengî ye — peyamên kampanya û otomasyonê di vê navberê de tên ragirtin û piştî %2$s tên şandin."
+
+msgid "Quiet hours are off — fill in both hours to enable them."
+msgstr "Saetên bêdengiyê neçalak in — ji bo çalakkirinê herdu saetan binivîse."
+
+msgid "All members"
+msgstr "Hemû endam"
+
+msgid "Every registered member of the site, excluding the roles hidden in the settings — ideal for store-wide announcements and discount campaigns. Unsubscribed users are skipped automatically, and buyers are marked with a badge."
+msgstr "Hemû endamên tomarkirî yên malperê, ji bilî wan rolên ku di mîhengan de hatine veşartin — ji bo ragihandinên giştî û kampanyayên daşikandinê guncav e. Bikarhênerên ku abonetî betal kirine bixweber tên derbaskirin û kirrîdar bi nîşanekê hatine diyarkirin."
+
+msgid "Automation run skipped — quiet hours."
+msgstr "Xebata otomasyonê hat derbaskirin — saetên bêdengiyê."
+
+msgid "Rule \"%1$s\" matched %2$d users and created a campaign."
+msgstr "Qaîdeya «%1$s» bi %2$d bikarhêneran re hat guncandin û kampanyayek çêkir."
+
+msgid "Rule \"%s\" matched users but the campaign could not be created."
+msgstr "Qaîdeya «%s» bikarhêner dîtin lê kampanya nehat çêkirin."
+
+msgid "Campaign sending"
+msgstr "Şandina kampanyayê"
+
+msgid "Order notification"
+msgstr "Agahdariya fermanê"
+
+msgid "System"
+msgstr "Sîstem"
+
+msgid "Send to %1$s failed: %2$s"
+msgstr "Şandina bo %1$s têk çû: %2$s"
+
+msgid "Message sent to %s."
+msgstr "Peyam ji %s re hat şandin."
+
+msgid "Queue run: %1$d processed, %2$d sent, %3$d failed."
+msgstr "Xebata rêzê: %1$d hate kirin, %2$d hate şandin, %3$d têk çû."
+
+msgid "Rule \"%1$s\": e-mail for order #%2$s failed: %3$s"
+msgstr "Qaîdeya «%1$s»: e-nameya fermana #%2$s têk çû: %3$s"
+
+msgid "Rule \"%1$s\" sent an e-mail for order #%2$s."
+msgstr "Qaîdeya «%1$s» ji bo fermana #%2$s e-name şand."
+
+msgid "Rule \"%1$s\": SMS for order #%2$s queued."
+msgstr "Qaîdeya «%1$s»: SMSa fermana #%2$s ket rêzê."
+
+msgid "Rule \"%1$s\": Telegram message for order #%2$s dispatched."
+msgstr "Qaîdeya «%1$s»: peyama Telegramê ya fermana #%2$s hat şandin."
+
+msgid "Logs"
+msgstr "Tomar"
+
+msgid "A/B test results"
+msgstr "Encamên testa A/B"
+
+msgid "Variant"
+msgstr "Guherto"
+
+msgid "Winner"
+msgstr "Serketî"
+
+msgid "The difference is statistically reliable: variant %s is the winner."
+msgstr "Cudahî ji aliyê amarî ve pêbawer e: guhertoya %s serketî ye."
+
+msgid "No reliable difference yet — this gap could easily be pure chance."
+msgstr "Hîn cudahiyeke pêbawer tune — ev ferq bi hêsanî dikare tenê şans be."
+
+msgid "The sample is still too small for a reliable verdict — let both variants keep running."
+msgstr "Nimûne hîn ji bo biryareke pêbawer pir biçûk e — bila herdu guherto berdewam bin."
+
+msgid "Log cleared."
+msgstr "Tomar hatin paqijkirin."
+
+msgid "What the plugin does in the background: campaign sends, automation runs and order notifications. Failures always show up here — check this tab first when a message does not arrive."
+msgstr "Karên paşxaneyê yên pêvekê: şandina kampanyayan, xebata otomasyonê û agahdariyên fermanan. Têkçûn her tim li vir tên tomarkirin — dema peyamek negihîje, pêşî li vê tabê binêre."
+
+msgid "Tip: enable debug mode in the Settings tab to also record successful sends and skipped runs."
+msgstr "Şîret: moda debugê di taba mîhengan de veke da ku şandinên serketî û xebatên derbaskirî jî bên tomarkirin."
+
+msgid "Search log entries"
+msgstr "Di tomaran de bigere"
+
+msgid "Search log entries…"
+msgstr "Di tomaran de bigere…"
+
+msgid "Entry type"
+msgstr "Cureya tomarê"
+
+msgid "All types"
+msgstr "Hemû cure"
+
+msgid "Entry status"
+msgstr "Rewşa tomarê"
+
+msgid "All statuses"
+msgstr "Hemû rewş"
+
+msgid "Success"
+msgstr "Serketî"
+
+msgid "Debug"
+msgstr "Debug"
+
+msgid "Clear log"
+msgstr "Tomaran paqij bike"
+
+msgid "Time"
+msgstr "Dem"
+
+msgid "Type"
+msgstr "Cure"
+
+msgid "Context"
+msgstr "Girêdayî"
+
+msgid "Details"
+msgstr "Kitekit"
+
+msgid "Entries older than 30 days are removed automatically."
+msgstr "Tomarên kevintir ji 30 rojan bixweber tên jêbirin."
+
+msgid "No log entries yet"
+msgstr "Hîn tu tomar tune"
+
+msgid "Background activity will appear here as soon as campaigns, automation rules or notifications run."
+msgstr "Gava kampanya, qaîdeyên otomasyonê an agahdarî bixebitin, çalakiya paşxaneyê dê li vir xuya bibe."
+
+msgid "Debug mode"
+msgstr "Moda debugê"
+
+msgid "Also record successful sends and skipped runs in the Logs tab."
+msgstr "Şandinên serketî û xebatên derbaskirî jî di taba tomaran de bên tomarkirin."
+
+msgid "Useful while diagnosing delivery problems. Leave off during normal use — failures are always logged either way."
+msgstr "Ji bo tespîtkirina pirsgirêkên şandinê bikêr e. Di bikaranîna asayî de girtî bihêle — têkçûn her hal her tim tên tomarkirin."

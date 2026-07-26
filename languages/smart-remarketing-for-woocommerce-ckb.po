@@ -1,0 +1,1554 @@
+# Kurdish (Sorani) translation for Smart Remarketing for WooCommerce.
+msgid ""
+msgstr ""
+"Project-Id-Version: Smart Remarketing for WooCommerce 5.3.1\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ckb\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: smart-remarketing-for-woocommerce\n"
+
+msgid "[%s] Weekly customer report"
+msgstr "[%s] ڕاپۆرتی هەفتانەی کڕیاران"
+
+msgid "&laquo; Previous"
+msgstr "&laquo; پێشوو"
+
+msgid "%1$s — %2$s"
+msgstr "%1$s — %2$s"
+
+msgid "%1$s items — %2$s"
+msgstr "%1$s دانە — %2$s"
+
+msgid "%s ago"
+msgstr "%s لەمەوبەر"
+
+msgid "A conversion is counted when a campaign recipient later places a paid order. Pending messages are sent automatically in the background."
+msgstr "گۆڕان کاتێک دەژمێردرێت کە وەرگرێکی کەمپین دواتر داواکارییەکی پارەدراو تۆمار بکات. نامە چاوەڕوانەکان بە شێوەی خۆکار لە پاشبنەما دەنێردرێن."
+
+msgid "A special offer from {site_name}"
+msgstr "پێشنیازێکی تایبەت لە {site_name}"
+
+msgid "Abandoned carts"
+msgstr "سەبەتە بەجێهێڵراوەکان"
+
+msgid "Account SID"
+msgstr "ناسنامەی هەژمار (SID)"
+
+msgid "Actions"
+msgstr "کردارەکان"
+
+msgid "Smart Remarketing for WooCommerce"
+msgstr "ڕیمارکێتینگی زیرەک"
+
+msgid "Smart Remarketing for WooCommerce requires PHP 7.4 or higher."
+msgstr "ڕیمارکێتینگی زیرەک پێویستی بە PHP 7.4 یان سەرووتر هەیە."
+
+msgid "Smart Remarketing for WooCommerce requires WooCommerce. Please install and activate WooCommerce first."
+msgstr "ڕیمارکێتینگی زیرەک پێویستی بە ووکۆمێرس هەیە. تکایە سەرەتا ووکۆمێرس دابمەزرێنە و چالاکی بکە."
+
+msgid "Amount"
+msgstr "بڕ"
+
+msgid "API key"
+msgstr "کلیلی API"
+
+msgid "At-risk customers"
+msgstr "کڕیارانی لە مەترسیدا"
+
+msgid "At-risk window (days)"
+msgstr "ماوەی مەترسی (ڕۆژ)"
+
+msgid "Auth token"
+msgstr "تۆکنی ڕێگەپێدان"
+
+msgid "Campaign"
+msgstr "کەمپین"
+
+msgid "Campaign conversions in the last 7 days: %s"
+msgstr "گۆڕانەکانی کەمپین لە ۷ ڕۆژی ڕابردوودا: %s"
+
+msgid "Campaign created. Messages are being sent in the background."
+msgstr "کەمپین دروستکرا. نامەکان لە پاشبنەما دەنێردرێن."
+
+msgid "Campaign name"
+msgstr "ناوی کەمپین"
+
+msgid "Campaigns"
+msgstr "کەمپینەکان"
+
+msgid "Campaigns created in the last 7 days: %s"
+msgstr "کەمپینە دروستکراوەکان لە ۷ ڕۆژی ڕابردوودا: %s"
+
+msgid "Cart"
+msgstr "سەبەتە"
+
+msgid "Cart items"
+msgstr "کاڵاکانی سەبەتە"
+
+msgid "Cart total"
+msgstr "کۆی سەبەتە"
+
+msgid "Channel"
+msgstr "کەناڵ"
+
+msgid "Chat on WhatsApp"
+msgstr "گفتوگۆ لە واتسئاپ"
+
+msgid "Code prefix"
+msgstr "پێشگری کۆد"
+
+msgid "configure a provider in Settings first"
+msgstr "سەرەتا لە ڕێکخستنەکان دابینکەرێک ڕێکبخە"
+
+msgid "Contacted"
+msgstr "پەیوەندی کرا"
+
+msgid "Conversion rate"
+msgstr "ڕێژەی گۆڕان"
+
+msgid "Conversions"
+msgstr "گۆڕانەکان"
+
+msgid "Could not save. Please try again."
+msgstr "پاشەکەوت نەکرا. تکایە دووبارە هەوڵ بدەرەوە."
+
+msgid "Create a personal single-use coupon for every recipient (used by the {coupon} placeholder)"
+msgstr "بۆ هەر وەرگرێک کۆپۆنێکی تایبەتی یەکجارەکی دروست بکە (لە شوێنگرەوەی {coupon} بەکاردێت)"
+
+msgid "Create campaign and start sending"
+msgstr "دروستکردنی کەمپین و دەستپێکردنی ناردن"
+
+msgid "Create your first campaign from the Report tab: select users and click \"Send message\"."
+msgstr "یەکەم کەمپینت لە تابی ڕاپۆرتەوە دروست بکە: بەکارهێنەران هەڵبژێرە و کرتە لە «ناردنی نامە» بکە."
+
+msgid "Custom webhook"
+msgstr "وێبهووکی تایبەتی"
+
+msgid "Custom webhook (works with any SMS panel)"
+msgstr "وێبهووکی تایبەتی (لەگەڵ هەر پانێڵێکی SMS کاردەکات)"
+
+msgid "Customers whose last purchase is older than this many days are shown as at-risk."
+msgstr "ئەو کڕیارانەی دوایین کڕینیان کۆنترە لەم ژمارە ڕۆژە، وەک لە مەترسیدا پیشان دەدرێن."
+
+msgid "Date"
+msgstr "بەروار"
+
+msgid "Default country calling code"
+msgstr "کۆدی وڵاتی بنەڕەت"
+
+msgid "Default message templates"
+msgstr "قاڵبە بنەڕەتەکانی نامە"
+
+msgid "Digits only, without +. Used to convert local numbers starting with 0 into international format for SMS and WhatsApp (e.g. 98, 1, 44, 964)."
+msgstr "تەنیا ژمارە، بەبێ +. بۆ گۆڕینی ژمارە ناوخۆییەکان کە بە 0 دەست پێدەکەن بۆ شێوەی نێودەوڵەتی بۆ SMS و واتسئاپ (بۆ نموونە 98، 1، 44، 964)."
+
+msgid "Discount type"
+msgstr "جۆری داشکاندن"
+
+msgid "E-mail"
+msgstr "ئیمەیڵ"
+
+msgid "E-mail body"
+msgstr "دەقی ئیمەیڵ"
+
+msgid "E-mail subject"
+msgstr "بابەتی ئیمەیڵ"
+
+msgid "Edit user"
+msgstr "دەستکاری بەکارهێنەر"
+
+msgid "Everyone in this segment (with current filters)"
+msgstr "هەموو ئەندامانی ئەم بەشە (بە فلتەرە ئێستاکان)"
+
+msgid "Expires after (days)"
+msgstr "بەسەرچوون دوای (ڕۆژ)"
+
+msgid "Export CSV"
+msgstr "هەناردەی CSV"
+
+msgid "Extra headers"
+msgstr "سەرپەڕە زیادەکان"
+
+msgid "Failed"
+msgstr "سەرنەکەوتوو"
+
+msgid "Filter"
+msgstr "فلتەر"
+
+msgid "First name"
+msgstr "ناو"
+
+msgid "Fixed cart discount"
+msgstr "داشکاندنی جێگیری سەبەتە"
+
+msgid "Follow-up"
+msgstr "بەدواداچوون"
+
+msgid "Follow-up status"
+msgstr "دۆخی بەدواداچوون"
+
+msgid "From number"
+msgstr "ژمارەی نێردەر"
+
+msgid "General"
+msgstr "گشتی"
+
+msgid "Hi {first_name}! We miss you at {site_name}. Use code {coupon} for a special discount."
+msgstr "سڵاو {first_name}! لە {site_name} بێریت دەکەین. کۆدی {coupon} بەکاربهێنە بۆ داشکاندنی تایبەت."
+
+msgid "Hi {first_name},\n\nWe noticed you have not completed a purchase yet. Use the code {coupon} at checkout for a special discount.\n\nSee you soon,\n{site_name}"
+msgstr "سڵاو {first_name}،\n\nتێبینیمان کرد هێشتا کڕینێکت تەواو نەکردووە. کۆدی {coupon} لە کاتی پارەداندا بەکاربهێنە بۆ داشکاندنی تایبەت.\n\nبە هیوای بینینەوە،\n{site_name}"
+
+msgid "ID"
+msgstr "ناسنامە"
+
+msgid "Invalid e-mail address."
+msgstr "ناونیشانی ئیمەیڵ نادروستە."
+
+msgid "Kavenegar is not fully configured."
+msgstr "کاوەنەگار بە تەواوی ڕێکنەخراوە."
+
+msgid "Last login"
+msgstr "دوایین چوونەژوورەوە"
+
+msgid "Last name"
+msgstr "پاشناو"
+
+msgid "Last order"
+msgstr "دوایین داواکاری"
+
+msgid "Last order (GMT)"
+msgstr "دوایین داواکاری (GMT)"
+
+msgid "Leave empty to use the site admin e-mail."
+msgstr "بەتاڵی بهێڵەرەوە بۆ بەکارهێنانی ئیمەیڵی بەڕێوەبەری ماڵپەڕ."
+
+msgid "MeliPayamak is not fully configured."
+msgstr "مەلی‌پەیامەک بە تەواوی ڕێکنەخراوە."
+
+msgid "Message"
+msgstr "نامە"
+
+msgid "Messages sent in the last 7 days: %s"
+msgstr "نامە نێردراوەکان لە ۷ ڕۆژی ڕابردوودا: %s"
+
+msgid "Name"
+msgstr "ناو"
+
+msgid "Never purchased"
+msgstr "هەرگیز نەیکڕیوە"
+
+msgid "New"
+msgstr "نوێ"
+
+msgid "New campaign"
+msgstr "کەمپینی نوێ"
+
+msgid "Next &raquo;"
+msgstr "دواتر &raquo;"
+
+msgid "No campaigns yet"
+msgstr "هێشتا هیچ کەمپینێک نییە"
+
+msgid "No SMS provider is configured."
+msgstr "هیچ دابینکەرێکی SMS ڕێکنەخراوە."
+
+msgid "No SMS provider is configured. Configure one in the Settings tab first."
+msgstr "هیچ دابینکەرێکی SMS ڕێکنەخراوە. سەرەتا لە تابی ڕێکخستنەکان یەکێک ڕێکبخە."
+
+msgid "No users found"
+msgstr "هیچ بەکارهێنەرێک نەدۆزرایەوە"
+
+msgid "No users in this segment match the current filters."
+msgstr "هیچ بەکارهێنەرێک لەم بەشەدا لەگەڵ فلتەرە ئێستاکان ناگونجێت."
+
+msgid "Not available"
+msgstr "بەردەست نییە"
+
+msgid "Note"
+msgstr "تێبینی"
+
+msgid "Note…"
+msgstr "تێبینی…"
+
+msgid "One header per line as \"Name: value\"."
+msgstr "هەر سەرپەڕەیەک لە دێڕێکدا بە شێوەی «ناو: بەها»."
+
+msgid "One-time buyers"
+msgstr "کڕیارانی یەکجارەکی"
+
+msgid "Optional — used in the Campaigns tab"
+msgstr "ئارەزوومەندانە — لە تابی کەمپینەکان بەکاردێت"
+
+msgid "Password"
+msgstr "وشەی نهێنی"
+
+msgid "Pending"
+msgstr "چاوەڕوان"
+
+msgid "Percentage discount"
+msgstr "داشکاندنی سەدی"
+
+msgid "Personal coupon created by Smart Remarketing for WooCommerce (campaign #%d)."
+msgstr "کۆپۆنی تایبەتی دروستکراو لەلایەن ڕیمارکێتینگی زیرەک (کەمپین #%d)."
+
+msgid "Personal coupons"
+msgstr "کۆپۆنە تایبەتییەکان"
+
+msgid "Phone"
+msgstr "تەلەفۆن"
+
+msgid "Placeholders: {first_name}, {last_name}, {display_name}, {email}, {phone}, {site_name}, {coupon}"
+msgstr "شوێنگرەوەکان: {first_name}، {last_name}، {display_name}، {email}، {phone}، {site_name}، {coupon}"
+
+msgid "Placeholders: {phone}, {message}. JSON is detected and encoded safely."
+msgstr "شوێنگرەوەکان: {phone}، {message}. JSON بە خۆکاری دەناسرێتەوە و بە سەلامەتی کۆد دەکرێت."
+
+msgid "Please select at least one user first."
+msgstr "تکایە سەرەتا بەلایەنی کەمەوە یەک بەکارهێنەر هەڵبژێرە."
+
+msgid "Please write a message before creating a campaign."
+msgstr "تکایە پێش دروستکردنی کەمپین نامەیەک بنووسە."
+
+msgid "Provider"
+msgstr "دابینکەر"
+
+msgid "Purchases are counted from completed, processing and on-hold orders in both WooCommerce order storages. Guest purchases matching a registered e-mail also count. Data is cached for up to 15 minutes — use Refresh for the latest numbers."
+msgstr "کڕینەکان لە داواکارییە تەواوبووەکان، لە جێبەجێکردن و هەڵپەسێردراوەکان لە هەردوو شوێنی هەڵگرتنی داواکاری ووکۆمێرس دەژمێردرێن. کڕینی میوان بە ئیمەیڵی تۆمارکراویش دەژمێردرێت. داتاکان بۆ ماوەی ۱۵ خولەک کاش دەکرێن — بۆ نوێترین ژمارەکان «نوێکردنەوە» بەکاربهێنە."
+
+msgid "Recipients"
+msgstr "وەرگرەکان"
+
+msgid "Refresh"
+msgstr "نوێکردنەوە"
+
+msgid "Registered"
+msgstr "بەرواری تۆمارکردن"
+
+msgid "Registered from"
+msgstr "تۆمارکراو لە"
+
+msgid "Registered until"
+msgstr "تۆمارکراو تا"
+
+msgid "Report"
+msgstr "ڕاپۆرت"
+
+msgid "Request body"
+msgstr "لەشی داواکاری"
+
+msgid "Reset filters"
+msgstr "سڕینەوەی فلتەرەکان"
+
+msgid "Responded"
+msgstr "وەڵامی دایەوە"
+
+msgid "Save"
+msgstr "پاشەکەوت"
+
+msgid "Saved."
+msgstr "پاشەکەوت کرا."
+
+msgid "Search by name or e-mail…"
+msgstr "گەڕان بە ناو یان ئیمەیڵ…"
+
+msgid "Search users"
+msgstr "گەڕانی بەکارهێنەران"
+
+msgid "Segment"
+msgstr "بەش"
+
+msgid "Selected users only"
+msgstr "تەنیا بەکارهێنەرە هەڵبژێردراوەکان"
+
+msgid "Send a weekly summary of all segments and campaign results."
+msgstr "ناردنی پوختەی هەفتانەی هەموو بەشەکان و ئەنجامەکانی کەمپین."
+
+msgid "Send message"
+msgstr "ناردنی نامە"
+
+msgid "Sender number"
+msgstr "ژمارەی نێردەر"
+
+msgid "Sent"
+msgstr "نێردراو"
+
+msgid "Settings"
+msgstr "ڕێکخستنەکان"
+
+msgid "Showing %1$s–%2$s of %3$s users"
+msgstr "پیشاندانی %1$s–%2$s لە %3$s بەکارهێنەر"
+
+msgid "SMS"
+msgstr "SMS"
+
+msgid "SMS provider"
+msgstr "دابینکەری SMS"
+
+msgid "SMS template"
+msgstr "قاڵبی SMS"
+
+msgid "The campaign could not be created. Please try again."
+msgstr "کەمپین دروست نەکرا. تکایە دووبارە هەوڵ بدەرەوە."
+
+msgid "The custom webhook works with any SMS panel in any country — set the URL and request body your panel expects."
+msgstr "وێبهووکی تایبەتی لەگەڵ هەر پانێڵێکی SMS لە هەر وڵاتێک کاردەکات — ئەو URL و لەشی داواکارییە ڕێکبخە کە پانێڵەکەت چاوەڕوانی دەکات."
+
+msgid "The SMS provider rejected the message."
+msgstr "دابینکەری SMS نامەکەی ڕەتکردەوە."
+
+msgid "The SMS provider returned HTTP %d."
+msgstr "دابینکەری SMS کۆدی HTTP %d گەڕاندەوە."
+
+msgid "The user has no phone number."
+msgstr "بەکارهێنەرەکە ژمارەی تەلەفۆنی نییە."
+
+msgid "The webhook URL is not configured."
+msgstr "URLی وێبهووک ڕێکنەخراوە."
+
+msgid "This segment is currently empty."
+msgstr "ئەم بەشە لە ئێستادا بەتاڵە."
+
+msgid "Twilio is not fully configured."
+msgstr "Twilio بە تەواوی ڕێکنەخراوە."
+
+msgid "User no longer exists."
+msgstr "بەکارهێنەرەکە چیتر بوونی نییە."
+
+msgid "Username"
+msgstr "ناوی بەکارهێنەر"
+
+msgid "View campaigns"
+msgstr "بینینی کەمپینەکان"
+
+msgid "Webhook URL"
+msgstr "URLی وێبهووک"
+
+msgid "Weekly customer report"
+msgstr "ڕاپۆرتی هەفتانەی کڕیاران"
+
+msgid "Weekly e-mail digest"
+msgstr "پوختەی ئیمەیڵی هەفتانە"
+
+msgid "With personal coupons"
+msgstr "بە کۆپۆنی تایبەتی"
+
+msgid "wp_mail() failed. Check your site e-mail configuration."
+msgstr "wp_mail() سەرکەوتوو نەبوو. ڕێکخستنی ئیمەیڵی ماڵپەڕەکەت بپشکنە."
+
+msgid "You do not have permission to access this page."
+msgstr "تۆ مۆڵەتی دەستگەیشتنت بەم پەڕەیە نییە."
+
+msgid "Automatic — use an installed SMS plugin when available"
+msgstr "خۆکار — بەکارهێنانی پلاگینی SMSی دامەزراو ئەگەر هەبێت"
+
+msgid "If no provider is selected, the first detected SMS plugin is used automatically."
+msgstr "ئەگەر هیچ دابینکەرێک هەڵنەبژێردرێت، یەکەم پلاگینی SMSی دۆزراوە بە خۆکاری بەکاردەهێنرێت."
+
+msgid "WP SMS plugin (installed)"
+msgstr "پلاگینی WP SMS (دامەزراوە)"
+
+msgid "PersianWooCommerce SMS plugin (installed)"
+msgstr "پلاگینی PersianWooCommerce SMS (دامەزراوە)"
+
+msgid "Digits plugin (installed)"
+msgstr "پلاگینی Digits (دامەزراوە)"
+
+msgid "The WP SMS plugin is not active."
+msgstr "پلاگینی WP SMS چالاک نییە."
+
+msgid "The installed SMS plugin could not send the message."
+msgstr "پلاگینی SMSی دامەزراو نەیتوانی نامەکە بنێرێت."
+
+msgid "The installed SMS plugin does not expose a compatible sending function."
+msgstr "پلاگینی SMSی دامەزراو فەنکشنێکی ناردنی گونجاو دابین ناکات."
+
+msgid "Country-based routing"
+msgstr "ڕێدۆزی لەسەر بنەمای وڵات"
+
+msgid "Send different countries through different providers — for example Iranian numbers through a local panel and everything else through Twilio."
+msgstr "وڵاتە جیاوازەکان لە ڕێگەی دابینکەری جیاوازەوە بنێرە — بۆ نموونە ژمارەکانی ئێران لە پانێڵی ناوخۆیی و ئەوانی تر لە Twilio."
+
+msgid "One rule per line as \"country code = provider ID\", e.g. 98=kavenegar or 1=twilio. Longer prefixes win. Numbers that match no rule use the default provider above."
+msgstr "هەر یاسایەک لە دێڕێکدا بە شێوەی «کۆدی وڵات = ناسنامەی دابینکەر»، بۆ نموونە 98=kavenegar یان 1=twilio. پێشگری درێژتر پێشینەیی هەیە. ئەو ژمارانەی لەگەڵ هیچ یاسایەک ناگونجێن دابینکەری بنەڕەتی سەرەوە بەکاردەهێنن."
+
+msgid "Available provider IDs: %s"
+msgstr "ناسنامەکانی دابینکەری بەردەست: %s"
+
+msgid "Data removal"
+msgstr "سڕینەوەی داتا"
+
+msgid "Remove all plugin data (campaigns, logs, settings and tables) when the plugin is deleted."
+msgstr "سڕینەوەی هەموو داتای پلاگین (کەمپینەکان، تۆمارەکان، ڕێکخستنەکان و خشتەکان) لە کاتی سڕینەوەی پلاگین."
+
+msgid "Leave disabled to keep your data safe across reinstalls and updates. Updates never remove data either way."
+msgstr "بۆ پاراستنی داتاکانت لە کاتی دامەزراندنەوە و نوێکردنەوەدا، ناچالاکی بهێڵەرەوە. نوێکردنەوەکان بە هەر حاڵ هیچ داتایەک ناسڕنەوە."
+
+msgid "%1$s sent — last: %2$s"
+msgstr "%1$s نێردراو — دوایین: %2$s"
+
+msgid "A user will not receive this rule again within this many days."
+msgstr "هەر بەکارهێنەرێک تا ئەم ژمارە ڕۆژە دووبارە ئەم یاسایە وەرناگرێت."
+
+msgid "A/B test — send a second variant to half of the recipients"
+msgstr "تاقیکردنەوەی A/B — ناردنی وەشانی دووەم بۆ نیوەی وەرگرەکان"
+
+msgid "Add a rule below — it will run automatically every hour."
+msgstr "لە خوارەوە یاسایەک زیاد بکە — هەر کاتژمێرێک بە خۆکاری جێبەجێ دەبێت."
+
+msgid "Add rule"
+msgstr "زیادکردنی یاسا"
+
+msgid "At risk"
+msgstr "لە مەترسیدا"
+
+msgid "Auto: %s"
+msgstr "خۆکار: %s"
+
+msgid "Automation"
+msgstr "ئۆتۆماسیۆن"
+
+msgid "Bought product ID"
+msgstr "ناسنامەی کاڵای کڕدراو"
+
+msgid "Champions"
+msgstr "پاڵەوانەکان"
+
+msgid "Cooldown (days)"
+msgstr "ماوەی دووبارەبوونەوە (ڕۆژ)"
+
+msgid "Create a bot with @BotFather and paste the token here. Users need a Telegram chat ID stored in the telegram_chat_id user meta (or use the advanced_reports_telegram_chat_id_key filter)."
+msgstr "بە @BotFather بۆتێک دروست بکە و تۆکنەکە لێرە دابنێ. بەکارهێنەران پێویستە ناسنامەی چاتی تێلێگرامیان لە مێتای telegram_chat_id هەبێت (یان فلتەری advanced_reports_telegram_chat_id_key بەکاربهێنە)."
+
+msgid "Daily history of segment sizes. Data is recorded once per day."
+msgstr "مێژووی ڕۆژانەی قەبارەی بەشەکان. داتاکان ڕۆژی جارێک تۆمار دەکرێن."
+
+msgid "Days after registration"
+msgstr "ڕۆژ دوای تۆمارکردن"
+
+msgid "Delete"
+msgstr "سڕینەوە"
+
+msgid "Edit rule"
+msgstr "دەستکاری یاسا"
+
+msgid "Enabled"
+msgstr "چالاک"
+
+msgid "Every hour, users entering this segment receive the message automatically."
+msgstr "هەر کاتژمێرێک، ئەو بەکارهێنەرانەی دەچنە ناو ئەم بەشە بە خۆکاری نامەکە وەردەگرن."
+
+msgid "Exclude product ID"
+msgstr "ناسنامەی کاڵای دەرکراو"
+
+msgid "Hibernating"
+msgstr "خەوتوو"
+
+msgid "Invalid unsubscribe link."
+msgstr "بەستەری وازهێنان نادروستە."
+
+msgid "Leave empty to send immediately."
+msgstr "بۆ ناردنی دەستبەجێ بەتاڵی بهێڵەرەوە."
+
+msgid "Loyal customers"
+msgstr "کڕیارە دڵسۆزەکان"
+
+msgid "Message (variant B)"
+msgstr "نامە (وەشانی B)"
+
+msgid "Messages"
+msgstr "نامەکان"
+
+msgid "No automation rules yet"
+msgstr "هێشتا هیچ یاسایەکی ئۆتۆماسیۆن نییە"
+
+msgid "No trend data yet. Counts are recorded daily — check back tomorrow."
+msgstr "هێشتا داتای ڕەوت نییە. ژمارەکان ڕۆژانە تۆمار دەکرێن — سبەینێ سەردانی بکەرەوە."
+
+msgid "Orders"
+msgstr "داواکارییەکان"
+
+msgid "Product targeting"
+msgstr "ئامانجگرتنی کاڵا"
+
+msgid "Promising"
+msgstr "بەئومێد"
+
+msgid "Regular"
+msgstr "ئاسایی"
+
+msgid "Revenue"
+msgstr "داهات"
+
+msgid "RFM analysis"
+msgstr "شیکاری RFM"
+
+msgid "RFM data requires WooCommerce analytics lookup tables and at least one paid order."
+msgstr "داتای RFM پێویستی بە خشتەکانی شیکاری ووکۆمێرس و بەلایەنی کەمەوە یەک داواکاری پارەدراو هەیە."
+
+msgid "RFM segment"
+msgstr "بەشی RFM"
+
+msgid "Rule deleted."
+msgstr "یاساکە سڕایەوە."
+
+msgid "Rule name"
+msgstr "ناوی یاسا"
+
+msgid "Rule saved."
+msgstr "یاساکە پاشەکەوت کرا."
+
+msgid "Runs"
+msgstr "جێبەجێکردنەکان"
+
+msgid "Save rule"
+msgstr "پاشەکەوتکردنی یاسا"
+
+msgid "Schedule (optional)"
+msgstr "خشتەبەندی (ئارەزوومەندانە)"
+
+msgid "Send a test to me"
+msgstr "تاقیکردنەوەیەک بۆ من بنێرە"
+
+msgid "Telegram"
+msgstr "تێلێگرام"
+
+msgid "Telegram bot token"
+msgstr "تۆکنی بۆتی تێلێگرام"
+
+msgid "Telegram is not configured."
+msgstr "تێلێگرام ڕێکنەخراوە."
+
+msgid "Test message sent. Check your inbox or phone."
+msgstr "نامەی تاقیکردنەوە نێردرا. سندوقی ئیمەیڵ یان مۆبایلەکەت بپشکنە."
+
+msgid "The user has no Telegram chat ID."
+msgstr "بەکارهێنەرەکە ناسنامەی چاتی تێلێگرامی نییە."
+
+msgid "The user has unsubscribed."
+msgstr "بەکارهێنەرەکە وازی هێناوە."
+
+msgid "Top customers by total spend (paid orders)."
+msgstr "باشترین کڕیارەکان بەپێی کۆی کڕین (داواکارییە پارەدراوەکان)."
+
+msgid "Total spent"
+msgstr "کۆی کڕین"
+
+msgid "Trends"
+msgstr "ڕەوتەکان"
+
+msgid "Trigger segment"
+msgstr "بەشی ئامانج"
+
+msgid "Unsubscribe from these e-mails"
+msgstr "وازهێنان لەم ئیمەیڵانە"
+
+msgid "You have been unsubscribed and will not receive further messages from this shop."
+msgstr "وازت هێنا و چیتر هیچ نامەیەک لەم فرۆشگایە وەرناگریت."
+
+msgid "Filter by follow-up"
+msgstr "فلتەر بەپێی بەدواداچوون"
+
+msgid "All users"
+msgstr "هەموو بەکارهێنەران"
+
+msgid "No answer"
+msgstr "وەڵامی نەدایەوە"
+
+msgid "All follow-ups"
+msgstr "هەموو بەدواداچووەکان"
+
+msgid "Due today"
+msgstr "بەدواداچوونی ئەمڕۆ"
+
+msgid "Follow-up filter active — showing matching users from all segments."
+msgstr "فلتەری بەدواداچوون چالاکە — بەکارهێنەرە گونجاوەکان لە هەموو بەشەکانەوە پیشان دەدرێن."
+
+msgid "Purchased"
+msgstr "کڕی"
+
+msgid "Next follow-up"
+msgstr "بەدواداچوونی داهاتوو"
+
+msgid "Status since %s"
+msgstr "دۆخ لە %s"
+
+msgid "Follow-ups due today"
+msgstr "بەدواداچوونەکانی ئەمڕۆ"
+
+msgid "All channels"
+msgstr "هەموو کەناڵەکان"
+
+msgid "All endpoints require the manage_woocommerce capability. Use an Application Password for external access."
+msgstr "هەموو ئێندپۆینتەکان پێویستیان بە دەسەڵاتی manage_woocommerce هەیە. بۆ دەستگەیشتنی دەرەکی Application Password بەکاربهێنە."
+
+msgid "All RFM segments"
+msgstr "هەموو بەشەکانی RFM"
+
+msgid "Available filters for developers:"
+msgstr "فلتەرە بەردەستەکان بۆ گەشەپێدەران:"
+
+msgid "Candidate Digits send-function names."
+msgstr "ناوی فەنکشنە بەربژێرەکانی ناردنی Digits."
+
+msgid "Cart untouched for (hours)"
+msgstr "سەبەتەی دەستنەدراو بۆ ماوەی (کاتژمێر)"
+
+msgid "Cron events"
+msgstr "ڕووداوەکانی کرۆن"
+
+msgid "Database tables"
+msgstr "خشتەکانی داتابەیس"
+
+msgid "Developer guide"
+msgstr "ڕێبەری گەشەپێدەر"
+
+msgid "E-mail address, phone number, or Telegram chat ID."
+msgstr "ناونیشانی ئیمەیڵ، ژمارەی تەلەفۆن یان ناسنامەی چاتی تێلێگرام."
+
+msgid "For \"Never purchased\": days since registration. For \"Inactive users\": days since last login."
+msgstr "بۆ «هەرگیز نەیکڕیوە»: ڕۆژەکان لە تۆمارکردنەوە. بۆ «بەکارهێنەرە ناچالاکەکان»: ڕۆژەکان لە دوایین چوونەژوورەوە."
+
+msgid "Guide"
+msgstr "ڕێبەر"
+
+msgid "Highest spend"
+msgstr "زۆرترین کڕین"
+
+msgid "Inactive users (no login)"
+msgstr "بەکارهێنەرە ناچالاکەکان (بێ چوونەژوورەوە)"
+
+msgid "Leave empty to send it to yourself."
+msgstr "بۆ ناردن بۆ خۆت بەتاڵی بهێڵەرەوە."
+
+msgid "Maximum customers analyzed in the RFM tab."
+msgstr "زۆرترین کڕیاری شیکراو لە تابی RFM."
+
+msgid "Maximum recipients per campaign."
+msgstr "زۆرترین وەرگر بۆ هەر کەمپینێک."
+
+msgid "Maximum users messaged per automation run."
+msgstr "زۆرترین بەکارهێنەر لە هەر جێبەجێکردنێکی ئۆتۆماسیۆن."
+
+msgid "Message placeholders"
+msgstr "شوێنگرەوەکانی نامە"
+
+msgid "Message placeholders are replaced per recipient when sending."
+msgstr "شوێنگرەوەکانی نامە لە کاتی ناردندا بۆ هەر وەرگرێک دەگۆڕدرێن."
+
+msgid "Minimum orders"
+msgstr "کەمترین داواکاری"
+
+msgid "Most orders"
+msgstr "زۆرترین داواکاری"
+
+msgid "Most recent"
+msgstr "نوێترین"
+
+msgid "Only applies to the abandoned-cart trigger. 0 disables the wait."
+msgstr "تەنیا بۆ ڕاگری سەبەتەی بەجێهێڵراو جێبەجێ دەبێت. سفر واتە بێ چاوەڕوانی."
+
+msgid "Order statuses that count as a purchase."
+msgstr "دۆخەکانی داواکاری کە بە کڕین دەژمێردرێن."
+
+msgid "Process the send queue now."
+msgstr "جێبەجێکردنی دەستبەجێی ڕیزی ناردن."
+
+msgid "Recipient"
+msgstr "وەرگر"
+
+msgid "Records daily segment counts."
+msgstr "تۆمارکردنی ڕۆژانەی ژمارەی بەشەکان."
+
+msgid "Register custom SMS providers."
+msgstr "تۆمارکردنی دابینکەرە تایبەتییەکانی SMS."
+
+msgid "REST API"
+msgstr "REST API"
+
+msgid "Run automation rules now."
+msgstr "جێبەجێکردنی دەستبەجێی یاساکانی ئۆتۆماسیۆن."
+
+msgid "Runs automation rules every hour."
+msgstr "یاساکانی ئۆتۆماسیۆن هەر کاتژمێرێک جێبەجێ دەکات."
+
+msgid "Search campaigns…"
+msgstr "گەڕانی کەمپینەکان…"
+
+msgid "Segment cache lifetime in seconds."
+msgstr "ماوەی کاشی بەشەکان بە چرکە."
+
+msgid "Segment counts."
+msgstr "ژمارەی بەشەکان."
+
+msgid "Send a test message"
+msgstr "ناردنی نامەی تاقیکردنەوە"
+
+msgid "Sends queued messages in batches."
+msgstr "نامەکانی ڕیز بە کۆمەڵ دەنێرێت."
+
+msgid "Sends the weekly digest."
+msgstr "پوختەی هەفتانە دەنێرێت."
+
+msgid "Sort by"
+msgstr "ڕیزکردن بەپێی"
+
+msgid "Telegram bots cannot start a conversation: the user must press Start on your bot first. Store each user's chat ID in the telegram_chat_id user meta."
+msgstr "بۆتەکانی تێلێگرام ناتوانن گفتوگۆ دەست پێبکەن: بەکارهێنەر دەبێت سەرەتا Start لە بۆتەکەت بدات. ناسنامەی چاتی هەر بەکارهێنەرێک لە مێتای telegram_chat_id هەڵبگرە."
+
+msgid "Updates never delete data. Uninstall removes data only when enabled in the settings."
+msgstr "نوێکردنەوەکان هەرگیز داتا ناسڕنەوە. سڕینەوەی پلاگین تەنیا کاتێک داتا دەسڕێتەوە کە لە ڕێکخستنەکاندا چالاک کرابێت."
+
+msgid "User meta key holding the Telegram chat ID."
+msgstr "کلیلی مێتای بەکارهێنەر کە ناسنامەی چاتی تێلێگرام هەڵدەگرێت."
+
+msgid "User meta keys checked for a phone number."
+msgstr "کلیلە مێتاکان کە بۆ ژمارەی تەلەفۆن دەپشکنرێن."
+
+msgid "WP-CLI"
+msgstr "WP-CLI"
+
+msgid "Who receives it?"
+msgstr "کێ وەریدەگرێت؟"
+
+msgid "Timing and repetition"
+msgstr "کاتبەندی و دووبارەبوونەوە"
+
+msgid "The message"
+msgstr "نامەکە"
+
+msgid "Days since last login"
+msgstr "ڕۆژ لە دوایین چوونەژوورەوە"
+
+msgid "Registered users who have never purchased. The message is sent once the account is older than the days below."
+msgstr "ئەو بەکارهێنەرانەی تۆمارکراون و هەرگیز نەیانکڕیوە. نامەکە کاتێک دەنێردرێت کە تەمەنی هەژمارەکە لە ڕۆژەکانی خوارەوە زیاتر بێت."
+
+msgid "Logged-in users with products left in their cart. The message is sent once the cart has been untouched for the hours below."
+msgstr "ئەو بەکارهێنەرانەی چوونەتە ژوورەوە و کاڵا لە سەبەتەکەیاندا ماوەتەوە. نامەکە کاتێک دەنێردرێت کە سەبەتەکە بۆ کاتژمێرەکانی خوارەوە دەستی لێنەدرابێت."
+
+msgid "Customers who bought exactly once. Repetition is controlled only by the cooldown."
+msgstr "ئەو کڕیارانەی تەنیا جارێک کڕیویانە. دووبارەبوونەوە تەنیا بە «ماوەی دووبارەبوونەوە» کۆنترۆڵ دەکرێت."
+
+msgid "Customers whose last purchase is older than the at-risk window in the Settings tab."
+msgstr "ئەو کڕیارانەی دوایین کڕینیان کۆنترە لە «ماوەی مەترسی» لە تابی ڕێکخستنەکان."
+
+msgid "Users who have not logged in for the number of days below."
+msgstr "ئەو بەکارهێنەرانەی بۆ ڕۆژەکانی خوارەوە نەچوونەتە ژوورەوە."
+
+msgid "How do automation rules work?"
+msgstr "یاساکانی ئۆتۆماسیۆن چۆن کاردەکەن؟"
+
+msgid "Rules run automatically every hour and message the users who match the trigger at that moment."
+msgstr "یاساکان هەر کاتژمێرێک بە خۆکاری جێبەجێ دەبن و نامە بۆ ئەو بەکارهێنەرانە دەنێرن کە لەو ساتەدا لەگەڵ مەرجەکان دەگونجێن."
+
+msgid "Each user receives a rule at most once per cooldown window. Use a very large cooldown to send it only once ever."
+msgstr "هەر بەکارهێنەرێک هەر یاسایەک زۆرترین جارێک لە ماوەی دووبارەبوونەوەدا وەردەگرێت. بۆ ناردنی تەنیا جارێک، ماوەکە زۆر گەورە دابنێ."
+
+msgid "Unsubscribed users are always skipped. Results appear in the Campaigns tab with the \"Auto:\" prefix."
+msgstr "ئەو بەکارهێنەرانەی وازیان هێناوە هەمیشە پشتگوێ دەخرێن. ئەنجامەکان لە تابی کەمپینەکان بە پێشگری «خۆکار:» پیشان دەدرێن."
+
+msgid "Quick recipes"
+msgstr "ڕێچکە خێراکان"
+
+msgid "Welcome coupon"
+msgstr "کۆپۆنی بەخێرهاتن"
+
+msgid "Never purchased + 7 days + a personal coupon"
+msgstr "هەرگیز نەیکڕیوە + ۷ ڕۆژ + کۆپۆنی تایبەتی"
+
+msgid "Cart reminder"
+msgstr "بیرخستنەوەی سەبەتە"
+
+msgid "Abandoned cart + 24 hours untouched"
+msgstr "سەبەتەی بەجێهێڵراو + ۲۴ کاتژمێر دەستنەدراو"
+
+msgid "Win-back"
+msgstr "گەڕاندنەوەی کڕیار"
+
+msgid "At-risk customers + a personal coupon"
+msgstr "کڕیارانی لە مەترسیدا + کۆپۆنی تایبەتی"
+
+msgid "Tip: to try it out, create a rule with \"Never purchased\", 0 days and cooldown 1 — then check the Campaigns tab after the next hourly run."
+msgstr "تێبینی: بۆ تاقیکردنەوە، یاسایەک بە «هەرگیز نەیکڕیوە»، ۰ ڕۆژ و ماوەی ۱ دروست بکە — دوای جێبەجێکردنی کاتژمێری داهاتوو، تابی کەمپینەکان ببینە."
+
+msgid "🛒 {status} — order #{order_number}\n⏰ {order_date} {order_time}\n👤 {customer_name} — {customer_phone}\n📦 Items:\n{products}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+msgstr "🛒 {status} — داواکاری #{order_number}\n⏰ {order_date} {order_time}\n👤 {customer_name} — {customer_phone}\n📦 کاڵاکان:\n{products}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+
+msgid "Notifications"
+msgstr "ئاگادارکردنەوەکان"
+
+msgid "Send Telegram messages to any group, channel or private chat the moment orders are placed or change status."
+msgstr "هەمان ساتی تۆمارکردن یان گۆڕینی دۆخی داواکاری، نامەی تێلێگرام بنێرە بۆ هەر گرووپ، کەناڵ یان چاتی تایبەتی."
+
+msgid "New order placed (any payment state)"
+msgstr "داواکاری نوێ تۆمارکرا (بەبێ گوێدانە دۆخی پارەدان)"
+
+msgid "Destination"
+msgstr "مەبەست"
+
+msgid "Destination chat ID"
+msgstr "ناسنامەی چاتی مەبەست"
+
+msgid "Numeric Telegram chat ID (groups and channels start with -100) or a public channel @username."
+msgstr "ناسنامەی ژمارەیی چاتی تێلێگرام (گرووپ و کەناڵەکان بە ‎-100 دەست پێدەکەن) یان @usernameی کەناڵی گشتی."
+
+msgid "Add the bot to your group (as a member) or channel (as an administrator), then get the chat ID with a helper bot such as @RawDataBot — or just send a test below."
+msgstr "بۆتەکە زیاد بکە بۆ گرووپەکەت (وەک ئەندام) یان کەناڵەکەت (وەک بەڕێوەبەر)، پاشان ناسنامەی چات بە بۆتی یاریدەدەر وەک @RawDataBot وەربگرە — یان هەر لێرەدا تاقیکردنەوەیەک بنێرە."
+
+msgid "Order events"
+msgstr "ڕووداوەکانی داواکاری"
+
+msgid "Events"
+msgstr "ڕووداوەکان"
+
+msgid "Message template"
+msgstr "قاڵبی نامە"
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {payment_method}, {shipping_method}, {order_url}, {customer_note}"
+msgstr "شوێنگرەوەکانی داواکاری: {order_number}، {order_id}، {order_date}، {order_time}، {status}، {customer_name}، {customer_phone}، {customer_email}، {products}، {total}، {payment_method}، {shipping_method}، {order_url}، {customer_note}"
+
+msgid "Add notification"
+msgstr "زیادکردنی ئاگادارکردنەوە"
+
+msgid "Edit notification"
+msgstr "دەستکاری ئاگادارکردنەوە"
+
+msgid "Save notification"
+msgstr "پاشەکەوتکردنی ئاگادارکردنەوە"
+
+msgid "Notification saved."
+msgstr "ئاگادارکردنەوەکە پاشەکەوت کرا."
+
+msgid "Notification deleted."
+msgstr "ئاگادارکردنەوەکە سڕایەوە."
+
+msgid "No notification rules yet"
+msgstr "هێشتا هیچ یاسایەکی ئاگادارکردنەوە نییە"
+
+msgid "Add a rule below — messages are sent the moment a matching order event happens."
+msgstr "لە خوارەوە یاسایەک زیاد بکە — نامەکان هەمان ساتی ڕوودانی ڕووداوی داواکاری دەنێردرێن."
+
+msgid "Send test to this chat"
+msgstr "ناردنی تاقیکردنەوە بۆ ئەم چاتە"
+
+msgid "Please select at least one order event."
+msgstr "تکایە بەلایەنی کەمەوە یەک ڕووداوی داواکاری هەڵبژێرە."
+
+msgid "Telegram is not configured yet — set the bot token in the Settings tab first."
+msgstr "تێلێگرام هێشتا ڕێکنەخراوە — سەرەتا تۆکنی بۆتەکە لە تابی ڕێکخستنەکان دابنێ."
+
+msgid "How do order notifications work?"
+msgstr "ئاگادارکردنەوەی داواکارییەکان چۆن کاردەکات؟"
+
+msgid "Messages are sent instantly on the order event — \"New order placed\" fires the moment the order is created, before any payment."
+msgstr "نامەکان دەستبەجێ لەگەڵ ڕووداوەکە دەنێردرێن — «داواکاری نوێ تۆمارکرا» هەمان ساتی دروستبوونی داواکارییەکە و پێش هەر پارەدانێک کاردەکات."
+
+msgid "Each rule sends only to its own chat ID — nothing is ever broadcast anywhere else."
+msgstr "هەر یاسایەک تەنیا بۆ ناسنامەی چاتی خۆی دەنێرێت — هیچ نامەیەک هەرگیز بۆ شوێنی تر ناچێت."
+
+msgid "The bot must be an administrator of a channel to post in it; for groups, being a member is enough."
+msgstr "بۆ ناردن لە کەناڵدا، بۆتەکە دەبێت بەڕێوەبەری کەناڵەکە بێت؛ بۆ گرووپ، ئەندامبوون بەسە."
+
+msgid "Sending is non-blocking, so the customer checkout is never slowed down."
+msgstr "ناردنەکە ڕێگر نییە، بۆیە پارەدانی کڕیار هەرگیز خاو نابێت."
+
+msgid "Billing e-mail address."
+msgstr "ناونیشانی ئیمەیڵی پسوولە."
+
+msgid "Billing first and last name of the customer."
+msgstr "ناو و پاشناوی پسوولەی کڕیار."
+
+msgid "Billing phone number."
+msgstr "ژمارەی تەلەفۆنی پسوولە."
+
+msgid "Chat on Telegram"
+msgstr "گفتوگۆ لە تێلێگرام"
+
+msgid "Connected successfully — bot @%s is ready."
+msgstr "پەیوەندی سەرکەوتوو — بۆتی @%s ئامادەیە."
+
+msgid "Could not connect to the Telegram API (HTTP %d). Check the token — and if Telegram is blocked on this server, set a relay URL below."
+msgstr "پەیوەندی بە APIی تێلێگرام نەکرا (HTTP %d). تۆکنەکە بپشکنە — و ئەگەر تێلێگرام لەم ڕاژەکارە بلۆک کراوە، ناونیشانی ڕیلە لە خوارەوە ڕێکبخە."
+
+msgid "Current order status name."
+msgstr "ناوی دۆخی ئێستای داواکاری."
+
+msgid "Date the order was placed (site date format)."
+msgstr "بەرواری تۆمارکردنی داواکاری (بە شێوەی بەرواری ماڵپەڕ)."
+
+msgid "Direct link to the order edit screen in the admin."
+msgstr "بەستەری ڕاستەوخۆی پەڕەی دەستکاری داواکاری لە بەڕێوەبردندا."
+
+msgid "Install a WooCommerce SMS plugin (such as WP SMS or PersianWooCommerce SMS) and it will appear in this list automatically — its existing gateway settings are reused with no extra setup."
+msgstr "ئەگەر پلاگینێکی SMSی ووکۆمێرس دابمەزرێنیت (وەک WP SMS یان PersianWooCommerce SMS)، بە خۆکاری لەم لیستەدا دەردەکەوێت — ڕێکخستنەکانی دەروازەکەی بەبێ هیچ ڕێکخستنێکی زیادە بەکاردێن."
+
+msgid "Internal database ID of the order."
+msgstr "ناسنامەی ناوخۆیی داواکاری لە داتابەیس."
+
+msgid "IPPanel is not fully configured."
+msgstr "IPPanel بە تەواوی ڕێکنەخراوە."
+
+msgid "Last order from"
+msgstr "دوایین داواکاری لە"
+
+msgid "Last order until"
+msgstr "دوایین داواکاری تا"
+
+msgid "Leave empty to use the official API. If api.telegram.org is blocked on your server, enter the address of a relay you control (for example a Cloudflare Worker) that forwards requests to it."
+msgstr "بۆ بەکارهێنانی APIی فەرمی بەتاڵی بهێڵەرەوە. ئەگەر api.telegram.org لە ڕاژەکارەکەت بلۆک کراوە، ناونیشانی ڕیلەیەک کە خۆت کۆنترۆڵی دەکەیت (بۆ نموونە Cloudflare Worker) و داواکارییەکان دەگوازێتەوە، بنووسە."
+
+msgid "List of ordered items with quantities, one per line."
+msgstr "لیستی کاڵاکانی داواکاری لەگەڵ ژمارە، هەر یەکە لە دێڕێکدا."
+
+msgid "Note the customer left at checkout."
+msgstr "ئەو تێبینییەی کڕیار لە کاتی پارەداندا نووسیویەتی."
+
+msgid "Order number as shown to the customer."
+msgstr "ژمارەی داواکاری وەک ئەوەی بۆ کڕیار پیشان دەدرێت."
+
+msgid "Order total including the currency symbol."
+msgstr "کۆی گشتی داواکاری لەگەڵ هێمای دراو."
+
+msgid "Payment gateway title."
+msgstr "ناونیشانی دەروازەی پارەدان."
+
+msgid "Placeholder guide"
+msgstr "ڕێبەری شوێنگرەوەکان"
+
+msgid "Shipping method title."
+msgstr "ناونیشانی شێوازی گەیاندن."
+
+msgid "Telegram API relay URL"
+msgstr "ناونیشانی ڕیلەی APIی تێلێگرام"
+
+msgid "Test connection"
+msgstr "تاقیکردنەوەی پەیوەندی"
+
+msgid "The custom webhook works with any SMS panel in any country — set the URL and request body your panel expects. Panels such as IranPayamak connect this way too."
+msgstr "وێبهووکی تایبەتی لەگەڵ هەر پانێڵێکی SMS لە هەر وڵاتێک کاردەکات — ئەو URL و لەشی داواکارییە ڕێکبخە کە پانێڵەکەت چاوەڕوانی دەکات. پانێڵەکانی وەک IranPayamak-یش بەم شێوەیە دەبەسترێنەوە."
+
+msgid "The test could not be sent — check the configuration details and try again."
+msgstr "ناردنی تاقیکردنەوە نەکرا — وردەکارییەکانی ڕێکخستن بپشکنە و دووبارە هەوڵ بدەرەوە."
+
+msgid "Time the order was placed (site time format)."
+msgstr "کاتی تۆمارکردنی داواکاری (بە شێوەی کاتی ماڵپەڕ)."
+
+
+msgid "Add your own gateway with a few lines in a small plugin or your theme functions.php — the new provider ID then appears in the settings and can be used in country-routing rules:"
+msgstr "بە چەند دێڕێک لە پلاگینێکی بچووک یان functions.phpی ڕووکارەکەت، دەروازەی خۆت زیاد بکە — ناسنامەی دابینکەرە نوێیەکە لە ڕێکخستنەکاندا دەردەکەوێت و لە یاساکانی ڕێدۆزی وڵاتیش بەکاردێت:"
+
+msgid "Admin page controller (all tabs)."
+msgstr "کۆنترۆڵکەری پەڕەی بەڕێوەبردن (هەموو تابەکان)."
+
+msgid "Architecture"
+msgstr "تەلارسازی"
+
+msgid "Automation rules and the hourly runner."
+msgstr "یاساکانی ئۆتۆماسیۆن و جێبەجێکەری کاتژمێری."
+
+msgid "Batched CSV exports."
+msgstr "هەناردەی CSV بە کۆمەڵ."
+
+msgid "Campaigns, A/B split, scheduling, conversion and revenue tracking."
+msgstr "کەمپینەکان، دابەشکردنی A/B، خشتەبەندی، بەدواداچوونی گۆڕان و داهات."
+
+msgid "Channels (e-mail / SMS / Telegram), providers, routing, send queue."
+msgstr "کەناڵەکان (ئیمەیڵ / SMS / تێلێگرام)، دابینکەرەکان، ڕێدۆزی، ڕیزی ناردن."
+
+msgid "Copy the Worker address (it looks like https://my-relay.your-name.workers.dev)."
+msgstr "ناونیشانی Worker کۆپی بکە (لە شێوەی https://my-relay.your-name.workers.dev)."
+
+msgid "Create a free account at workers.cloudflare.com and add a new Worker."
+msgstr "لە workers.cloudflare.com هەژمارێکی بێبەرامبەر دروست بکە و Workerێکی نوێ زیاد بکە."
+
+msgid "Data storage"
+msgstr "هەڵگرتنی داتا"
+
+msgid "Every campaign e-mail carries a tokenized unsubscribe link. A valid click sets the _advanced_reports_optout user meta, and opted-out users are excluded from all campaigns and automation rules."
+msgstr "هەر ئیمەیڵێکی کەمپین بەستەرێکی وازهێنانی بە تۆکنی پارێزراو هەیە. کرتەی دروست، مێتای _advanced_reports_optout تۆمار دەکات و بەکارهێنەرە وازهێنراوەکان لە هەموو کەمپین و یاساکانی ئۆتۆماسیۆن دەردەکرێن."
+
+msgid "If your server cannot reach api.telegram.org (the connection test fails with a network error), route the plugin through a free relay you control. It takes about five minutes:"
+msgstr "ئەگەر ڕاژەکارەکەت ناتوانێت بگاتە api.telegram.org (تاقیکردنەوەی پەیوەندی بە هەڵەی تۆڕ شکست دەهێنێت)، پلاگینەکە لە ڕیلەیەکی بێبەرامبەر کە خۆت کۆنترۆڵی دەکەیت تێپەڕێنە. نزیکەی پێنج خولەک دەخایەنێت:"
+
+msgid "Instant Telegram order notifications."
+msgstr "ئاگادارکردنەوەی دەستبەجێی داواکارییەکان لە تێلێگرام."
+
+msgid "Main class: hook wiring, dashboard widget, digest, unsubscribe."
+msgstr "کلاسی سەرەکی: بەستنەوەی هووکەکان، ویجێتی داشبۆرد، پوختەی هەفتانە، وازهێنان."
+
+msgid "Paste that address into \"Telegram API relay URL\" in the Settings tab and click \"Test connection\"."
+msgstr "ئەو ناونیشانە لە «ناونیشانی ڕیلەی APIی تێلێگرام» لە تابی ڕێکخستنەکان دابنێ و «تاقیکردنەوەی پەیوەندی» دابگرە."
+
+msgid "Personal single-use coupon generation."
+msgstr "دروستکردنی کۆپۆنی تایبەتی یەکجارەکی."
+
+msgid "Registering a custom SMS provider"
+msgstr "تۆمارکردنی دابینکەری SMSی تایبەتی"
+
+msgid "Replace the Worker code with the snippet below and click Deploy."
+msgstr "کۆدی Worker بە پارچە کۆدی خوارەوە بگۆڕە و Deploy دابگرە."
+
+msgid "Responsibility"
+msgstr "بەرپرسیارێتی"
+
+msgid "REST routes and WP-CLI commands."
+msgstr "ڕێڕەوەکانی REST و فەرمانەکانی WP-CLI."
+
+msgid "Segment queries for both order storages, RFM, trends."
+msgstr "کوێری بەشەکان بۆ هەردوو شوێنی هەڵگرتنی داواکاری، RFM، ڕەوتەکان."
+
+msgid "Settings storage and sanitization."
+msgstr "هەڵگرتن و پاککردنەوەی ڕێکخستنەکان."
+
+msgid "Shipped locales: Persian (fa_IR), Kurdish Sorani (ckb) and Kurdish Kurmanji (kmr). Edit the .po files in the languages folder and rebuild the binary catalogs with the build-mo.ps1 script."
+msgstr "زمانە هاوپێچەکان: فارسی (fa_IR)، کوردی سۆرانی (ckb) و کوردی کرمانجی (kmr). فایلەکانی .po لە بوخچەی languages دەستکاری بکە و کاتالۆگە دووانەییەکان بە سکریپتی build-mo.ps1 دووبارە دروست بکە."
+
+msgid "Telegram relay setup (for blocked hosts)"
+msgstr "دامەزراندنی ڕیلەی تێلێگرام (بۆ هۆستە بلۆککراوەکان)"
+
+msgid "The relay simply forwards requests to Telegram — your bot token travels through it, so keep the Worker address private."
+msgstr "ڕیلەکە تەنیا داواکارییەکان دەگوازێتەوە بۆ تێلێگرام — تۆکنی بۆتەکەت پێیدا تێدەپەڕێت، بۆیە ناونیشانی Worker بە نهێنی بهێڵەرەوە."
+
+msgid "Translations"
+msgstr "وەرگێڕانەکان"
+
+msgid "Two custom tables hold campaigns and their recipients. Options store settings, automation rules, notification rules and trend history. Follow-up data lives in user meta."
+msgstr "دوو خشتەی تایبەت کەمپینەکان و وەرگرەکانیان هەڵدەگرن. ڕێکخستنەکان، یاساکانی ئۆتۆماسیۆن، یاساکانی ئاگادارکردنەوە و مێژووی ڕەوت لە options هەڵدەگیرێن. داتای بەدواداچوون لە مێتای بەکارهێنەرە."
+
+msgid "Unsubscribe links"
+msgstr "بەستەرەکانی وازهێنان"
+
+
+msgid "💸 Coupon: %1$s — discount: %2$s"
+msgstr "💸 کۆپۆن: %1$s — داشکاندن: %2$s"
+
+msgid "Any orders"
+msgstr "هەموو داواکارییەکان"
+
+msgid "Any source"
+msgstr "هەموو سەرچاوەکان"
+
+msgid "API"
+msgstr "API"
+
+msgid "Coupon codes used on the order."
+msgstr "کۆدەکانی کۆپۆن کە لە داواکارییەکەدا بەکارهاتوون."
+
+msgid "Coupon condition"
+msgstr "مەرجی کۆپۆن"
+
+msgid "Created manually by an administrator"
+msgstr "بە دەستی لەلایەن بەڕێوەبەرەوە دروستکراوە"
+
+msgid "How the order was created (website, manual, API)."
+msgstr "شێوازی دروستکردنی داواکاری (ماڵپەڕ، دەستی، API)."
+
+msgid "Manual (administrator)"
+msgstr "دەستی (بەڕێوەبەر)"
+
+msgid "Only orders with a coupon"
+msgstr "تەنیا داواکارییەکانی خاوەن کۆپۆن"
+
+msgid "Only orders without a coupon"
+msgstr "تەنیا داواکارییەکانی بێ کۆپۆن"
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {subtotal}, {discount}, {coupon_codes}, {coupon_line}, {created_via}, {payment_method}, {shipping_method}, {order_url}, {customer_note}"
+msgstr "شوێنگرەوەکانی داواکاری: {order_number}، {order_id}، {order_date}، {order_time}، {status}، {customer_name}، {customer_phone}، {customer_email}، {products}، {total}، {subtotal}، {discount}، {coupon_codes}، {coupon_line}، {created_via}، {payment_method}، {shipping_method}، {order_url}، {customer_note}"
+
+msgid "Order source"
+msgstr "سەرچاوەی داواکاری"
+
+msgid "Order subtotal before discounts."
+msgstr "کۆی داواکاری پێش داشکاندن."
+
+msgid "Placed by the customer on the website"
+msgstr "لەلایەن کڕیارەوە لە ماڵپەڕدا تۆمارکراوە"
+
+msgid "Ready-made discount line — appears only when a coupon was used, otherwise the whole line is removed."
+msgstr "دێڕی ئامادەی داشکاندن — تەنیا کاتێک دەردەکەوێت کە کۆپۆن بەکارهاتبێت، ئەگەرنا هەموو دێڕەکە لادەبرێت."
+
+msgid "Total discount amount."
+msgstr "کۆی بڕی داشکاندن."
+
+msgid "Use two rules with opposite conditions to phrase messages differently — for example one rule only for orders with a coupon and another only for orders without."
+msgstr "بۆ دەقی جیاواز، دوو یاسا بە مەرجی پێچەوانە دروست بکە — بۆ نموونە یەکێک تەنیا بۆ داواکارییەکانی خاوەن کۆپۆن و ئەوی تر تەنیا بۆ بێ کۆپۆنەکان."
+
+msgid "Website checkout"
+msgstr "پارەدانی ماڵپەڕ"
+
+
+msgid "📝 Last note: %s"
+msgstr "📝 دوایین تێبینی: %s"
+
+msgid "Content of the most recent order note."
+msgstr "دەقی دوایین تێبینی داواکاری."
+
+msgid "Example: the \"New order note\" event with a keyword such as \"license\" routes license notes from plugins like SpotPlayer to a support chat."
+msgstr "نموونە: ڕووداوی «تێبینی نوێی داواکاری» بە وشەی سەرەکی وەک «لایسێنس»، تێبینییەکانی لایسێنسی پلاگینەکانی وەک SpotPlayer دەنێرێت بۆ چاتی پشتگیری."
+
+msgid "New order note added (by any plugin or admin)"
+msgstr "تێبینی نوێی داواکاری (لەلایەن هەر پلاگینێک یان بەڕێوەبەر)"
+
+msgid "Note keyword filter"
+msgstr "فلتەری وشەی سەرەکی تێبینی"
+
+msgid "Only send when the added note contains this phrase. Strongly recommended for the note event — otherwise WooCommerce's automatic status notes will also trigger messages. Leave empty to match every note."
+msgstr "تەنیا کاتێک بنێردرێت کە تێبینییە زیادکراوەکە ئەم دەستەواژەیە لەخۆبگرێت. بۆ ڕووداوی تێبینی بە توندی پێشنیار دەکرێت — ئەگەرنا تێبینییە خۆکارەکانی گۆڕینی دۆخی ووکۆمێرسیش نامە دەنێرن. بۆ گونجان لەگەڵ هەموو تێبینییەکان بەتاڵی بهێڵەرەوە."
+
+msgid "Order placeholders: {order_number}, {order_id}, {order_date}, {order_time}, {status}, {customer_name}, {customer_phone}, {customer_email}, {products}, {total}, {subtotal}, {discount}, {coupon_codes}, {coupon_line}, {created_via}, {payment_method}, {shipping_method}, {order_url}, {customer_note}, {note_content}, {last_note}, {note_line}"
+msgstr "شوێنگرەوەکانی داواکاری: {order_number}، {order_id}، {order_date}، {order_time}، {status}، {customer_name}، {customer_phone}، {customer_email}، {products}، {total}، {subtotal}، {discount}، {coupon_codes}، {coupon_line}، {created_via}، {payment_method}، {shipping_method}، {order_url}، {customer_note}، {note_content}، {last_note}، {note_line}"
+
+msgid "Ready-made line with the latest note — appears only when the order has notes, otherwise the whole line is removed."
+msgstr "دێڕی ئامادە بە دوایین تێبینی — تەنیا کاتێک دەردەکەوێت کە داواکارییەکە تێبینی هەبێت، ئەگەرنا هەموو دێڕەکە لادەبرێت."
+
+msgid "Text of the note that triggered the notification (note event only)."
+msgstr "دەقی ئەو تێبینییەی ئاگادارکردنەوەکەی چالاک کردووە (تەنیا لە ڕووداوی تێبینیدا)."
+
+
+msgid "↩️ Refund: order #{order_number}\n👤 {customer_name} — 💰 {total}\n🔗 {order_url}"
+msgstr "↩️ گەڕاندنەوەی پارە: داواکاری #{order_number}\n👤 {customer_name} — 💰 {total}\n🔗 {order_url}"
+
+msgid "⚠️ License problem!\n{note_content}\nOrder #{order_number} — {customer_name} — {customer_phone}\n🔗 {order_url}"
+msgstr "⚠️ کێشەی لایسێنس!\n{note_content}\nداواکاری #{order_number} — {customer_name} — {customer_phone}\n🔗 {order_url}"
+
+msgid "✅ Order #{order_number} completed\n👤 {customer_name} — 💰 {total}\n{coupon_line}\n{note_line}"
+msgstr "✅ داواکاری #{order_number} تەواو بوو\n👤 {customer_name} — 💰 {total}\n{coupon_line}\n{note_line}"
+
+msgid "👤 Manual order created by an administrator\nOrder #{order_number} — {customer_name}\n{products}\n💰 {total}"
+msgstr "👤 داواکاری دەستی لەلایەن بەڕێوەبەرەوە تۆمارکرا\nداواکاری #{order_number} — {customer_name}\n{products}\n💰 {total}"
+
+msgid "💸 Order with coupon {coupon_codes}\nOrder #{order_number} — {customer_name}\nSubtotal: {subtotal} — discount: {discount}\n💰 Paid: {total}"
+msgstr "💸 داواکاری بە کۆپۆنی {coupon_codes}\nداواکاری #{order_number} — {customer_name}\nکۆی سەرەتایی: {subtotal} — داشکاندن: {discount}\n💰 پارەدراو: {total}"
+
+msgid "🔑 {note_content}\nOrder #{order_number} — {customer_name}\n{products}"
+msgstr "🔑 {note_content}\nداواکاری #{order_number} — {customer_name}\n{products}"
+
+msgid "🚨 Problem: order #{order_number} is now {status}\n👤 {customer_name} — {customer_phone}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+msgstr "🚨 کێشە: داواکاری #{order_number} ئێستا {status}ـە\n👤 {customer_name} — {customer_phone}\n💰 {total} — {payment_method}\n🔗 {order_url}"
+
+msgid "Cancelled / failed alert"
+msgstr "ئاگاداری هەڵوەشاندنەوە / سەرنەکەوتوو"
+
+msgid "Completed order (smart)"
+msgstr "داواکاری تەواوبوو (زیرەک)"
+
+msgid "Completion message with automatic coupon and note lines."
+msgstr "نامەی تەواوبوون بە دێڕە خۆکارەکانی داشکاندن و تێبینی."
+
+msgid "Fires when a plugin adds a success note containing the keyword."
+msgstr "کاتێک پلاگینێک تێبینی سەرکەوتن کە وشە سەرەکییەکەی تێدایە تۆمار بکات، کاردەکات."
+
+msgid "Full details the moment any order is placed, before payment."
+msgstr "وردەکاری تەواو هەمان ساتی تۆمارکردنی هەر داواکارییەک، پێش پارەدان."
+
+msgid "Instant warning when an order is cancelled or its payment fails."
+msgstr "ئاگاداری دەستبەجێ کاتێک داواکارییەک هەڵدەوەشێتەوە یان پارەدانەکەی شکست دەهێنێت."
+
+msgid "license created"
+msgstr "لایسێنس دروستکرا"
+
+msgid "License error alert"
+msgstr "ئاگاداری هەڵەی لایسێنس"
+
+msgid "License issued (SpotPlayer-style)"
+msgstr "لایسێنس دەرچوو (وەک SpotPlayer)"
+
+msgid "license was not issued"
+msgstr "لایسێنس دەرنەچوو"
+
+msgid "Manual order by admin"
+msgstr "داواکاری دەستی بەڕێوەبەر"
+
+msgid "New order alert"
+msgstr "ئاگادارکردنەوەی داواکاری نوێ"
+
+msgid "Notifies when an order is refunded."
+msgstr "لە کاتی گەڕاندنەوەی داواکاری ئاگادار دەکاتەوە."
+
+msgid "Only orders created manually in the admin."
+msgstr "تەنیا ئەو داواکارییانەی بە دەستی لە بەڕێوەبردندا تۆمار دەکرێن."
+
+msgid "Open a template, click Use, set the destination chat ID and save — ready in under a minute. Everything stays editable before and after saving."
+msgstr "قاڵبێک بکەرەوە، «بەکارهێنان» دابگرە، ناسنامەی چاتی مەبەست دابنێ و پاشەکەوتی بکە — لە کەمتر لە خولەکێکدا ئامادەیە. هەموو شتێک پێش و دوای پاشەکەوتکردن دەستکاری دەکرێت."
+
+msgid "Order with a coupon"
+msgstr "داواکاری بە کۆپۆن"
+
+msgid "Ready-made templates"
+msgstr "قاڵبە ئامادەکان"
+
+msgid "Refund issued"
+msgstr "گەڕاندنەوەی پارە"
+
+msgid "Routes failure notes straight to your private chat."
+msgstr "تێبینییەکانی هەڵە ڕاستەوخۆ دەنێرێت بۆ چاتی تایبەتیت."
+
+msgid "Shows the coupon code and the amount paid after discount."
+msgstr "کۆدی کۆپۆن و بڕی پارەدراو دوای داشکاندن پیشان دەدات."
+
+msgid "Use this template"
+msgstr "بەکارهێنانی ئەم قاڵبە"
+
+
+msgid "Enter a real order number to render the template with its actual data."
+msgstr "ژمارەی داواکارییەکی ڕاستەقینە بنووسە تا قاڵبەکە بە داتای ڕاستەقینەی هەمان داواکاری دروست بکرێت."
+
+msgid "Example: the \"New order note\" event with a keyword such as \"license\" routes success notes from license or membership plugins to a support chat."
+msgstr "نموونە: ڕووداوی «تێبینی نوێی داواکاری» بە وشەی سەرەکی وەک «لایسێنس»، تێبینییەکانی سەرکەوتنی پلاگینەکانی لایسێنس یان ئەندامێتی دەنێرێت بۆ چاتی پشتگیری."
+
+msgid "License / access issued"
+msgstr "دەرچوونی لایسێنس / دەستگەیشتن"
+
+msgid "Order not found."
+msgstr "داواکارییەکە نەدۆزرایەوە."
+
+msgid "Test order ID (optional)"
+msgstr "ژمارەی داواکاری بۆ تاقیکردنەوە (ئارەزوومەندانە)"
+
+msgid "Test sent with real order data — note: this order does not match the rule conditions and would not be notified in reality."
+msgstr "تاقیکردنەوە بە داتای ڕاستەقینەی داواکاری نێردرا — تێبینی: ئەم داواکارییە لەگەڵ مەرجەکانی یاساکە ناگونجێت و لە بارودۆخی ڕاستەقینەدا هیچ نامەیەکی وەرنەدەگرت."
+
+msgid "Test sent with real order data — this order matches the rule conditions."
+msgstr "تاقیکردنەوە بە داتای ڕاستەقینەی داواکاری نێردرا — ئەم داواکارییە لەگەڵ مەرجەکانی یاساکە دەگونجێت."
+
+
+msgid "Excluded roles"
+msgstr "ڕۆڵە دەرکراوەکان"
+
+msgid "Users with these roles are hidden from all segments, campaigns and automation rules. Site administrators and shop managers are excluded by default."
+msgstr "ئەو بەکارهێنەرانەی ئەم ڕۆڵانەیان هەیە لە هەموو بەشەکان، کەمپینەکان و یاساکانی ئۆتۆماسیۆن دەشاردرێنەوە. بەڕێوەبەری گشتی و بەڕێوەبەری فرۆشگا بە بنەڕەت دەرکراون."
+
+
+msgid "%s failed recipients were queued again and are being resent."
+msgstr "%s وەرگری سەرنەکەوتوو دووبارە خرانە ڕیزەوە و دەنێردرێنەوە."
+
+msgid "Backup and restore"
+msgstr "پاڵپشتی و گەڕاندنەوە"
+
+msgid "Campaign and automation messages are paused between these hours (site time) and resume automatically afterwards. Order notifications are operational and are always sent instantly. Leave empty to disable."
+msgstr "نامەکانی کەمپین و ئۆتۆماسیۆن لە نێوان ئەم کاتژمێرانە (بە کاتی ماڵپەڕ) ڕادەگیرێن و دواتر بە خۆکاری بەردەوام دەبن. ئاگادارکردنەوەی داواکارییەکان کارییە و هەمیشە دەستبەجێ دەنێردرێن. بۆ ناچالاککردن بەتاڵی بهێڵەرەوە."
+
+msgid "Configuration imported successfully."
+msgstr "ڕێکخستنەکان بە سەرکەوتوویی هاوردە کران."
+
+msgid "Converted"
+msgstr "گۆڕدراو"
+
+msgid "Coupon"
+msgstr "کۆپۆن"
+
+msgid "Destination (chat ID, e-mail, or phone)"
+msgstr "مەبەست (ناسنامەی چات، ئیمەیڵ یان ژمارەی تەلەفۆن)"
+
+msgid "Download all settings, automation rules and notification rules as one JSON file — restore it on this or any other site. Campaign history is not included."
+msgstr "هەموو ڕێکخستنەکان، یاساکانی ئۆتۆماسیۆن و یاساکانی ئاگادارکردنەوە لە یەک فایلی JSON دابگرە — و لەم ماڵپەڕە یان هەر ماڵپەڕێکی تر بیگەڕێنەرەوە. مێژووی کەمپینەکان ناگرێتەوە."
+
+msgid "Error"
+msgstr "هەڵە"
+
+msgid "Export configuration"
+msgstr "هەناردەکردنی ڕێکخستنەکان"
+
+msgid "From your Meta WhatsApp Business app. Note: messaging users outside the 24-hour window requires a pre-approved template on Meta's side."
+msgstr "لە ئەپی WhatsApp Business لە Meta. تێبینی: نامە بۆ بەکارهێنەران لە دەرەوەی ماوەی ۲۴ کاتژمێری پێویستی بە قاڵبی پێشتر پەسەندکراو لە لای Meta هەیە."
+
+msgid "Import configuration"
+msgstr "هاوردەکردنی ڕێکخستنەکان"
+
+msgid "Import failed — please upload a valid Smart Remarketing for WooCommerce configuration file."
+msgstr "هاوردەکردن سەرکەوتوو نەبوو — تکایە فایلێکی ڕێکخستنی دروستی Smart Remarketing for WooCommerce باربکە."
+
+msgid "Optional: also send the weekly digest to this Telegram chat ID."
+msgstr "ئارەزوومەندانە: پوختەی هەفتانە بۆ ئەم ناسنامەی چاتی تێلێگرامیش بنێردرێت."
+
+msgid "Phone number ID"
+msgstr "ناسنامەی ژمارەی تەلەفۆن"
+
+msgid "Quiet hours"
+msgstr "کاتژمێرەکانی بێدەنگی"
+
+msgid "Retry failed recipients"
+msgstr "هەوڵدانەوە بۆ سەرنەکەوتووەکان"
+
+msgid "Sent: %1$s · Failed: %2$s · Conversions: %3$s"
+msgstr "نێردراو: %1$s · سەرنەکەوتوو: %2$s · گۆڕان: %3$s"
+
+msgid "Status"
+msgstr "دۆخ"
+
+msgid "WhatsApp Cloud API is not fully configured."
+msgstr "WhatsApp Cloud API بە تەواوی ڕێکنەخراوە."
+
+
+msgid "Security reminders"
+msgstr "بیرخستنەوە ئەمنییەکان"
+
+msgid "Bot tokens and SMS panel keys are stored unencrypted in the database — anyone with admin or database access can read them."
+msgstr "تۆکنی بۆت و کلیلەکانی پانێڵی SMS بەبێ کۆدکردن لە داتابەیسدا هەڵدەگیرێن — هەر کەسێک دەستگەیشتنی بەڕێوەبەر یان داتابەیسی هەبێت دەتوانێت بیانبینێت."
+
+msgid "The configuration export file contains these keys — treat it like a password and never share or upload it publicly."
+msgstr "فایلی هەناردەی ڕێکخستنەکان هەمان ئەم کلیلانە لەخۆدەگرێت — وەک وشەی نهێنی مامەڵەی لەگەڵ بکە و هەرگیز بە گشتی بڵاوی مەکەرەوە یان باری مەکە."
+
+msgid "Good to know"
+msgstr "باشە بزانیت"
+
+msgid "Telegram order notifications are fire-and-forget: delivery failures are not logged, so checkout is never slowed down. Use the rule's test button to troubleshoot."
+msgstr "ئاگادارکردنەوەی تێلێگرامی داواکارییەکان «بنێرە و لەبیری بکە»یە: هەڵەکانی گەیاندن تۆمار ناکرێن تا پارەدانی کڕیار هەرگیز خاو نەبێت. بۆ چارەسەری کێشە دوگمەی تاقیکردنەوەی هەمان یاسا بەکاربهێنە."
+
+msgid "The first run of a new automation rule may match many users at once; the hourly batch cap drains the queue gradually over a few hours — this is expected."
+msgstr "یەکەم جێبەجێکردنی یاسایەکی نوێی ئۆتۆماسیۆن لەوانەیە هاوکات لەگەڵ بەکارهێنەرێکی زۆر بگونجێت؛ سنووری کۆمەڵەی کاتژمێری، ڕیزەکە بە بەرەبەرە لە ماوەی چەند کاتژمێرێکدا بەتاڵ دەکات — ئەمە ئاساییە."
+
+msgid "The \"New order note\" event without a keyword also fires for WooCommerce's automatic status notes — set a keyword to avoid noise."
+msgstr "ڕووداوی «تێبینی نوێی داواکاری» بەبێ وشەی سەرەکی، بۆ تێبینییە خۆکارەکانی گۆڕینی دۆخی ووکۆمێرسیش کاردەکات — بۆ ڕێگری لە ژاوەژاو وشەیەکی سەرەکی دابنێ."
+
+msgid "Order placeholders such as {coupon_line} belong to notification rules; campaigns use the user placeholders such as {first_name} and {coupon} — the two sets are separate."
+msgstr "شوێنگرەوەکانی داواکاری وەک {coupon_line} تایبەتن بە یاساکانی ئاگادارکردنەوە؛ کەمپینەکان شوێنگرەوەکانی بەکارهێنەر وەک {first_name} و {coupon} بەکاردەهێنن — ئەم دوو کۆمەڵە جیان."
+
+msgid "Smart Remarketing"
+msgstr "ڕیمارکێتینگی زیرەک"
+
+msgid "Start hour"
+msgstr "کاتژمێری دەستپێک"
+
+msgid "End hour"
+msgstr "کاتژمێری کۆتایی"
+
+msgid "Quiet from %1$s until %2$s — campaign and automation messages are held during this window and sent after %2$s."
+msgstr "لە کاتژمێر %1$s تا %2$s بێدەنگییە — پەیامەکانی کەمپین و ئۆتۆماسیۆن لەم ماوەیەدا ڕادەگیرێن و دوای %2$s دەنێردرێن."
+
+msgid "Quiet hours are off — fill in both hours to enable them."
+msgstr "کاتژمێرەکانی بێدەنگی ناچالاکن — بۆ چالاککردنیان هەردوو کاتژمێرەکە پڕبکەرەوە."
+
+msgid "All members"
+msgstr "هەموو ئەندامان"
+
+msgid "Every registered member of the site, excluding the roles hidden in the settings — ideal for store-wide announcements and discount campaigns. Unsubscribed users are skipped automatically, and buyers are marked with a badge."
+msgstr "هەموو ئەندامە تۆمارکراوەکانی ماڵپەڕەکە، جگە لەو ڕۆڵانەی لە ڕێکخستنەکاندا شاردراونەتەوە — گونجاوە بۆ ڕاگەیاندنە گشتییەکان و کەمپینەکانی داشکاندن. ئەو بەکارهێنەرانەی بەشدارییان هەڵوەشاندووەتەوە خۆکارانە پەڕدەدرێن و کڕیاران بە نیشانەیەک دیاریکراون."
+
+msgid "Automation run skipped — quiet hours."
+msgstr "کارپێکردنی ئۆتۆماسیۆن پەڕێنرا — کاتژمێرەکانی بێدەنگی."
+
+msgid "Rule \"%1$s\" matched %2$d users and created a campaign."
+msgstr "یاسای «%1$s» لەگەڵ %2$d بەکارهێنەر گونجا و کەمپینێکی دروستکرد."
+
+msgid "Rule \"%s\" matched users but the campaign could not be created."
+msgstr "یاسای «%s» بەکارهێنەری هەبوو بەڵام دروستکردنی کەمپینەکە سەرکەوتوو نەبوو."
+
+msgid "Campaign sending"
+msgstr "ناردنی کەمپین"
+
+msgid "Order notification"
+msgstr "ئاگادارکردنەوەی داواکاری"
+
+msgid "System"
+msgstr "سیستەم"
+
+msgid "Send to %1$s failed: %2$s"
+msgstr "ناردن بۆ %1$s سەرکەوتوو نەبوو: %2$s"
+
+msgid "Message sent to %s."
+msgstr "پەیام نێردرا بۆ %s."
+
+msgid "Queue run: %1$d processed, %2$d sent, %3$d failed."
+msgstr "کارپێکردنی ڕیز: %1$d پرۆسێسکرا، %2$d نێردرا، %3$d سەرکەوتوو نەبوو."
+
+msgid "Rule \"%1$s\": e-mail for order #%2$s failed: %3$s"
+msgstr "یاسای «%1$s»: ئیمەیڵی داواکاری #%2$s سەرکەوتوو نەبوو: %3$s"
+
+msgid "Rule \"%1$s\" sent an e-mail for order #%2$s."
+msgstr "یاسای «%1$s» بۆ داواکاری #%2$s ئیمەیڵی نارد."
+
+msgid "Rule \"%1$s\": SMS for order #%2$s queued."
+msgstr "یاسای «%1$s»: SMSی داواکاری #%2$s خرایە ڕیزەوە."
+
+msgid "Rule \"%1$s\": Telegram message for order #%2$s dispatched."
+msgstr "یاسای «%1$s»: پەیامی تێلێگرامی داواکاری #%2$s نێردرا."
+
+msgid "Logs"
+msgstr "تۆمارەکان"
+
+msgid "A/B test results"
+msgstr "ئەنجامەکانی تاقیکردنەوەی A/B"
+
+msgid "Variant"
+msgstr "وەشان"
+
+msgid "Winner"
+msgstr "براوە"
+
+msgid "The difference is statistically reliable: variant %s is the winner."
+msgstr "جیاوازییەکە لە ڕووی ئامارییەوە متمانەپێکراوە: وەشانی %s براوەیە."
+
+msgid "No reliable difference yet — this gap could easily be pure chance."
+msgstr "هێشتا جیاوازییەکی متمانەپێکراو نییە — ئەم جیاوازییە بە ئاسانی دەکرێت تەنیا هەڵکەوت بێت."
+
+msgid "The sample is still too small for a reliable verdict — let both variants keep running."
+msgstr "نموونەکە هێشتا زۆر بچووکە بۆ بڕیارێکی متمانەپێکراو — با هەردوو وەشانەکە بەردەوام بن."
+
+msgid "Log cleared."
+msgstr "تۆمارەکان سڕانەوە."
+
+msgid "What the plugin does in the background: campaign sends, automation runs and order notifications. Failures always show up here — check this tab first when a message does not arrive."
+msgstr "ئەوەی پلاگینەکە لە پشتەوە دەیکات: ناردنی کەمپینەکان، کارپێکردنی ئۆتۆماسیۆن و ئاگادارکردنەوەی داواکارییەکان. هەڵەکان هەمیشە لێرە تۆمار دەکرێن — کاتێک پەیامێک نەگەیشت، سەرەتا ئەم تابە ببینە."
+
+msgid "Tip: enable debug mode in the Settings tab to also record successful sends and skipped runs."
+msgstr "تێبینی: دۆخی دیباگ لە تابی ڕێکخستنەکان چالاک بکە بۆ ئەوەی ناردنە سەرکەوتووەکان و کارپێکردنە پەڕێنراوەکانیش تۆمار بکرێن."
+
+msgid "Search log entries"
+msgstr "گەڕان لە تۆمارەکان"
+
+msgid "Search log entries…"
+msgstr "گەڕان لە تۆمارەکان…"
+
+msgid "Entry type"
+msgstr "جۆری تۆمار"
+
+msgid "All types"
+msgstr "هەموو جۆرەکان"
+
+msgid "Entry status"
+msgstr "دۆخی تۆمار"
+
+msgid "All statuses"
+msgstr "هەموو دۆخەکان"
+
+msgid "Success"
+msgstr "سەرکەوتوو"
+
+msgid "Debug"
+msgstr "دیباگ"
+
+msgid "Clear log"
+msgstr "سڕینەوەی تۆمارەکان"
+
+msgid "Time"
+msgstr "کات"
+
+msgid "Type"
+msgstr "جۆر"
+
+msgid "Context"
+msgstr "پەیوەست بە"
+
+msgid "Details"
+msgstr "وردەکارییەکان"
+
+msgid "Entries older than 30 days are removed automatically."
+msgstr "تۆمارە کۆنەکانی زیاتر لە ٣٠ ڕۆژ خۆکارانە دەسڕدرێنەوە."
+
+msgid "No log entries yet"
+msgstr "هێشتا هیچ تۆمارێک نییە"
+
+msgid "Background activity will appear here as soon as campaigns, automation rules or notifications run."
+msgstr "هەرکە کەمپینەکان، یاساکانی ئۆتۆماسیۆن یان ئاگادارکردنەوەکان کارپێبکرێن، چالاکی پشتەوە لێرە دەردەکەوێت."
+
+msgid "Debug mode"
+msgstr "دۆخی دیباگ"
+
+msgid "Also record successful sends and skipped runs in the Logs tab."
+msgstr "ناردنە سەرکەوتووەکان و کارپێکردنە پەڕێنراوەکانیش لە تابی تۆمارەکان تۆمار بکرێن."
+
+msgid "Useful while diagnosing delivery problems. Leave off during normal use — failures are always logged either way."
+msgstr "بۆ دۆزینەوەی کێشەکانی ناردن بەسوودە. لە بەکارهێنانی ئاسایی ناچالاکی بهێڵەرەوە — هەڵەکان لە هەر حاڵەتێکدا هەمیشە تۆمار دەکرێن."

@@ -1,0 +1,29 @@
+# Build artifacts
+*.zip
+/build/
+/dist/
+/vendor/
+composer.lock
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+
+# Environment
+.env
+.env.*
