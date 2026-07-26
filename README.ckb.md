@@ -93,6 +93,10 @@ Twilio، Kavenegar، MeliPayamak، IPPanel و WhatsApp Cloud API لەناو پل
 
 تەلارسازی، فلتەرەکان، REST API، فەرمانەکانی WP-CLI و نموونەی دابینکەری SMSی تایبەتی لە [docs/DEVELOPERS.md](docs/DEVELOPERS.md) دایە — هەمان ڕێنمایی لەناو تابی «ڕێنمایی»ی پلاگینەکەشدا هەیە.
 
+## پشتیوانی لە پڕۆژەکە
+
+ڕیمارکێتینگی زیرەک بێبەرامبەرە و لەلایەن یەک کەسەوە بەخێو دەکرێت — ئەگەر کڕیارەکانی بۆ فرۆشگاکەت گەڕاندەوە، دەتوانیت [پشتیوانی لە پڕۆژەکە بکەیت](DONATE.md). 💚
+
 ## مۆڵەت
 
 [GPL-2.0-or-later](LICENSE) · لەلایەن [مستەفا سادقی](https://github.com/mostafasadeghidev)

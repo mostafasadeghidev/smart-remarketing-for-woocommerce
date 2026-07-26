@@ -91,6 +91,10 @@ Updates never touch your data: tables are only created or extended. Uninstalling
 
 Architecture, filters, REST API, WP-CLI commands and a custom SMS provider example live in [docs/DEVELOPERS.md](docs/DEVELOPERS.md) — the same guide is embedded in the plugin's Guide tab.
 
+## Support this project
+
+Smart Remarketing is free and maintained by one person — if it brings customers back to your store, you can [support the project](DONATE.md). 💚
+
 ## License
 
 [GPL-2.0-or-later](LICENSE) · by [Mostafa Sadeghi](https://github.com/mostafasadeghidev)
