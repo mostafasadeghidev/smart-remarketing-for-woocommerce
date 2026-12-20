@@ -1552,3 +1552,27 @@ msgstr "ناردنە سەرکەوتووەکان و کارپێکردنە پەڕێ
 
 msgid "Useful while diagnosing delivery problems. Leave off during normal use — failures are always logged either way."
 msgstr "بۆ دۆزینەوەی کێشەکانی ناردن بەسوودە. لە بەکارهێنانی ئاسایی ناچالاکی بهێڵەرەوە — هەڵەکان لە هەر حاڵەتێکدا هەمیشە تۆمار دەکرێن."
+
+msgid "Faraz SMS is not fully configured."
+msgstr "Faraz SMS بە تەواوی ڕێکنەخراوە."
+
+msgid "The Faraz SMS pattern code is missing."
+msgstr "کۆدی پاتێرنی Faraz SMS دانەنراوە."
+
+msgid "Create the key in the Faraz SMS panel. Requests authenticate with the Api-Key header."
+msgstr "کلیلەکە لە پانێڵی Faraz SMS دروست بکە. داواکارییەکان بە هێدەری Api-Key پشتڕاست دەکرێنەوە."
+
+msgid "Line number"
+msgstr "ژمارەی هێڵ"
+
+msgid "Pattern code"
+msgstr "کۆدی پاتێرن"
+
+msgid "Optional. Leave empty to send a simple SMS with the full message text. When a pattern code is set, the campaign text is sent through the Faraz SMS pattern endpoint."
+msgstr "ئارەزوومەندانە. بەتاڵی بهێڵەرەوە بۆ ناردنی SMSی سادە بە دەقی تەواوی نامەکە. کاتێک کۆدی پاتێرن دادەنرێت، دەقی کەمپین لە ڕێگەی پاتێرنی Faraz SMS دەنێردرێت."
+
+msgid "Pattern attribute"
+msgstr "تایبەتمەندی پاتێرن"
+
+msgid "Pattern variable that receives the campaign text. The pattern in the Faraz SMS panel must define this attribute."
+msgstr "گۆڕاوی پاتێرن کە دەقی کەمپین وەردەگرێت. پاتێرنەکە لە پانێڵی Faraz SMS دەبێت ئەم تایبەتمەندییە پێناسە بکات."

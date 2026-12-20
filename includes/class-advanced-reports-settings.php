@@ -48,6 +48,10 @@ class Advanced_Reports_Settings {
 			'melipayamak_from'   => '',
 			'ippanel_key'        => '',
 			'ippanel_sender'     => '',
+			'farazsms_key'       => '',
+			'farazsms_line'      => '',
+			'farazsms_pattern'   => '',
+			'farazsms_pattern_attr' => 'message',
 			'telegram_api_base'  => '',
 			'webhook_url'        => '',
 			'webhook_headers'    => '',
@@ -132,6 +136,12 @@ class Advanced_Reports_Settings {
 		foreach ( array( 'twilio_sid', 'twilio_token', 'twilio_from', 'kavenegar_key', 'kavenegar_sender', 'melipayamak_user', 'melipayamak_pass', 'melipayamak_from', 'ippanel_key', 'ippanel_sender' ) as $key ) {
 			$output[ $key ] = isset( $input[ $key ] ) ? sanitize_text_field( $input[ $key ] ) : '';
 		}
+
+		$output['farazsms_key']          = isset( $input['farazsms_key'] ) ? sanitize_text_field( $input['farazsms_key'] ) : '';
+		$output['farazsms_line']         = isset( $input['farazsms_line'] ) ? preg_replace( '/\D/', '', (string) $input['farazsms_line'] ) : '';
+		$output['farazsms_pattern']      = isset( $input['farazsms_pattern'] ) ? sanitize_text_field( $input['farazsms_pattern'] ) : '';
+		$farazsms_attr                   = isset( $input['farazsms_pattern_attr'] ) ? preg_replace( '/[^A-Za-z0-9_]/', '', (string) $input['farazsms_pattern_attr'] ) : 'message';
+		$output['farazsms_pattern_attr'] = '' !== $farazsms_attr ? $farazsms_attr : 'message';
 
 		$output['telegram_api_base'] = isset( $input['telegram_api_base'] ) ? esc_url_raw( trim( (string) $input['telegram_api_base'] ) ) : '';
 

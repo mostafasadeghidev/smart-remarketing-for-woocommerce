@@ -292,6 +292,37 @@ $ar_opt = Advanced_Reports_Settings::OPTION;
 			</table>
 		</div>
 
+		<div class="ar-provider-fields" data-provider="farazsms">
+			<h3>Faraz SMS</h3>
+			<table class="form-table" role="presentation">
+				<tr>
+					<th scope="row"><label for="ar-farazsms-key"><?php esc_html_e( 'API key', 'smart-remarketing-for-woocommerce' ); ?></label></th>
+					<td>
+						<input type="password" id="ar-farazsms-key" name="<?php echo esc_attr( $ar_opt ); ?>[farazsms_key]" value="<?php echo esc_attr( $settings['farazsms_key'] ); ?>" class="regular-text" autocomplete="new-password">
+						<p class="description"><?php esc_html_e( 'Create the key in the Faraz SMS panel. Requests authenticate with the Api-Key header.', 'smart-remarketing-for-woocommerce' ); ?></p>
+					</td>
+				</tr>
+				<tr>
+					<th scope="row"><label for="ar-farazsms-line"><?php esc_html_e( 'Line number', 'smart-remarketing-for-woocommerce' ); ?></label></th>
+					<td><input type="text" id="ar-farazsms-line" name="<?php echo esc_attr( $ar_opt ); ?>[farazsms_line]" value="<?php echo esc_attr( $settings['farazsms_line'] ); ?>" class="regular-text" dir="ltr" placeholder="90008361"></td>
+				</tr>
+				<tr>
+					<th scope="row"><label for="ar-farazsms-pattern"><?php esc_html_e( 'Pattern code', 'smart-remarketing-for-woocommerce' ); ?></label></th>
+					<td>
+						<input type="text" id="ar-farazsms-pattern" name="<?php echo esc_attr( $ar_opt ); ?>[farazsms_pattern]" value="<?php echo esc_attr( $settings['farazsms_pattern'] ); ?>" class="regular-text" dir="ltr">
+						<p class="description"><?php esc_html_e( 'Optional. Leave empty to send a simple SMS with the full message text. When a pattern code is set, the campaign text is sent through the Faraz SMS pattern endpoint.', 'smart-remarketing-for-woocommerce' ); ?></p>
+					</td>
+				</tr>
+				<tr>
+					<th scope="row"><label for="ar-farazsms-pattern-attr"><?php esc_html_e( 'Pattern attribute', 'smart-remarketing-for-woocommerce' ); ?></label></th>
+					<td>
+						<input type="text" id="ar-farazsms-pattern-attr" name="<?php echo esc_attr( $ar_opt ); ?>[farazsms_pattern_attr]" value="<?php echo esc_attr( $settings['farazsms_pattern_attr'] ); ?>" class="regular-text" dir="ltr" placeholder="message">
+						<p class="description"><?php esc_html_e( 'Pattern variable that receives the campaign text. The pattern in the Faraz SMS panel must define this attribute.', 'smart-remarketing-for-woocommerce' ); ?></p>
+					</td>
+				</tr>
+			</table>
+		</div>
+
 		<div class="ar-provider-fields" data-provider="whatsapp">
 			<h3>WhatsApp Cloud API</h3>
 			<table class="form-table" role="presentation">

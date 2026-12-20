@@ -3,8 +3,8 @@
  * Messaging channels: e-mail and SMS with pluggable providers.
  *
  * Built-in SMS providers: Twilio (global), a generic webhook that works with
- * any SMS panel worldwide, plus Kavenegar and MeliPayamak. More providers can
- * be added with the advanced_reports_sms_providers filter.
+ * any SMS panel worldwide, plus Kavenegar, MeliPayamak and Faraz SMS. More
+ * providers can be added with the advanced_reports_sms_providers filter.
  *
  * @package Advanced_Reports
  */
@@ -65,6 +65,10 @@ class Advanced_Reports_Messaging {
 			'whatsapp'    => array(
 				'label'    => 'WhatsApp Cloud API',
 				'callback' => array( $this, 'send_whatsapp' ),
+			),
+			'farazsms'    => array(
+				'label'    => 'Faraz SMS',
+				'callback' => array( $this, 'send_farazsms' ),
 			),
 		);
 
@@ -872,6 +876,179 @@ class Advanced_Reports_Messaging {
 		);
 
 		return $this->interpret_response( $response, array( 200, 201 ) );
+	}
+
+	/**
+	 * Faraz SMS provider (official api.iranpayamak.com web service).
+	 *
+	 * Uses simple SMS by default. When a pattern code is saved, the same
+	 * campaign text is sent through the pattern endpoint instead.
+	 *
+	 * @param string $phone   Phone number.
+	 * @param string $message Message text.
+	 * @return true|WP_Error
+	 */
+	public function send_farazsms( $phone, $message ) {
+		$key  = Advanced_Reports_Settings::get( 'farazsms_key' );
+		$line = Advanced_Reports_Settings::get( 'farazsms_line' );
+
+		if ( '' === $key || '' === $line ) {
+			return new WP_Error( 'farazsms_config', __( 'Faraz SMS is not fully configured.', 'smart-remarketing-for-woocommerce' ) );
+		}
+
+		$recipient = $this->farazsms_recipient( $phone );
+		$pattern   = Advanced_Reports_Settings::get( 'farazsms_pattern' );
+
+		if ( '' !== $pattern ) {
+			$attribute = Advanced_Reports_Settings::get( 'farazsms_pattern_attr' );
+			if ( '' === $attribute ) {
+				$attribute = 'message';
+			}
+
+			return $this->send_farazsms_pattern(
+				$recipient,
+				$pattern,
+				array( $attribute => (string) $message )
+			);
+		}
+
+		return $this->farazsms_request(
+			'/ws/v1/sms/simple',
+			array(
+				'text'          => $message,
+				'recipients'    => array( $recipient ),
+				'line_number'   => $line,
+				'number_format' => 'english',
+			)
+		);
+	}
+
+	/**
+	 * Send one Faraz SMS pattern / verify message.
+	 *
+	 * @param string $phone      Recipient phone number.
+	 * @param string $code       Pattern code from the Faraz SMS panel.
+	 * @param array  $attributes Pattern attribute map (name => value).
+	 * @return true|WP_Error
+	 */
+	public function send_farazsms_pattern( $phone, $code, $attributes = array() ) {
+		$key  = Advanced_Reports_Settings::get( 'farazsms_key' );
+		$line = Advanced_Reports_Settings::get( 'farazsms_line' );
+
+		if ( '' === $key || '' === $line ) {
+			return new WP_Error( 'farazsms_config', __( 'Faraz SMS is not fully configured.', 'smart-remarketing-for-woocommerce' ) );
+		}
+
+		if ( '' === trim( (string) $code ) ) {
+			return new WP_Error( 'farazsms_pattern', __( 'The Faraz SMS pattern code is missing.', 'smart-remarketing-for-woocommerce' ) );
+		}
+
+		$payload_attributes = array();
+		foreach ( (array) $attributes as $name => $value ) {
+			$payload_attributes[ (string) $name ] = (string) $value;
+		}
+
+		return $this->farazsms_request(
+			'/ws/v1/sms/pattern',
+			array(
+				'code'          => (string) $code,
+				'recipient'     => $this->farazsms_recipient( $phone ),
+				'attributes'    => empty( $payload_attributes ) ? new stdClass() : $payload_attributes,
+				'line_number'   => $line,
+				'number_format' => 'english',
+			)
+		);
+	}
+
+	/**
+	 * POST a JSON payload to the official Faraz SMS web service.
+	 *
+	 * @param string $path    API path beginning with /ws/.
+	 * @param array  $payload Request body.
+	 * @return true|WP_Error
+	 */
+	private function farazsms_request( $path, $payload ) {
+		$key = Advanced_Reports_Settings::get( 'farazsms_key' );
+
+		$response = wp_remote_post(
+			'https://api.iranpayamak.com' . $path,
+			array(
+				'timeout' => 15,
+				'headers' => array(
+					'Api-Key'      => $key,
+					'Content-Type' => 'application/json',
+					'Accept'       => 'application/json',
+				),
+				'body'    => wp_json_encode( $payload ),
+			)
+		);
+
+		return $this->interpret_farazsms_response( $response );
+	}
+
+	/**
+	 * Convert a normalized phone number to the 09xxxxxxxxx format Faraz SMS expects.
+	 *
+	 * @param string $phone Phone number.
+	 * @return string
+	 */
+	private function farazsms_recipient( $phone ) {
+		$digits = preg_replace( '/\D/', '', (string) $phone );
+
+		if ( 0 === strpos( $digits, '0098' ) ) {
+			$digits = substr( $digits, 4 );
+		} elseif ( 0 === strpos( $digits, '98' ) && strlen( $digits ) >= 12 ) {
+			$digits = substr( $digits, 2 );
+		}
+
+		if ( 10 === strlen( $digits ) && '9' === $digits[0] ) {
+			$digits = '0' . $digits;
+		}
+
+		return $digits;
+	}
+
+	/**
+	 * Turn a Faraz SMS HTTP response into true|WP_Error.
+	 *
+	 * @param array|WP_Error $response wp_remote_* response.
+	 * @return true|WP_Error
+	 */
+	private function interpret_farazsms_response( $response ) {
+		if ( is_wp_error( $response ) ) {
+			return $response;
+		}
+
+		$code = (int) wp_remote_retrieve_response_code( $response );
+		$body = json_decode( wp_remote_retrieve_body( $response ), true );
+
+		if ( in_array( $code, array( 200, 201 ), true ) && is_array( $body ) && isset( $body['status'] ) && 'success' === $body['status'] ) {
+			return true;
+		}
+
+		if ( in_array( $code, array( 200, 201 ), true ) && ( ! is_array( $body ) || ! isset( $body['status'] ) ) ) {
+			return true;
+		}
+
+		$message = '';
+		if ( is_array( $body ) ) {
+			if ( ! empty( $body['message'] ) && is_string( $body['message'] ) ) {
+				$message = $body['message'];
+			} elseif ( ! empty( $body['messages'] ) && is_string( $body['messages'] ) ) {
+				$message = $body['messages'];
+			}
+		}
+
+		return new WP_Error(
+			'farazsms_failed',
+			'' !== $message
+				? sanitize_text_field( $message )
+				: sprintf(
+					/* translators: %d: HTTP status code returned by the SMS provider. */
+					__( 'The SMS provider returned HTTP %d.', 'smart-remarketing-for-woocommerce' ),
+					$code
+				)
+		);
 	}
 
 	/**

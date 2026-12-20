@@ -63,6 +63,8 @@ Instant Telegram, e-mail or SMS alerts on any order event — including notes ad
 
 Twilio, Kavenegar, MeliPayamak, IPPanel and the WhatsApp Cloud API are built in. A custom webhook connects any other panel in any country. Installed SMS plugins (WP SMS, PersianWooCommerce SMS, Digits) are detected and reused automatically, and routing rules can send each country prefix through a different provider (e.g. `98=kavenegar`, `1=twilio`).
 
+Faraz SMS is built in as well. Enter the API key and line number from the Faraz SMS panel; requests use the official `https://api.iranpayamak.com` web service. Leave the pattern code empty to send a simple SMS, or set a pattern code to send through the pattern endpoint.
+
 ---
 
 ## Requirements
