@@ -1552,3 +1552,27 @@ msgstr "Şandinên serketî û xebatên derbaskirî jî di taba tomaran de bên 
 
 msgid "Useful while diagnosing delivery problems. Leave off during normal use — failures are always logged either way."
 msgstr "Ji bo tespîtkirina pirsgirêkên şandinê bikêr e. Di bikaranîna asayî de girtî bihêle — têkçûn her hal her tim tên tomarkirin."
+
+msgid "Faraz SMS is not fully configured."
+msgstr "Faraz SMS bi temamî nehatiye sazkirin."
+
+msgid "The Faraz SMS pattern code is missing."
+msgstr "Koda pattern a Faraz SMS tune ye."
+
+msgid "Create the key in the Faraz SMS panel. Requests authenticate with the Api-Key header."
+msgstr "Mifteyê di panela Faraz SMS de çêbike. Daxwaz bi sernavê Api-Key tên rastkirin."
+
+msgid "Line number"
+msgstr "Hejmara xetê"
+
+msgid "Pattern code"
+msgstr "Koda pattern"
+
+msgid "Optional. Leave empty to send a simple SMS with the full message text. When a pattern code is set, the campaign text is sent through the Faraz SMS pattern endpoint."
+msgstr "Bijarte. Vala bihêle da SMS-a sade bi tevahiya nivîsa peyamê were şandin. Dema koda pattern were danîn, nivîsa kampanyayê bi rêya pattern a Faraz SMS tê şandin."
+
+msgid "Pattern attribute"
+msgstr "Taybetmendiya pattern"
+
+msgid "Pattern variable that receives the campaign text. The pattern in the Faraz SMS panel must define this attribute."
+msgstr "Guherbara pattern ku nivîsa kampanyayê distîne. Pattern di panela Faraz SMS de divê vê taybetmendiyê pênase bike."

@@ -44,6 +44,8 @@ Both WooCommerce order storages are supported, HPOS and the classic post tables,
 
 Twilio, Kavenegar, MeliPayamak, IPPanel and the WhatsApp Cloud API are built in. A custom webhook connects any other panel in any country. If you already use WP SMS, PersianWooCommerce SMS or Digits, the plugin detects it and reuses your existing gateway with no extra setup. Routing rules can send each country prefix through a different provider.
 
+Faraz SMS is built in as well. Enter the API key and line number from the Faraz SMS panel; requests use the official https://api.iranpayamak.com web service. Leave the pattern code empty to send a simple SMS, or set a pattern code to send through the pattern endpoint.
+
 = Safety nets =
 
 * Every campaign e-mail carries an unsubscribe link; opted-out users are excluded from everything
@@ -112,6 +114,7 @@ This plugin can connect to an SMS gateway, but only when you configure one in th
 * **Kavenegar** (api.kavenegar.com) — [Terms](https://kavenegar.com/terms.html)
 * **MeliPayamak** (rest.payamak-panel.com) — [Terms](https://www.melipayamak.com/terms/)
 * **IPPanel** (api2.ippanel.com) — [Website](https://ippanel.com/)
+* **Faraz SMS** (api.iranpayamak.com) — [Docs](https://docs.farazsms.com)
 * **WhatsApp Cloud API** (graph.facebook.com) — [Terms](https://www.whatsapp.com/legal/business-terms), [Privacy](https://www.whatsapp.com/legal/business-data-processing-terms)
 * **Telegram Bot API** (api.telegram.org) — only when you configure a bot token. [Terms](https://telegram.org/tos), [Privacy](https://telegram.org/privacy)
 * **Custom webhook** — any URL you enter yourself.

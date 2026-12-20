@@ -1552,3 +1552,27 @@ msgstr "ارسال‌های موفق و اجراهای ردشده هم در تب
 
 msgid "Useful while diagnosing delivery problems. Leave off during normal use — failures are always logged either way."
 msgstr "برای عیب‌یابی مشکلات ارسال مفید است. در استفاده عادی خاموش بگذارید — خطاها در هر حالت همیشه ثبت می‌شوند."
+
+msgid "Faraz SMS is not fully configured."
+msgstr "پیکربندی فراز اس‌ام‌اس کامل نیست."
+
+msgid "The Faraz SMS pattern code is missing."
+msgstr "کد پترن فراز اس‌ام‌اس وارد نشده است."
+
+msgid "Create the key in the Faraz SMS panel. Requests authenticate with the Api-Key header."
+msgstr "کلید را در پنل فراز اس‌ام‌اس بسازید. درخواست‌ها با هدر Api-Key احراز هویت می‌شوند."
+
+msgid "Line number"
+msgstr "شماره خط"
+
+msgid "Pattern code"
+msgstr "کد پترن"
+
+msgid "Optional. Leave empty to send a simple SMS with the full message text. When a pattern code is set, the campaign text is sent through the Faraz SMS pattern endpoint."
+msgstr "اختیاری. خالی بگذارید تا پیامک ساده با متن کامل ارسال شود. اگر کد پترن تنظیم شود، متن کمپین از مسیر پترن فراز اس‌ام‌اس فرستاده می‌شود."
+
+msgid "Pattern attribute"
+msgstr "ویژگی پترن"
+
+msgid "Pattern variable that receives the campaign text. The pattern in the Faraz SMS panel must define this attribute."
+msgstr "متغیر پترن که متن کمپین را دریافت می‌کند. پترن داخل پنل فراز اس‌ام‌اس باید این ویژگی را داشته باشد."
